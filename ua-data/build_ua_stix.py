@@ -58,6 +58,7 @@ for o in bundle['objects']:
             continue
         name, desc = ua[i][0], ua[i][1]
         o['description'] = with_original(desc, o['name'], o.get('description', ''))
+        o['x_disarm_name_en'] = o['name']  # the navigator sorts by this, so the order matches the original
         o['name'] = name
         done += 1
     elif t == 'x-mitre-tactic':

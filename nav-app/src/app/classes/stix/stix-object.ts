@@ -4,6 +4,7 @@ export abstract class StixObject {
     public readonly id: string; // STIX ID
     public readonly attackID: string; // ATT&CK ID
     public readonly name: string; // name of object
+    public readonly sortName: string; // ua: original English name, used for sorting so the order matches the original navigator
     public readonly description: string; // description of object
     public readonly url: string; // URL of object on the ATT&CK website
     public readonly created: string; // date object was created
@@ -17,6 +18,7 @@ export abstract class StixObject {
         // Properties
         this.id = stixSDO.id;
         this.name = stixSDO.name;
+        this.sortName = stixSDO.x_disarm_name_en || stixSDO.name;
         this.description = stixSDO?.description ?? '';
         this.created = stixSDO.created;
         this.modified = stixSDO.modified;

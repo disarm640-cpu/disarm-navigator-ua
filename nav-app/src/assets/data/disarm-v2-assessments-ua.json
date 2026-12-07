@@ -180,7 +180,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Impact on Asset"
   },
   {
    "type": "attack-pattern",
@@ -213,7 +214,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Increase Asset Legitimacy"
   },
   {
    "type": "attack-pattern",
@@ -246,7 +248,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Persist in the Information Space"
   },
   {
    "type": "attack-pattern",
@@ -279,7 +282,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Conceal Presence of Coordination"
   },
   {
    "type": "attack-pattern",
@@ -312,7 +316,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Conceal Digital Infrastructure"
   },
   {
    "type": "attack-pattern",
@@ -345,7 +350,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Impact on Publication"
   },
   {
    "type": "attack-pattern",
@@ -378,7 +384,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Maximise Exposure to Publication"
   },
   {
    "type": "attack-pattern",
@@ -411,7 +418,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Impact on Campaign"
   },
   {
    "type": "attack-pattern",
@@ -444,7 +452,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Break Association with Content"
   },
   {
    "type": "attack-pattern",
@@ -477,7 +486,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Conceal Operational Activity"
   },
   {
    "type": "attack-pattern",
@@ -510,7 +520,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Conceal Sponsorship of Activity"
   },
   {
    "type": "attack-pattern",
@@ -543,7 +554,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Distance Individuals from Operation"
   },
   {
    "type": "attack-pattern",
@@ -576,7 +588,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Negative Reputational Impact"
   },
   {
    "type": "attack-pattern",
@@ -609,7 +622,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Target of Activity Defamed"
   },
   {
    "type": "attack-pattern",
@@ -642,7 +656,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Target of Activity Undermined"
   },
   {
    "type": "attack-pattern",
@@ -675,7 +690,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Target of Activity Discredited"
   },
   {
    "type": "attack-pattern",
@@ -708,7 +724,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Target of Activity Polarised"
   },
   {
    "type": "attack-pattern",
@@ -741,7 +758,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Positive Reputational Impact"
   },
   {
    "type": "attack-pattern",
@@ -774,7 +792,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Target of Activity Reputation Increased"
   },
   {
    "type": "attack-pattern",
@@ -807,7 +826,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Target of Activity Reputation Defended"
   },
   {
    "type": "attack-pattern",
@@ -840,7 +860,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Target of Activity Prestige Increased"
   },
   {
    "type": "attack-pattern",
@@ -873,7 +894,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Support Cultivated for Target of Activity"
   },
   {
    "type": "attack-pattern",
@@ -906,7 +928,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Supporters of Target of Activity Energised"
   },
   {
    "type": "attack-pattern",
@@ -939,7 +962,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Supporters Recruited for Target of Activity"
   },
   {
    "type": "attack-pattern",
@@ -972,7 +996,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Behaviour which is Target of Activity is Justified"
   },
   {
    "type": "attack-pattern",
@@ -1005,7 +1030,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Impact on Narrative"
   },
   {
    "type": "attack-pattern",
@@ -1038,7 +1064,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Increases Perceived Legitimacy of Narrative"
   },
   {
    "type": "attack-pattern",
@@ -1071,7 +1098,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Introduces Another Narrative which Competes with Target Narrative"
   },
   {
    "type": "attack-pattern",
@@ -1104,7 +1132,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Suppresses Reach of Narrative"
   },
   {
    "type": "attack-pattern",
@@ -1137,7 +1166,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Increases Perceived Popularity of Narrative"
   },
   {
    "type": "attack-pattern",
@@ -1170,7 +1200,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Distracts from Narrative"
   },
   {
    "type": "attack-pattern",
@@ -1203,7 +1234,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Financial Impact"
   },
   {
    "type": "attack-pattern",
@@ -1236,7 +1268,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Stocks of Target of Activity Negatively Impacted"
   },
   {
    "type": "attack-pattern",
@@ -1269,7 +1302,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Stocks of Target of Activity Positively Impacted"
   },
   {
    "type": "attack-pattern",
@@ -1302,7 +1336,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Funds Raised for Target of Activity"
   },
   {
    "type": "attack-pattern",
@@ -1335,7 +1370,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Receive Funds from Target of Activity"
   },
   {
    "type": "attack-pattern",
@@ -1368,7 +1404,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject's Funding Negatively Impacted"
   },
   {
    "type": "attack-pattern",
@@ -1401,7 +1438,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Exhausts Subject's Resources"
   },
   {
    "type": "attack-pattern",
@@ -1434,7 +1472,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Geopolitical Impact"
   },
   {
    "type": "attack-pattern",
@@ -1467,7 +1506,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Economic Geopolitical Advantage"
   },
   {
    "type": "attack-pattern",
@@ -1500,7 +1540,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Domestic Political Advantage"
   },
   {
    "type": "attack-pattern",
@@ -1533,7 +1574,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Impact on Behaviour"
   },
   {
    "type": "attack-pattern",
@@ -1566,7 +1608,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Decision to Act Influenced by Activity"
   },
   {
    "type": "attack-pattern",
@@ -1599,7 +1642,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Dissuades Action"
   },
   {
    "type": "attack-pattern",
@@ -1632,7 +1676,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Thwarts Action"
   },
   {
    "type": "attack-pattern",
@@ -1665,7 +1710,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Action Taken in Response to Activity"
   },
   {
    "type": "attack-pattern",
@@ -1698,7 +1744,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Emotional Impact"
   },
   {
    "type": "attack-pattern",
@@ -1731,7 +1778,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Admiration Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -1764,7 +1812,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Adoration Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -1797,7 +1846,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Aesthetic Appreciation Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -1830,7 +1880,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Amusement Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -1863,7 +1914,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Anger Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -1896,7 +1948,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Anxiety Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -1929,7 +1982,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Awe Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -1962,7 +2016,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Awkwardness Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -1995,7 +2050,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Boredom Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2028,7 +2084,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Calmness Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2061,7 +2118,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Confusion Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2094,7 +2152,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Craving Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2127,7 +2186,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Disgust Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2160,7 +2220,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Empathic Pain Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2193,7 +2254,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Entrancement Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2226,7 +2288,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Excitement Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2259,7 +2322,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Fear Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2292,7 +2356,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Horror Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2325,7 +2390,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Interest Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2358,7 +2424,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Joy Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2391,7 +2458,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Nostalgia Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2424,7 +2492,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Relief Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2457,7 +2526,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Romance Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2490,7 +2560,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Sadness Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2523,7 +2594,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Satisfaction Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2556,7 +2628,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Sexual Desire Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2589,7 +2662,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Feeling of Surprise Evoked in Subject"
   },
   {
    "type": "attack-pattern",
@@ -2622,7 +2696,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Impact on Information Ecosystem"
   },
   {
    "type": "attack-pattern",
@@ -2655,7 +2730,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Spread Hate"
   },
   {
    "type": "attack-pattern",
@@ -2688,7 +2764,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Degrade Quality of Information Ecosystem"
   },
   {
    "type": "attack-pattern",
@@ -2721,7 +2798,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Causes Loss of Existing Information"
   },
   {
    "type": "attack-pattern",
@@ -2754,7 +2832,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Causes Subject to Disengage"
   },
   {
    "type": "attack-pattern",
@@ -2787,7 +2866,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Disengages from Information Ecosystem"
   },
   {
    "type": "attack-pattern",
@@ -2820,7 +2900,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Disengages from Community"
   },
   {
    "type": "attack-pattern",
@@ -2853,7 +2934,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Disengages from Cause"
   },
   {
    "type": "attack-pattern",
@@ -2886,7 +2968,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Declines to Start Sharing Information"
   },
   {
    "type": "attack-pattern",
@@ -2919,7 +3002,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Ceases Sharing Information"
   },
   {
    "type": "attack-pattern",
@@ -2952,7 +3036,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Self-Censors when Sharing Information"
   },
   {
    "type": "attack-pattern",
@@ -2985,7 +3070,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject's Audience Disengages with Information Shared by Subject"
   },
   {
    "type": "attack-pattern",
@@ -3018,7 +3104,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Develops Informational Learned Helplessness"
   },
   {
    "type": "attack-pattern",
@@ -3051,7 +3138,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Impact on Subject's Freedom"
   },
   {
    "type": "attack-pattern",
@@ -3084,7 +3172,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Restricts Subject's Freedom of Expression"
   },
   {
    "type": "attack-pattern",
@@ -3117,7 +3206,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Restricts Subject's Freedom of Movement and Residence"
   },
   {
    "type": "attack-pattern",
@@ -3150,7 +3240,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Restricts Subject's Academic Freedom"
   },
   {
    "type": "attack-pattern",
@@ -3183,7 +3274,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Restricts Subject's Media Freedom"
   },
   {
    "type": "attack-pattern",
@@ -3216,7 +3308,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Restricts Subject's Access to Information"
   },
   {
    "type": "attack-pattern",
@@ -3249,7 +3342,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Restricts Legally Protected Freedom"
   },
   {
    "type": "attack-pattern",
@@ -3282,7 +3376,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Deprives Subject of Liberty"
   },
   {
    "type": "attack-pattern",
@@ -3315,7 +3410,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Interferes with Subject's Private and Family Life"
   },
   {
    "type": "attack-pattern",
@@ -3348,7 +3444,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Compromises Subject's Personal Data"
   },
   {
    "type": "attack-pattern",
@@ -3381,7 +3478,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Restricts Subject's Freedom of Religion or Belief"
   },
   {
    "type": "attack-pattern",
@@ -3414,7 +3512,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Restricts Subject's Freedom of Assembly"
   },
   {
    "type": "attack-pattern",
@@ -3447,7 +3546,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Restricts Subject's Freedom of Association"
   },
   {
    "type": "attack-pattern",
@@ -3480,7 +3580,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Restricts Subject's Artistic Freedom"
   },
   {
    "type": "attack-pattern",
@@ -3513,7 +3614,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Restricts Subject's Access to Education"
   },
   {
    "type": "attack-pattern",
@@ -3546,7 +3648,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Restricts Subject's Freedom to Work"
   },
   {
    "type": "attack-pattern",
@@ -3579,7 +3682,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Restricts Subject's Freedom to Conduct a Business"
   },
   {
    "type": "attack-pattern",
@@ -3612,7 +3716,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Restricts Subject's Use of Property"
   },
   {
    "type": "attack-pattern",
@@ -3645,7 +3750,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activity Undermines Subject's Protection from Forced Return"
   },
   {
    "type": "attack-pattern",
@@ -3678,7 +3784,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Physical Impacts on Individuals"
   },
   {
    "type": "attack-pattern",
@@ -3711,7 +3818,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Physically Injured"
   },
   {
    "type": "attack-pattern",
@@ -3744,7 +3852,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Subjected to Physical Sexual Violence"
   },
   {
    "type": "attack-pattern",
@@ -3777,7 +3886,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject's Physical Health Deteriorates"
   },
   {
    "type": "attack-pattern",
@@ -3810,7 +3920,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Self-Harms"
   },
   {
    "type": "attack-pattern",
@@ -3843,7 +3954,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Dies by Suicide"
   },
   {
    "type": "attack-pattern",
@@ -3876,7 +3988,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Killed"
   },
   {
    "type": "attack-pattern",
@@ -3909,7 +4022,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Dies"
   },
   {
    "type": "attack-pattern",
@@ -3942,7 +4056,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Physically Detained"
   },
   {
    "type": "attack-pattern",
@@ -3975,7 +4090,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Forced to Relocate"
   },
   {
    "type": "attack-pattern",
@@ -4008,7 +4124,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Impact on Relationships"
   },
   {
    "type": "attack-pattern",
@@ -4041,7 +4158,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject's Family Relationships Damaged"
   },
   {
    "type": "attack-pattern",
@@ -4074,7 +4192,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Loses Employment"
   },
   {
    "type": "attack-pattern",
@@ -4107,7 +4226,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Excluded from Profession"
   },
   {
    "type": "attack-pattern",
@@ -4140,7 +4260,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Excluded from Community"
   },
   {
    "type": "attack-pattern",
@@ -4173,7 +4294,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject's Associates Distance Themselves from Subject"
   },
   {
    "type": "attack-pattern",
@@ -4206,7 +4328,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Loses Access to Support Network"
   },
   {
    "type": "attack-pattern",
@@ -4239,7 +4362,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject's Service Providers Withdraw Service"
   },
   {
    "type": "attack-pattern",
@@ -4272,7 +4396,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject's Customers Withdraw Custom"
   },
   {
    "type": "attack-pattern",
@@ -4305,7 +4430,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Delivery Techniques"
   },
   {
    "type": "attack-pattern",
@@ -4338,7 +4464,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Collaborating Assets Seed and Ping a Target"
   },
   {
    "type": "attack-pattern",
@@ -4371,7 +4498,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Crowd Out Contributions to an Information Space"
   },
   {
    "type": "attack-pattern",
@@ -4404,7 +4532,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Publish Material Unrelated to a Campaign Narrative"
   },
   {
    "type": "attack-pattern",
@@ -4437,7 +4566,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Psychological Techniques"
   },
   {
    "type": "attack-pattern",
@@ -4470,7 +4600,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Coercion by Proxy"
   },
   {
    "type": "attack-pattern",
@@ -4503,7 +4634,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Harassment Techniques"
   },
   {
    "type": "attack-pattern",
@@ -4536,7 +4668,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Harass"
   },
   {
    "type": "attack-pattern",
@@ -4569,7 +4702,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Harass en Masse"
   },
   {
    "type": "attack-pattern",
@@ -4602,7 +4736,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Dox"
   },
   {
    "type": "attack-pattern",
@@ -4635,7 +4770,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Identify a Target to an Audience Likely to Act"
   },
   {
    "type": "attack-pattern",
@@ -4668,7 +4804,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Disrupt Event"
   },
   {
    "type": "attack-pattern",
@@ -4701,7 +4838,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "US DOJ Malign Foreign Influence Campaign Cycle Assessment"
   },
   {
    "type": "attack-pattern",
@@ -4734,7 +4872,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Research Campaign Cycle Phase"
   },
   {
    "type": "attack-pattern",
@@ -4767,7 +4906,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Position Campaign Cycle Phase"
   },
   {
    "type": "attack-pattern",
@@ -4800,7 +4940,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Tasking Campaign Cycle Phase"
   },
   {
    "type": "attack-pattern",
@@ -4833,7 +4974,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Produce Campaign Cycle Phase"
   },
   {
    "type": "attack-pattern",
@@ -4866,7 +5008,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Publish Campaign Cycle Phase"
   },
   {
    "type": "attack-pattern",
@@ -4899,7 +5042,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Amplify Campaign Cycle Phase"
   },
   {
    "type": "attack-pattern",
@@ -4932,7 +5076,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Calibrate Campaign Cycle Phase"
   },
   {
    "type": "attack-pattern",
@@ -4965,7 +5110,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Cognitive Vulnerability"
   },
   {
    "type": "attack-pattern",
@@ -4998,7 +5144,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Illusory Truth Effect"
   },
   {
    "type": "attack-pattern",
@@ -5031,7 +5178,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Technical Vulnerability"
   },
   {
    "type": "attack-pattern",
@@ -5064,7 +5212,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Low Quality Non-English Language Moderation"
   },
   {
    "type": "attack-pattern",
@@ -5097,7 +5246,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Financial Vulnerability"
   },
   {
    "type": "attack-pattern",
@@ -5130,7 +5280,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Structural Financial Dependence"
   },
   {
    "type": "attack-pattern",
@@ -5163,7 +5314,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Social Vulnerability"
   },
   {
    "type": "attack-pattern",
@@ -5196,7 +5348,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subject Lacks Necessary Support Network"
   },
   {
    "type": "attack-pattern",
@@ -5229,7 +5382,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Information Vulnerability"
   },
   {
    "type": "attack-pattern",
@@ -5262,7 +5416,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Information Vacuum"
   },
   {
    "type": "attack-pattern",
@@ -5295,7 +5450,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Echo Chamber"
   },
   {
    "type": "attack-pattern",
@@ -5328,7 +5484,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Participant Motive"
   },
   {
    "type": "attack-pattern",
@@ -5361,7 +5518,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Ideologically Aligned Participant"
   },
   {
    "type": "attack-pattern",
@@ -5394,7 +5552,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Paid Participant"
   },
   {
    "type": "attack-pattern",
@@ -5427,7 +5586,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Emotionally Motivated Participant"
   },
   {
    "type": "attack-pattern",
@@ -5460,7 +5620,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Participant Awareness"
   },
   {
    "type": "attack-pattern",
@@ -5493,7 +5654,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Participant Unaware of Contribution to Campaign"
   },
   {
    "type": "attack-pattern",
@@ -5526,7 +5688,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Participant Aware of Contribution to Campaign"
   },
   {
    "type": "attack-pattern",
@@ -5559,7 +5722,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Alignment with Actor Goals"
   },
   {
    "type": "attack-pattern",
@@ -5592,7 +5756,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Aligned with Actor Goals"
   },
   {
    "type": "attack-pattern",
@@ -5625,7 +5790,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Opposed to Actor Goals"
   },
   {
    "type": "attack-pattern",
@@ -5658,7 +5824,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Action Aligned with Actor Goals"
   },
   {
    "type": "attack-pattern",
@@ -5691,7 +5858,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Action Opposed to Actor Goals"
   },
   {
    "type": "attack-pattern",
@@ -5724,7 +5892,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Targeting Intentionality"
   },
   {
    "type": "attack-pattern",
@@ -5757,7 +5926,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Intended Target of Activity"
   },
   {
    "type": "attack-pattern",
@@ -5790,7 +5960,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Proxy Target of Activity"
   },
   {
    "type": "attack-pattern",
@@ -5823,7 +5994,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Unintended Subject of Activity"
   },
   {
    "type": "attack-pattern",
@@ -5856,7 +6028,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Impact Intentionality"
   },
   {
    "type": "attack-pattern",
@@ -5889,7 +6062,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Intended Impact"
   },
   {
    "type": "attack-pattern",
@@ -5922,7 +6096,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Unintended Impact"
   },
   {
    "type": "attack-pattern",
@@ -5955,7 +6130,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Participant Exposure"
   },
   {
    "type": "attack-pattern",
@@ -5988,7 +6164,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Direct Recipient of Activity"
   },
   {
    "type": "attack-pattern",
@@ -6021,7 +6198,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Observer of Activity"
   },
   {
    "type": "attack-pattern",
@@ -6054,7 +6232,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Impact Duration"
   },
   {
    "type": "attack-pattern",
@@ -6087,7 +6266,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Fleeting Impact"
   },
   {
    "type": "attack-pattern",
@@ -6120,7 +6300,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Lasting Impact"
   },
   {
    "type": "attack-pattern",
@@ -6153,7 +6334,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Permanent Impact"
   },
   {
    "type": "relationship",

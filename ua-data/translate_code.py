@@ -113,6 +113,18 @@ EDITS = {
         ("\"The overview below indicates either the number of techniques you have reviewed in a section, if you have skipped a section, or if there are no techniques to review in that section. Annotations mapped to the current version have been saved to the new layer.\\n\\nVerify your changes and click 'Done' to complete the layer upgrade workflow. Once completed you cannot return to this workflow.\"",
          "'Нижче для кожного розділу показано, скільки технік ви переглянули, чи розділ пропущено, чи в ньому нічого переглядати. Анотації, перенесені на поточну версію, збережено в новому шарі.\\n\\nПеревірте зміни й натисніть «Готово», щоб завершити оновлення шару. Після цього повернутися до майстра не вийде.'"),
     ],
+    'app/classes/stix/stix-object.ts': [
+        ('    public readonly name: string; // name of object\n',
+         '    public readonly name: string; // name of object\n'
+         '    public readonly sortName: string; // ua: original English name, used for sorting so the order matches the original navigator\n'),
+        ('        this.name = stixSDO.name;\n',
+         '        this.name = stixSDO.name;\n'
+         '        this.sortName = stixSDO.x_disarm_name_en || stixSDO.name;\n'),
+    ],
+    'app/classes/view-model.ts#all': [
+        ('technique1.name.localeCompare(technique2.name)', 'technique1.sortName.localeCompare(technique2.sortName)'),
+        ('technique2.name.localeCompare(technique1.name)', 'technique2.sortName.localeCompare(technique1.sortName)'),
+    ],
     'assets/config.json': [
         ('"display_name": "search & multiselect"', '"display_name": "пошук і виділення"'),
         ('"display_name": "deselect techniques"', '"display_name": "зняти виділення"'),

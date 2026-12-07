@@ -922,22 +922,22 @@ export class ViewModel {
     private sortingAlgorithm(technique1: Technique, technique2: Technique, score1: number, score2: number) {
         switch (this.sorting) {
             case 1: // Z-A
-                return technique2.name.localeCompare(technique1.name);
+                return technique2.sortName.localeCompare(technique1.sortName);
             case 2: // 1-2
                 if (score1 === score2) {
-                    return technique1.name.localeCompare(technique2.name);
+                    return technique1.sortName.localeCompare(technique2.sortName);
                 } else {
                     return score1 - score2;
                 }
             case 3: // 2-1
                 if (score1 === score2) {
-                    return technique1.name.localeCompare(technique2.name);
+                    return technique1.sortName.localeCompare(technique2.sortName);
                 } else {
                     return score2 - score1;
                 }
             case 0: // A-Z
             default:
-                return technique1.name.localeCompare(technique2.name);
+                return technique1.sortName.localeCompare(technique2.sortName);
         }
     }
 
