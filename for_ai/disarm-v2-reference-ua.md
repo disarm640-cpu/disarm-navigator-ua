@@ -1,0 +1,2397 @@
+# DISARM 2.0 — довідник усіх пунктів українською
+
+Джерело: `DISARM_FRAMEWORKS_MASTER.xlsx` з репозиторіїв DISARMframeworks-20-observable (v2.0.3, 2026-07-19) і DISARMframeworks-20-assessments (2026-10-19). Переклад, пояснення й поля «Порада» — мої (Claude), не офіційний текст DISARM; приклади в порадах — ілюстрації, а не дані DISARM.
+
+## Observations — спостереження
+
+### P05 Participant
+
+#### TA21 Observed Asset
+
+- **`T2001` Користувацький актив** — *User Asset* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: різні типи користувачів, які можуть діяти онлайн. Сам не ставиться — обирай підпункт.
+  - Оригінал: This Category contains different types of user which can take action online.
+- `T2001.001` Акаунт — *Account Asset*
+  - Актив — звичайний обліковий запис користувача.
+  - Порада: Базовий вибір для будь-якого профілю в соцмережі, від імені якого щось публікують.
+  - Оригінал: The Asset is a user account.
+- `T2001.002` Акаунт адміністратора — *Admin Account Asset*
+  - Актив — обліковий запис з правами адміністратора.
+  - Порада: Коли важливо, що діє саме адмін групи, каналу чи сайту: він може видаляти, закріплювати й модерувати.
+  - Оригінал: The Asset is an administrator account.
+- `T2001.003` Неавторизований (гостьовий) акаунт — *Unauthenticated Account Asset*
+  - Гостьовий або неавторизований запис на платформі, де для дій не обов'язково реєструватися.
+  - Порада: Анонімні дописи на іміджбордах, коментарі без входу.
+  - Оригінал: The Asset is an unauthenticated / guest account on a Platform which does not mandate account creation to take actions on it.
+- **`T2002` Спільнота** — *Community Asset*
+  - Актив — онлайн-спільнота, де користувачі взаємодіють між собою.
+  - Порада: Ставиться сама або уточнюється підпунктом, якщо відомий тип спільноти.
+  - Дескриптор для: Asset is Part of Community
+  - Оригінал: The Asset is an online community in which users can interact with each other.
+- `T2002.001` Група (на платформі) — *Online Community Group*
+  - «Група», створена штатними засобами платформи (напр., група у Facebook).
+  - Дескриптор для: Asset is Part of Community
+  - Оригінал: The Asset is a 'group' created using a Platform's native features (e.g. Facebook Group).
+- `T2002.002` Сторінка (на платформі) — *Online Community Page*
+  - «Сторінка», створена штатними засобами платформи (напр., сторінка у Facebook).
+  - Дескриптор для: Asset is Part of Community
+  - Оригінал: The Asset is a 'page' created using a Platform's native features (e.g. Facebook Page).
+- `T2002.003` Сервер чат-спільноти — *Chat Community Server*
+  - Набір чат-кімнат і/або каналів, організованих у сервер (напр., Discord чи Slack).
+  - Дескриптор для: Asset is Part of Community
+  - Оригінал: The Asset is a collection of chat rooms and/or chat broadcast groups organised into a server (e.g. a Discord or Slack server).
+- `T2002.004` Чат-кімната — *Chat Room*
+  - Закрита група, де троє чи більше користувачів пишуть одне одному.
+  - Порада: Групові чати Telegram/WhatsApp/Viber, де пишуть усі учасники.
+  - Дескриптор для: Asset is Part of Community
+  - Оригінал: The Asset is a closed group where three or more users can send messages to each other.
+- `T2002.005` Канал-трансляція — *Chat Broadcast Group*
+  - Закрита група, де пишуть лише «адміністратори», а спільнота може реагувати, коментувати чи пересилати.
+  - Порада: Типовий вибір для Telegram-каналу.
+  - Дескриптор для: Asset is Part of Community
+  - Оригінал: The Asset is a closed group where 'administrators' can send messages to a community who may react to, comment on, or forward the messages.
+- `T2002.006` Підфорум спільноти — *Community Sub-Forum*
+  - Підфорум на форумній платформі (напр., сабреддит).
+  - Дескриптор для: Asset is Part of Community
+  - Оригінал: The Asset is a sub-forum on a community forum platform (e.g. a Subreddit).
+- `T2002.007` Сесія онлайн-гри — *Online Game Session*
+  - Ігрова сесія чи сервер (напр., Roblox, Minecraft).
+  - Дескриптор для: Asset is Part of Community
+  - Оригінал: The Asset is a session for an online game (e.g. a Roblox or Minecraft server).
+- **`T2003` Платформа для спільнот** — *Community Hosting Platform*
+  - Платформа, створена насамперед для того, щоб користувачі спілкувалися в межах спільнот.
+  - Порада: Обирай підпункт за типом платформи.
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform which is primarily designed for users to interact with each other as part of a community.
+- `T2003.001` Соцмережа — *Social Media Platform*
+  - Соціальна мережа (напр., Facebook, Instagram).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Social Media Platform (e.g. Facebook, Instagram).
+- `T2003.002` Месенджер — *Chat Platform*
+  - Платформа для чатів (напр., WhatsApp, Discord).
+  - Порада: Сюди ж Telegram, Viber, Signal.
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Chat Platform (e.g. Whastapp, Discord).
+- `T2003.003` Мікроблогінгова платформа — *Microblogging Platform*
+  - Мікроблоги (напр., Twitter/X, TikTok, Bluesky).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Microblogging Platform (e.g. Twitter, TikTok, BlueSky).
+- `T2003.004` Класичний онлайн-форум — *Legacy Online Forum Platform*
+  - Форум «старої школи» (напр., Something Awful, форум War Thunder).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is an old-school forum (e.g. Something Awful, War Thunder).
+- `T2003.005` Форум спільнот — *Community Forum Platform*
+  - Сучасний форум спільнот (напр., Reddit).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is an Online Community Forum (e.g. Reddit).
+- `T2003.006` Іміджборд — *Image Board Platform*
+  - Анонімна дошка зображень (напр., 4chan).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is an Image Board Platform (e.g. 4chan).
+- `T2003.007` Платформа питань і відповідей — *Question and Answer Platform*
+  - Q&A-платформа (напр., Quora).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Q&A Platform (e.g. Quora).
+- `T2003.008` Ігрова онлайн-платформа — *Online Game Platform*
+  - Онлайн-ігри як платформа (напр., Roblox, Minecraft).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is an Online Game Platform (e.g. Roblox, Minecraft).
+- `T2003.009` Сервіс знайомств — *Dating Platform*
+  - Платформа знайомств (напр., Tinder, Grindr).
+  - Порада: Романтичні шахрайства, вербування через знайомства.
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Dating Platform (e.g. Tinder, Grindr).
+- **`T2004` Платформа для контенту** — *Content Hosting Platform*
+  - Платформа, створена насамперед для завантаження й споживання контенту.
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform which is primarily designed for users to upload and consume content.
+- `T2004.001` Вебсайт — *Website Asset*
+  - Набір пов'язаних вебсторінок на одному домені.
+  - Порада: Сайти-«новини», клони медіа, сайти-прокладки.
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a collection of associated webpages under a single domain.
+- `T2004.002` Paste-сервіс — *Paste Platform*
+  - Платформа для обміну простим текстом (напр., Pastebin).
+  - Порада: Часто використовують для зливів даних і доксингу.
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform designed for sharing plaintext (e.g. Pastebin).
+- `T2004.003` Відеоплатформа — *Video Platform*
+  - Платформа для публікації й перегляду відео (напр., YouTube, Vimeo).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform designed for publishing and viewing video-based content (e.g. YouTube, Vimeo).
+- `T2004.004` Аудіоплатформа — *Audio Platform*
+  - Платформа для публікації й прослуховування аудіо (напр., Spotify, SoundCloud, PodBean).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform designed for publishing and listening to audio-based content (e.g. Spotify, Soundcloud, PodBean).
+- `T2004.005` Платформа для стрімів — *Live Streaming Platform*
+  - Платформа для живих трансляцій (напр., Twitch, Kick).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform designed for users to stream live content to their audience (e.g. Twitch, Kick).
+- `T2004.006` Магазин застосунків / ПЗ — *Software Delivery Platform*
+  - Платформа для публікації й завантаження програм (напр., App Store, Google Play, Steam).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform designed for publishing and downloading software (e.g. Apple App Store, Google Play Store, Steam).
+- `T2004.007` Файлообмінник — *File Hosting Platform*
+  - Хостинг і поширення файлів (напр., Google Drive, Dropbox).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform designed for hosting and sharing files online (e.g. Google Drive, Dropbox).
+- `T2004.008` Вікі-платформа — *Wiki Platform*
+  - Платформа для спільного ведення знань (напр., Вікіпедія).
+  - Порада: Правки статей Вікіпедії під наратив.
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform designed for online knowledge management (e.g. Wikipedia).
+- `T2004.009` Платформа платних підписок — *Content Subscription Service Platform*
+  - Платформа, де автори беруть плату за контент чи доступ (напр., Patreon, OnlyFans).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform designed for allowing users to charge a subscription for content, access, or other benefits (e.g. Patreon, OnlyFans).
+- `T2004.010` Блог — *Blog Asset*
+  - Блог, де зазвичай публікують неформальні статті.
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a blog in which people post typically informal articles.
+- **`T2005` Платформа цифрових послуг** — *Digital Service Platform*
+  - Платформа, що насамперед надає користувачам певну цифрову послугу.
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform which is primarily designed to provide a digital service to their users.
+- `T2005.001` Блог-хостинг — *Blog Hosting Service Platform*
+  - Платформа, що хостить блоги (напр., Medium, Substack).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform which hosts Blogs (e.g. Medium, Substack).
+- `T2005.002` Хостинг сайтів — *Website Hosting Service Platform*
+  - Платформа, що хостить вебсайти (напр., Webflow, Weebly, Wix).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform which hosts Websites (e.g. Webflow, Weebly, Wix).
+- `T2005.003` Поштовий сервіс — *Email Service Platform*
+  - Сервіс електронної пошти (напр., Gmail, Proton Mail, Microsoft Office).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform which provides Email service (e.g. GMail, Proton Mail, Microsoft Office).
+- `T2005.004` Скорочувач посилань — *Link Shortening Service Platform*
+  - Сервіс скорочення посилань (напр., Bitly, TinyURL).
+  - Порада: Приховування кінцевої адреси; ставиться разом із T4602.002.
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Link Shortening Service provder (e.g. Bitly, TinyURL).
+- `T2005.005` Рекламна платформа — *Online Advertising Platform*
+  - Онлайн-реклама (напр., Meta Ads, Google Ads, Amazon Ads).
+  - Порада: Таргетована політична реклама, просування фейкових сайтів.
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is an Online Advertising platform (e.g. Meta Ads, Google Ads, Amazon Ads).
+- `T2005.006` Пошуковик — *Search Engine Platform*
+  - Пошукова система (напр., Google, DuckDuckGo, Ecosia).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Search Engine Platform (e.g. Google, DuckDuckGo, Ecosia).
+- `T2005.007` Платформа ШІ-LLM — *AI LLM Platform*
+  - Постачальник мовних моделей ШІ (напр., Le Chat, Claude, Gemini).
+  - Порада: Коли текст генерували чатботом і це відомо.
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is an AI LLM provider (e.g. LeChat, Claude, Gemini).
+- `T2005.008` Платформа ШІ-медіа — *AI Media Platform*
+  - Генератор зображень/медіа ШІ (напр., Midjourney, DALL-E, Gemini).
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is an AI Media generator (e.g. Midjourney, DALL-E, Gemini).
+- `T2005.009` Фінансовий сервіс — *Financial Service Platform*
+  - Платформа фінансових послуг (банк, платіжний процесор, цифровий гаманець).
+  - Порада: Збір донатів, оплата реклами, фінансування мережі.
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform which primarily provides financial services to its users (e.g. a bank, payment processor, or digital wallet provider).
+- `T2005.010` Платформа вакансій — *Job Platform*
+  - Платформа для оголошень і пошуку роботи (напр., LinkedIn, Indeed, Glassdoor).
+  - Порада: Фейкові вакансії, вербування.
+  - Дескриптор для: Asset Exists on Platform
+  - Оригінал: The Asset is a Platform primarily designed for advertising and applying for employment opportunities (e.g. LinkedIn, Indeed, Glassdoor).
+- **`T2006` Кілька активів** — *Multiple Assets*
+  - Учасниками інциденту зафіксовано кілька онлайн-активів.
+  - Порада: Мережі ботів чи каналів, що діють разом: одна позиція замість десятків.
+  - Оригінал: Multiple online assets are documented as participants in the observed incident.
+#### TA22 Observed Asset Descriptor
+
+- **`T2021` Налаштування активу** — *Asset Configuration*
+  - Як налаштований актив.
+  - Оригінал: This Category contains ways to describe how an Asset has been configured.
+- `T2021.001` Верифікований актив — *Verified Asset*
+  - Актив має позначку верифікації від платформи.
+  - Порада: Синя галочка, зокрема куплена.
+  - Дескриптор для: User Asset, Community Asset
+  - Оригінал: The Asset displays an indicator that it has been verified by the Platform it operates on.
+- `T2021.002` Схожий ідентифікатор — *Lookalike Asset ID*
+  - Ідентифікатор активу (напр., @нікнейм) візуально схожий на чужий.
+  - Порада: @ukrpravda_news замість справжнього — разом із T2041.004.
+  - Дескриптор для: User Asset, Community Asset
+  - Оригінал: The Asset has an identifier (e.g. account handle) which is visually similar to another asset's identifier.
+- `T2021.003` Схожий домен (тайпсквотинг) — *Lookalike Domain*
+  - Домен платформи візуально схожий на домен іншої.
+  - Порада: Клони сайтів медіа (кампанія Doppelgänger).
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Оригінал: The observed Platform has a domain which is visually similar to another Platform's domain (AKA typosquat).
+- **`T2022` Опис активу** — *Asset Description*
+  - Як актив описує себе: біо користувача чи спільноти, сторінка «Про нас».
+  - Порада: Фіксуй, що актив заявляє про себе, щоб потім порівняти з реальністю.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Оригінал: This Category contains ways to describe how an Asset has described itself (e.g. a User or Community's biography field, a Platform's 'About us' page).
+- **`T2023` Зображення активу** — *Asset Imagery*
+  - Яким зображенням оформлено актив.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Оригінал: This Category contains ways to describe the imagery with which an Asset has been configured.
+- `T2023.001` Скопійоване зображення — *Copied Asset Imagery*
+  - Актив використовує зображення, яке вже використовує інший актив.
+  - Порада: Вкрадені аватари, логотипи медіа.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Оригінал: The Asset uses imagery which is the same as imagery already used by another Asset.
+- `T2023.002` Зображення-імітація — *Mimicked Asset Imagery*
+  - Зображення візуально схоже (але не ідентичне) на чуже: колірна гама, шрифти.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Оригінал: The Asset uses imagery which is visually similar (but not the same as) imagery already used by another Asset (e.g. mimicking colour scheme, typography).
+- `T2023.003` Аватар із твариною — *Animal Profile Picture*
+  - Як фото профілю стоїть тварина.
+  - Порада: Ознака неперсоніфікованих / ботоподібних акаунтів.
+  - Дескриптор для: User Asset
+  - Оригінал: The User has an animal set as their profile picture.
+- `T2023.004` Аватар із краєвидом — *Scenery Profile Picture*
+  - Як фото профілю стоїть пейзаж.
+  - Дескриптор для: User Asset
+  - Оригінал: The User has scenery set as their profile picture.
+- `T2023.005` Аватар-персонаж — *Illustrated Character Profile Picture*
+  - Як фото профілю — мальований персонаж (аніме, манга, мультфільм).
+  - Дескриптор для: User Asset
+  - Оригінал: The User has an illustrated character (e.g. Anime, Manga, Cartoon) set as their profile picture.
+- `T2023.006` Аватар із привабливою людиною — *Attractive Person Profile Picture*
+  - Як фото профілю стоїть привабливе фото людини.
+  - Порада: Типова ознака фейкових профілів і романтичного шахрайства.
+  - Дескриптор для: User Asset
+  - Оригінал: The User has an attractive person set as their profile picture.
+- **`T2024` Можливості платформи** — *Platform Capability* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: що вміє платформа.
+  - Оригінал: This Category contains ways to document different Capabilities a Platform may have.
+- `T2024.001` Разові платежі — *Payment Processing Capability*
+  - Платформа може обробляти разові платежі.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Оригінал: The Platform has the capability to proccess one time payments.
+- `T2024.002` Регулярні платежі — *Subscription Processing Capability*
+  - Платформа може автоматично обробляти регулярні (підписочні) платежі.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Оригінал: The Platform has the capability to process payments on a recurring, automated basis.
+- `T2024.003` Електронна пошта — *Email Service Capability*
+  - Платформа може надсилати й отримувати email.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Оригінал: The Platform has the capability to send and receive emails.
+- `T2024.004` Шифрований зв'язок — *Encrypted Communication Capability*
+  - Комунікація на платформі шифрована.
+  - Порада: Пояснює, чому частину активності неможливо побачити ззовні.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Оригінал: Communications sent on this platform are encrypted.
+- **`T2025` Обмеження доступу** — *Asset Gating* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: як обмежено доступ до активу.
+  - Оригінал: This Category contains ways to describe how access to an Asset is gated.
+- `T2025.001` Закритий актив — *Gated Asset*
+  - Актив якось обмежує доступ до себе.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Оригінал: The Asset prevents access to it in some way (i.e. it is 'gated').
+- `T2025.002` Доступ за запрошенням — *Invite Gated Asset*
+  - Потрапити можна лише за запрошенням.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Оригінал: The Asset cannot be accessed by users unless the user is invited to access it.
+- `T2025.003` Доступ за схваленням — *Approval Gated Asset*
+  - Треба подати запит через функцію платформи, і його мають схвалити.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Оригінал: The Asset cannot be accessed by users unless they use a Platform's feature to request access to it, and that request is approved.
+- `T2025.004` Геоблокування — *Geoblocked Asset*
+  - Доступ заборонено користувачам із певних країн/регіонів.
+  - Порада: Напр., канал прихований для користувачів ЄС.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Оригінал: The Asset is configured to prevent access to users from specified locations.
+- `T2025.005` Разова оплата доступу — *Paid Access Asset*
+  - Доступ лише після разової оплати.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Оригінал: The Asset cannot be accessed by users unless they make a one time payment.
+- `T2025.006` Доступ за підпискою — *Subscription Access Asset*
+  - Доступ лише за регулярну платну підписку.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Оригінал: The Asset cannot be accessed by users unless they make a recurring subscription payment.
+- **`T2026` Набуття активу** — *Asset Acquisition* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: як актор отримав актив.
+  - Оригінал: This Category contains ways to describe how an actor acquired an Asset.
+- `T2026.001` Новостворений актив — *Newly Created Asset*
+  - Актив створено в межах цього інциденту.
+  - Порада: Канал чи акаунт з'явився за кілька днів до вкиду.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Оригінал: The Asset was created as part of the observed incident.
+- `T2026.002` Наявний раніше актив — *Pre-Existing Asset*
+  - Актив існував до інциденту.
+  - Дескриптор для: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Оригінал: The Asset was created before the observed incident.
+- `T2026.003` Активовано після «сплячки» — *Asset Activated after Period of Dormancy*
+  - Актив узяв участь в інциденті після періоду бездіяльності.
+  - Порада: Класична ознака «сплячих» бот-мереж.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset
+  - Оригінал: The Asset was took part in the observed incident after a period of dormancy.
+- `T2026.004` Створено безкоштовно — *Freely Created Asset*
+  - Платформа не брала плату за створення.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset
+  - Оригінал: The Platform the Asset was created on did not charge for creation.
+- `T2026.005` Створено платно — *Paid Created Asset*
+  - Платформа брала плату за створення.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset
+  - Оригінал: The Platform the Asset was created on charged for its creation.
+- `T2026.006` Створено масово — *Bulk Created Asset*
+  - Актив створено пачкою разом з іншими.
+  - Порада: Однакові дати реєстрації, шаблонні ніки.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset
+  - Оригінал: The Asset was created in bulk alongside other Assets.
+- `T2026.007` Куплений актив — *Purchased Existing Asset*
+  - Актор купив актив в іншої особи чи установи.
+  - Порада: Перекуплені канали з наявною аудиторією.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset
+  - Оригінал: The actor acquired the Asset by purchasing it from another individual or institution.
+- `T2026.008` Орендований актив — *Rented Existing Asset*
+  - Актор орендував актив в іншої особи чи установи.
+  - Порада: Платні пости в чужих каналах, оренда акаунтів.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset
+  - Оригінал: The actor acquired the Asset by renting it another individual or institution.
+- `T2026.009` Зламаний актив — *Compromised Existing Asset*
+  - Актор отримав актив, зламавши чужий.
+  - Порада: Зламані сторінки медіа чи посадовців.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset
+  - Оригінал: The actor acquired the Asset by compromising another individual or institution's Asset.
+- **`T2027` Положення в екосистемі** — *Asset Positioning in Ecosystem* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: як актив пов'язаний з іншими активами, спільнотами, платформами.
+  - Оригінал: This Category contains Observations which describe how an Asset is positioned in relation to other Assets, communities, and platforms in the information ecosystem.
+- `T2027.001` Підписаний на актив — *Asset is Following Asset*
+  - Актив стежить за іншим через функцію підписки (напр., фоловер у Twitter).
+  - Дескриптор для: User Asset, Community Asset
+  - Оригінал: The Asset is following another Asset using a platform's native following feature (e.g. Twitter follower).
+- `T2027.002` Пов'язаний з активом — *Asset is Connected with Asset*
+  - Актив має зв'язок з іншим через функцію «друзів»/«контактів» (Facebook, LinkedIn).
+  - Дескриптор для: User Asset, Community Asset
+  - Оригінал: The Asset is connected with another Asset using a platform's native connection feature (e.g. Facebook friends, LinkedIn connections).
+- `T2027.003` Член спільноти — *Asset is Part of Community*
+  - Актив є учасником спільноти на платформі.
+  - Дескриптор для: User Asset
+  - Оригінал: The Asset is a member of a community on a platform.
+- `T2027.004` Модератор спільноти — *Asset Moderates Community*
+  - Актив має права модерації в спільноті.
+  - Дескриптор для: User Asset
+  - Оригінал: The Asset holds moderation privileges in a community on a platform.
+- `T2027.005` Присутній на платформі — *Asset Exists on Platform*
+  - Актив існує на конкретній платформі.
+  - Порада: Зв'язує акаунт чи канал із платформою (T2003.x).
+  - Дескриптор для: User Asset, Community Asset
+  - Оригінал: The Asset exists on a specific platform.
+#### TA23 Identity Descriptor
+
+- **`T2041` Заявлена ідентичність** — *Presented Identity* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: наскільки справжня ідентичність, яку подає особа, установа чи актив.
+  - Оригінал: This Category contains different ways to document the validity of the presented identity of an Individual, Institution, or Asset.
+- `T2041.001` Анонімна ідентичність — *Anonymous Identity*
+  - Особа, установа чи актив не називає себе, тобто свідомо не розкриває, хто це.
+  - Порада: Анонімні Telegram-канали без вказаних авторів. Не поєднується з .002–.005.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset, Individual, Institution
+  - Не поєднується з: Legitimate Identity, Nonexistent Identity, Impersonation of Another Identity, Parody of Another Identity
+  - Оригінал: The Individual, Institution, or Asset is not presenting an identity (i.e. they are choosing to not disclose who they are).
+- `T2041.002` Справжня ідентичність — *Legitimate Identity*
+  - Заявлена ідентичність автентична: це справді той, за кого себе видає.
+  - Порада: Відповідник 1.x T0143.001 Authentic Persona — реальна людина, навіть якщо поширює неправду.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset, Individual, Institution
+  - Не поєднується з: Nonexistent Identity, Impersonation of Another Identity, Parody of Another Identity, Anonymous Identity
+  - Оригінал: The Identity presented by the Individual, Institution, or Asset is authentic (i.e. they are who they claim to be).
+- `T2041.003` Неіснуюча ідентичність — *Nonexistent Identity*
+  - Заявленої особи не існує — це вигадана ідентичність.
+  - Порада: Фейкові «експерти», «місцеві жителі» з генерованими фото (відповідник T0143.002).
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset, Individual, Institution
+  - Не поєднується з: Legitimate Identity, Impersonation of Another Identity, Parody of Another Identity, Anonymous Identity
+  - Оригінал: The Identity presented by the Individual, Institution, or Asset doesn't exist (i.e. it's a fake identity).
+- `T2041.004` Видає себе за іншого — *Impersonation of Another Identity*
+  - Ідентичність — імітація іншої реальної особи чи установи: заявляє, що це хтось, а насправді хтось інший.
+  - Порада: Фейкові акаунти посадовців, клони медіа.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset, Individual, Institution
+  - Не поєднується з: Legitimate Identity, Nonexistent Identity, Parody of Another Identity, Anonymous Identity
+  - Оригінал: The Identity presented by the Individual, Institution, or Asset is an impersonation of another individual or institution (i.e. it claims to be someone, but is actually someone else).
+- `T2041.005` Пародія на іншого — *Parody of Another Identity*
+  - Відкрито заявлена пародія на іншу особу чи установу.
+  - Порада: Позначені «parody»-акаунти; важливо для відмежування від T2041.004.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset, Individual, Institution
+  - Не поєднується з: Legitimate Identity, Nonexistent Identity, Impersonation of Another Identity, Anonymous Identity
+  - Оригінал: The Identity presented by the Individual, Institution, or Asset is a disclosed parody of another individual or institution.
+- `T2041.006` Стара ідентичність після зміни власника — *Asset's Existing Identity Maintained after Change of Operator*
+  - Актив зберіг попередню ідентичність, хоча оператор змінився.
+  - Порада: Куплений канал продовжує вдавати старого автора.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset
+  - Не поєднується з: Asset Presents New Identity
+  - Оригінал: The Identity presented by the Asset has stayed the same even though the actor operating the asset changed.
+- `T2041.007` Актив змінив ідентичність — *Asset Presents New Identity*
+  - Ідентичність активу змінилася (раніше заявляв одного оператора, тепер — іншого).
+  - Порада: Перейменування сторінок після продажу.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset
+  - Не поєднується з: Asset’s Existing Identity Maintained after Change of Operator
+  - Оригінал: The Identity which is being presented by the Asset has changed (e.g. it previously claimed it was operated by someone, now it claims it's being operated by someone else).
+- **`T2042` Роль: фізична особа** — *Individual Role*
+  - Ідентичність подана як окрема людина.
+  - Порада: Уточни конкретну роль підпунктом.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The Identity is presented as an individual.
+- `T2042.001` Роль: місцевий житель — *Local Individual Role*
+  - Подається як місцева людина — з регіону, про який наратив.
+  - Порада: «Мешканець Херсона пише…»
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as a local individual; a person based in or from the geographic area relevant to the campaign's narrative.
+- `T2042.002` Роль: журналіст — *Journalist Role*
+  - Подається як журналіст — людина, що досліджує й публікує новини.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as a journalist; a person who researches and publishes news and information about current events.
+- `T2042.003` Роль: активіст — *Activist Role*
+  - Подається як активіст політичної, соціальної чи екологічної справи.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as an activist; a person who campaigns on behalf of a political, social, or environmental cause.
+- `T2042.004` Роль: хактивіст — *Hacktivist Role*
+  - Подається як хактивіст — використовує злам чи онлайн-атаки заради політичної/соціальної мети.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as a hacktivist; a person who uses digital methods such as hacking or online disruption to advance a political or social cause.
+- `T2042.005` Роль: військовий — *Military Personnel Role*
+  - Подається як військовослужбовець (чинний чи колишній).
+  - Порада: «Боєць ЗСУ розповідає…» — разом із T2044.x для перевірки.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as military personnel; a person who serves or has served in an armed forces organisation.
+- `T2042.006` Роль: рекрутер — *Recruiter Role*
+  - Подається як рекрутер — шукає й залучає людей до організації чи на посаду.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as a recruiter; a person who seeks out and enlists individuals to join an organisation or take up a position.
+- `T2042.007` Роль: дослідник — *Researcher Role*
+  - Подається як дослідник — системно вивчає певну галузь (академічно чи професійно).
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as a researcher; a person engaged in systematic academic or professional investigation in a given field.
+- `T2042.008` Роль: експерт — *Expert Role*
+  - Подається як експерт зі спеціальними знаннями чи авторитетом у темі.
+  - Порада: «Лікар», «аналітик», «політолог».
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as an expert; a person with specialist knowledge or authority in a given subject area.
+- `T2042.009` Роль: романтичний партнер — *Romantic Suitor Role*
+  - Подається як людина, що шукає романтичних чи інтимних стосунків.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as a romantic suitor; an individual persuing a romantic or physical relationship with another individual.
+- `T2042.010` Роль: партійний функціонер — *Party Official Role*
+  - Подається як людина на відповідальній посаді в політичній партії.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as a party official; a person holding a position of responsibility within a political party.
+- `T2042.011` Роль: урядовець — *Government Official Role*
+  - Подається як посадовець державного органу.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as a government official; a person holding a position within a government body.
+- `T2042.013` Роль: правоохоронець — *Law Enforcement Officer Role*
+  - Подається як працівник органу, що забезпечує правопорядок.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as a law enforcement officer; a person employed by an authority to enforce laws and maintain public order.
+- `T2042.014` Роль: секс-працівник — *Sex Worker Role*
+  - Подається як людина, що надає сексуальні послуги за плату.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as a sex worker; a person who provides sexual services in exchange for payment.
+- `T2042.016` Роль: студент — *Student Role*
+  - Подається як студент навчального закладу (напр., університету).
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The Identity is presented as a student; a person who is studying at an educational institution (e.g. a University).
+- `T2042.017` Роль: представник держвлади — *State Authority Role*
+  - Подається як представник державної влади: спецслужби, міграційна служба, інші уповноважені агенти.
+  - Порада: Погрози «від імені СБУ/ФСБ» у транснаціональних репресіях.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The Identity is presented as a member of a state's authority; a representative of state power, which may include security services, immigration officials, or other government-empowered agents.
+- `T2042.018` Роль: чоловік — *Male Role*
+  - Ідентичність подана як чоловіча.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as male.
+- `T2042.019` Роль: жінка — *Female Role*
+  - Ідентичність подана як жіноча.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as female.
+- `T2042.020` Роль: небінарна особа — *Non-binary Role*
+  - Подається як людина, чия гендерна ідентичність не виключно чоловіча чи жіноча.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Institutional Role
+  - Оригінал: The identity is presented as non-binary; a person whose gender identity is neither exclusively male nor female.
+- **`T2043` Роль: установа** — *Institutional Role*
+  - Ідентичність подана як установа/організація.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Individual Role
+  - Оригінал: The Identity is presented as an institution.
+- `T2043.001` Роль: місцева установа — *Local Institution Role*
+  - Подається як організація з регіону, про який наратив.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Individual Role
+  - Оригінал: The identity is presented as a local institution; an organisation based in or operating within the geographic area relevant to the campaign's narrative.
+- `T2043.002` Роль: медіа — *News Outlet Role*
+  - Подається як новинне медіа, що виробляє й публікує новини.
+  - Порада: Анонімні «новинні» канали, фейкові ЗМІ.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Individual Role
+  - Оригінал: The identity is presented as a news outlet; an organisation that produces and publishes news content.
+- `T2043.003` Роль: фактчекер — *Fact Checking Organisation Role*
+  - Подається як організація, що перевіряє публічні заяви.
+  - Порада: Псевдо-фактчекінг (напр., «War on Fakes»).
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Individual Role
+  - Оригінал: The identity is presented as a fact-checking organisation; a body dedicated to verifying claims made in public discourse.
+- `T2043.004` Роль: аналітичний центр — *Think Tank Role*
+  - Подається як think tank — дослідження й адвокація в політиці.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Individual Role
+  - Оригінал: The identity is presented as a think tank; an organisation engaged in research and advocacy on policy or public affairs issues.
+- `T2043.005` Роль: бізнес — *Business Role*
+  - Подається як комерційна компанія.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Individual Role
+  - Оригінал: The identity is presented as a business; a commercial organisation engaged in providing goods or services.
+- `T2043.006` Роль: державна установа — *Government Institution Role*
+  - Подається як орган державної влади.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Individual Role
+  - Оригінал: The identity is presented as a government institution; an organisation that forms part of a government body.
+- `T2043.007` Роль: НУО — *NGO Role*
+  - Подається як громадська, неприбуткова чи волонтерська організація із соціальною, гуманітарною чи правозахисною місією.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Individual Role
+  - Оригінал: The Identity is presented as a non-govermental organisation, non-profit, or other volunteer organisation, typically with a social, humanitarian, or advocacy mission.
+- `T2043.008` Роль: соціальний рух — *Social Cause Role*
+  - Подається як рух чи організація, що бореться за конкретну соціальну проблему (напр., Black Lives Matter).
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Individual Role
+  - Оригінал: The Identity is presented as an organisation or movement dedicated to campaigning on a specific social issue (e.g. Black Lives Matter).
+- `T2043.009` Роль: дорослий контент — *Adult Entertainment Outlet Role*
+  - Подається як виробник чи поширювач контенту для дорослих.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Individual Role
+  - Оригінал: The identity is presented as an adult entertainment outlet; an organisation that produces or distributes content intended for adult audiences (e.g. Pornography).
+- `T2043.010` Роль: банк — *Bank Role*
+  - Подається як банк — фінустанова, що приймає вклади й надає фінпослуги.
+  - Порада: Фішинг від імені банків.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Individual Role
+  - Оригінал: The identity is presented as a bank; a financial institution that accepts deposits and provides financial services.
+- `T2043.011` Роль: університет — *University Role*
+  - Подається як університет — заклад вищої освіти й наукових досліджень.
+  - Дескриптор для: Presented Identity
+  - Не поєднується з: Individual Role
+  - Оригінал: The identity is presented as a university; a higher education institution engaged in teaching and academic research.
+- **`T2044` Обґрунтованість ролі** — *Role Validity* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: чи має ідентичність законне право на роль, яку собі приписує.
+  - Оригінал: This Category contains ways to document whether the Identity has legitimate claim to the Role they present themselves as having.
+- `T2044.001` Має право на роль — *Identity Has Legitimate Claim to Role*
+  - Ідентичність справді має право на заявлену роль.
+  - Порада: Справжній лікар, справжній журналіст.
+  - Дескриптор для: Individual Role, Institutional Role
+  - Не поєднується з: Role Validity
+  - Оригінал: The Identity has legitimate claim to the Role they present themselves as having.
+- `T2044.002` Не має права на роль — *Identity Does Not Have Legitimate Claim to Role*
+  - Ідентичність не має права на заявлену роль.
+  - Порада: Реальна людина видає себе за «експерта» без кваліфікації; разом із T2041.002.
+  - Дескриптор для: Individual Role, Institutional Role
+  - Не поєднується з: Role Validity
+  - Оригінал: The Identity does not have legitimate claim to the Role they present themselves as having.
+- **`T2046` Тип зв'язку** — *Relationship Type* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: який зв'язок між двома учасниками.
+  - Оригінал: This Category contains Observations which describe the nature of a relationship between two participants.
+- `T2046.001` Знайомий з — *Acquainted With*
+  - Учасник особисто знайомий з іншим учасником.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset, Individual, Institution
+  - Оригінал: The participant is personally acquainted with another participant.
+- `T2046.002` Родич — *Related To*
+  - Учасник є членом родини іншого учасника.
+  - Порада: Тиск на родичів у транснаціональних репресіях.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset, Individual, Institution
+  - Оригінал: The participant is a family member of another participant.
+- `T2046.003` Працює на — *Employed By*
+  - Учасник працевлаштований іншим учасником.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset, Individual, Institution
+  - Оригінал: The participant is employed by another participant.
+- `T2046.004` Роботодавець — *Employer Of*
+  - Учасник є роботодавцем іншого учасника.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset, Individual, Institution
+  - Оригінал: The participant is the employer of another participant.
+- `T2046.005` Клієнт — *Customer Of*
+  - Учасник є клієнтом іншого учасника.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset, Individual, Institution
+  - Оригінал: The participant is a customer of another participant.
+- `T2046.006` Постачальник послуг — *Service Provider To*
+  - Учасник надає послугу іншому учаснику.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset, Individual, Institution
+  - Оригінал: The participant provides a service to another participant.
+- **`T2047` Справжність зв'язку** — *Relationship Validity* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: чи справжній заявлений зв'язок між учасниками.
+  - Оригінал: This Category contains Observations which document whether a presented relationship between two participants is legitimate.
+- `T2047.001` Зв'язок справжній — *Relationship is Legitimate*
+  - Заявлений зв'язок підтверджено.
+  - Дескриптор для: Relationship Type
+  - Не поєднується з: Relationship is Not Legitimate
+  - Оригінал: The presented relationship between the participants has been confirmed to be legitimate.
+- `T2047.002` Зв'язок несправжній — *Relationship is Not Legitimate*
+  - Заявлений зв'язок підтверджено як хибний.
+  - Порада: «Родичка загиблого», яка не є родичкою.
+  - Дескриптор для: Relationship Type
+  - Не поєднується з: Relationship is Legitimate
+  - Оригінал: The presented relationship between the participants has been confirmed to be false.
+- **`T2045` Використовує автоматизацію** — *Asset Uses Automation*
+  - Актив використовує автоматизацію.
+  - Порада: Боти; уточни .001/.002, якщо відомо, чи це розкрито.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset
+  - Не поєднується з: Asset Uses and Discloses Automation, Asset Uses Automation without Disclosure
+  - Оригінал: The Asset uses automation.
+- `T2045.001` Автоматизація розкрита — *Asset Uses and Discloses Automation*
+  - Актив автоматизований і відкрито про це повідомляє.
+  - Порада: Позначені боти новин.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset
+  - Не поєднується з: Asset Uses Automation, Asset Uses Automation without Disclosure
+  - Оригінал: The Asset uses automation to operate online, and discloses the use of automation.
+- `T2045.002` Прихована автоматизація — *Asset Uses Automation without Disclosure*
+  - Актив автоматизований, але не розкриває цього.
+  - Порада: Бот-мережі, що імітують людей.
+  - Дескриптор для: User Asset, Community Asset, Website Asset, Blog Asset
+  - Не поєднується з: Asset Uses Automation, Asset Uses and Discloses Automation
+  - Оригінал: The Asset uses automation to operate online, and does not disclose the use of automation.
+#### TA24 Offline Participant
+
+- **`T2061` Фізична особа** — *Individual*
+  - Спостережений учасник — людина.
+  - Порада: Офлайн-учасник: блогер як людина, посадовець, жертва.
+  - Дескриптор для: Multiple Individuals
+  - Оригінал: The observed participant is an individual.
+- `T2061.001` Кілька осіб — *Multiple Individuals*
+  - В інциденті беруть участь кілька людей.
+  - Оригінал: Multiple individuals are observed as participating in the incident.
+- **`T2062` Установа** — *Institution*
+  - Спостережений учасник — установа.
+  - Дескриптор для: Multiple Institutions
+  - Оригінал: The observed participant is an institution.
+- `T2062.001` Кілька установ — *Multiple Institutions*
+  - В інциденті беруть участь кілька установ.
+  - Оригінал: Multiple institutions are observed as participating in the incident.
+### P06 Action
+
+#### TA41 Interact with Publication, Asset, or Content
+
+- **`T2201` Публікація** — *Publish Online Publication* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: дії з публікування.
+  - Оригінал: This Category contains Actions related to publishing a Publication.
+- `T2201.001` Опублікувати — *Publish*
+  - Опублікувати допис у спільноті чи групі.
+  - Порада: Основна дія для поста в каналі, на сторінці, в групі. Веде до T4001.001 Post і формату контенту.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Веде до: Post, Content Format
+  - Оригінал: Publish a post to an online community or group.
+- `T2201.002` Надіслати — *Send*
+  - Надіслати повідомлення чи лист у закриту групу або сервіс обміну повідомленнями.
+  - Порада: Особисті повідомлення, розсилки, email.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Веде до: Content Format, Message, Email
+  - Оригінал: Send a message or email to a closed messaging group or service.
+- `T2201.003` Провести (ефір, дзвінок) — *Conduct*
+  - Провести живу трансляцію чи дзвінок для публічної або приватної аудиторії.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Веде до: Stream, Call
+  - Оригінал: Conduct a live stream or call to a public or private audience.
+- `T2201.004` Завантажити файл — *Upload*
+  - Завантажити файл на платформу.
+  - Порада: Злиті документи на файлообмінник.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Веде до: Content Format, File
+  - Оригінал: Upload a file to a platform.
+- `T2201.005` Прокоментувати — *Comment*
+  - Залишити коментар до наявної публікації.
+  - Порада: Коментарні атаки, вкиди під постами медіа.
+  - Хто може виконати: User Asset, Community Asset
+  - Веде до: Content Format, Post, Message
+  - Оригінал: Comment on another existing Publication.
+- `T2201.006` Подати (скаргу, пошук) — *Submit*
+  - Надіслати платформі скаргу або пошуковий запит.
+  - Порада: Масові скарги для блокування опонентів.
+  - Хто може виконати: User Asset, Community Asset
+  - Веде до: Report of Infraction, Search
+  - Оригінал: Submit a report or search to a platform.
+- **`T2202` Посилення публікації** — *Amplify Online Publication* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: дії, що посилюють публікацію.
+  - Оригінал: This Category contains Actions related to amplifying a Publication.
+- `T2202.001` Репост — *Repost*
+  - Скористатися функцією «Репост».
+  - Порада: Можуть виконати лише користувачі чи спільноти.
+  - Хто може виконати: User Asset, Community Asset
+  - Веде до: Post
+  - Оригінал: Use a platform’s “Repost” feature.
+- `T2202.002` Реакція — *Emote React*
+  - Скористатися функцією емодзі-реакцій.
+  - Порада: Накрутка реакцій для ілюзії підтримки.
+  - Хто може виконати: User Asset, Community Asset
+  - Веде до: Post, Message, File
+  - Оригінал: Use a platform’s “Emote React” feature.
+- `T2202.003` Переслати — *Forward*
+  - Скористатися функцією «Переслати».
+  - Порада: Пересилання між Telegram-каналами.
+  - Хто може виконати: User Asset, Community Asset
+  - Веде до: Message, Email
+  - Оригінал: Use a platform’s “Forward” feature.
+- **`T2203` Взаємодія зі спільнотою чи користувачем** — *Interact with Community or User* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: дії щодо користувачів і спільнот на платформі.
+  - Оригінал: This Category contains Actions taken on Users or Communities on Platforms.
+- `T2203.001` Запит на зв'язок — *Request Connection with Asset*
+  - Запит на «дружбу» чи контакт з іншим активом через функцію платформи.
+  - Хто може виконати: User Asset, Community Asset
+  - Веде до: User Asset, Community Asset
+  - Оригінал: Use a platform’s feature to request a connection with another asset (sometimes called “Friending” or “Adding).
+- `T2203.002` Прийняти зв'язок — *Connect with Asset*
+  - Прийняти чи підтвердити запит на «дружбу».
+  - Хто може виконати: User Asset, Community Asset
+  - Веде до: User Asset, Community Asset
+  - Оригінал: Use a platform’s feature to make a connection with another account (sometimes called Accepting, Approving or Confirming a Friend Request).
+- `T2203.003` Підписатися — *Follow Asset*
+  - Підписатися на інший актив.
+  - Хто може виконати: User Asset, Community Asset
+  - Веде до: User Asset, Community Asset
+  - Оригінал: Use a platform’s feature to follow another asset.
+- `T2203.004` Вступити в спільноту — *Join Community*
+  - Приєднатися до спільноти на платформі.
+  - Порада: Проникнення в місцеві чати для вкидів.
+  - Хто може виконати: User Asset
+  - Веде до: Community Asset
+  - Оригінал: Use a platform’s feature to join a community on the platform.
+- `T2203.005` Додати до спільноти — *Add Asset to Community*
+  - Додати інший актив до спільноти.
+  - Порада: Примусове додавання в чати.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform, User Asset, Community Asset
+  - Веде до: Community Asset
+  - Оригінал: Use a platform’s feature to add another asset to a community on the platform.
+- `T2203.006` Заблокувати — *Block Asset*
+  - Заблокувати інший актив.
+  - Хто може виконати: User Asset, Community Asset
+  - Веде до: User Asset, Community Asset
+  - Оригінал: Use a platform’s feature to “Block” another asset.
+- `T2203.007` Відписатися — *Unfollow Asset*
+  - Відписатися від активу, на який раніше підписався.
+  - Хто може виконати: User Asset, Community Asset
+  - Веде до: User Asset, Community Asset
+  - Оригінал: Use a platform's feature to unfollow another prevoiusly followed asset.
+- `T2203.008` Вийти зі спільноти — *Leave Community*
+  - Покинути спільноту, учасником якої був.
+  - Хто може виконати: User Asset
+  - Веде до: Community Asset
+  - Оригінал: Use a platform's feature to leave a community the participant was previously a member of.
+- `T2203.009` Розірвати зв'язок — *End Connection with Asset*
+  - Припинити наявний зв'язок з іншим активом.
+  - Хто може виконати: User Asset, Community Asset
+  - Веде до: User Asset, Community Asset
+  - Оригінал: Use a platform's feature to end an previous connection with another asset.
+- **`T2204` Отримати матеріал** — *Obtain Material*
+  - Способи отримання матеріалу.
+  - Хто може виконати: User Asset, Individual, Institution, Community Hosting Platform, Content Hosting Platform, Software Delivery Platform, Digital Service Platform, Community Asset
+  - Веде до: Content Format, Publication Type, Private Materials
+  - Оригінал: This Category contains methods of obtaining Material.
+- `T2204.001` Виготовити — *Produce*
+  - Учасник сам виготовляє матеріал.
+  - Порада: Знято відео, написано текст, згенеровано зображення.
+  - Веде до: Content Format
+  - Оригінал: A participant produces material.
+- `T2204.002` Передати матеріал — *Give Material*
+  - Учасник передає матеріал іншому учаснику.
+  - Порада: Передача «злитих» документів медіа.
+  - Хто може виконати: User Asset, Individual, Institution, Community Hosting Platform, Content Hosting Platform, Software Delivery Platform, Digital Service Platform, Community Asset
+  - Веде до: Content Format, Publication Type, Private Materials
+  - Оригінал: A participant provides material to another participant.
+- **`T2205` Отримати актив** — *Obtain Asset*
+  - Учасник набуває власності чи контролю над активом.
+  - Порада: Купівля каналу; уточнюється через T2026.x.
+  - Хто може виконати: User Asset, Individual, Institution, Community Hosting Platform, Content Hosting Platform, Software Delivery Platform, Digital Service Platform, Community Asset
+  - Оригінал: A participant acquires ownership or control of an asset.
+- **`T2206` Керування власною публікацією чи активом** — *Manage Own Publication or Asset* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: дії учасника щодо публікацій чи активів, якими він керує.
+  - Оригінал: This Category contains actions taken by a participant to manage a publication or asset they operate.
+- `T2206.001` Видалити свою публікацію — *Delete Own Publication* _(заголовок групи, сам не ставиться)_
+  - Учасник видаляє раніше опублікований допис.
+  - Порада: Замітання слідів після спростування. У таблиці позначено як Usable = No.
+  - Хто може виконати: User Asset, Community Hosting Platform, Content Hosting Platform, Software Delivery Platform, Digital Service Platform, Community Asset
+  - Веде до: Publication Type, Content Format
+  - Оригінал: A participant deletes a publication they had previously posted.
+- `T2206.002` Відредагувати свою публікацію — *Edit Own Publication* _(заголовок групи, сам не ставиться)_
+  - Учасник редагує раніше опублікований допис.
+  - Порада: Тихі правки після спростування. Usable = No.
+  - Хто може виконати: User Asset, Community Hosting Platform, Content Hosting Platform, Software Delivery Platform, Digital Service Platform, Community Asset
+  - Веде до: Publication Type, Content Format
+  - Оригінал: A participant edits a publication they had previously posted.
+- `T2206.003` Видалити свій актив — *Delete Own Asset* _(заголовок групи, сам не ставиться)_
+  - Учасник видаляє актив, яким керує.
+  - Порада: Usable = No.
+  - Хто може виконати: User Asset, Community Hosting Platform, Content Hosting Platform, Software Delivery Platform, Digital Service Platform, Community Asset
+  - Веде до: User Asset, Community Hosting Platform, Content Hosting Platform, Software Delivery Platform, Digital Service Platform, Community Asset
+  - Оригінал: A participant deletes an asset they operate.
+#### TA42 Action Available to Platforms
+
+- **`T2221` Курування платформою** — *Platform Curation Actions* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: дії платформи, якими вона формує досвід користувачів.
+  - Оригінал: This Category contains actions taken by a Platform to curate their Users' experience.
+- `T2221.001` Розміщувати — *Host*
+  - Платформа хостить публікації, контент, користувачів чи спільноти.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Веде до: Publication Type, Content Format, User Asset, Community Asset, Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Оригінал: Host publications, content, users, or communities on a platform.
+- `T2221.002` Просувати — *Promote*
+  - Функція платформи просуває публікацію чи контент.
+  - Порада: Рекомендації, тренди, «Для вас».
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Веде до: Publication Type, Content Format, User Asset, Community Asset, Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Оригінал: A platform feature promotes a publication or piece of content.
+- `T2221.003` Видавати — *Deliver*
+  - Платформа видає результати пошуку чи рекламу.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Веде до: Advertisement, Search Results
+  - Оригінал: A platform delivers search results or an advertisement.
+- **`T2222` Підштовхування платформою** — *Platform Prompting Action* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: дії, якими платформа спонукає користувача щось зробити.
+  - Оригінал: This Category contains actions taken by a Platform to prompt a User to take an action.
+- `T2222.001` Пропонувати дію — *Suggest Action*
+  - Функція платформи пропонує користувачу дію.
+  - Порада: «Можливо, ви знайомі», «Підпишіться також на…».
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Веде до: Publish Online Publication, Amplify Online Publication, Interact with Community or User, Obtain Material
+  - Оригінал: A platform feature suggests an action to its user.
+- `T2222.002` Уможливлювати дію — *Enable Action*
+  - Функція платформи дає користувачу змогу виконати дію.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Веде до: Publish Online Publication, Amplify Online Publication, Interact with Community or User, Obtain Material
+  - Оригінал: A platform feature enables its user to take an action.
+- **`T2223` Модерація платформою** — *Platform Takes Moderation Action*
+  - Модераційні дії, доступні платформам.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Оригінал: This Category contains moderation actions available to Platforms.
+- `T2223.001` Обмеження охоплення — *Platform Suppresses Algorithmic Reach*
+  - Платформа алгоритмічно знижує охоплення публікації, користувача чи спільноти.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Веде до: Publication Type, User Asset, Community Asset
+  - Оригінал: A platform suppresses the algorithmic reach of a publication, user, or community on its platform.
+- `T2223.002` Приховування з пошуку — *Platform Suppresses Search Results*
+  - Платформа не показує певні результати пошуку.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Веде до: Search Results
+  - Оригінал: A platform suppresses search results from being delivered to a user of its platform.
+- `T2223.003` Видалення публікації — *Platform Removes Publication from Platform*
+  - Платформа видаляє публікацію.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Веде до: Publication Type
+  - Оригінал: A platform removes a publication from its platform.
+- `T2223.004` Позначка-застереження — *Platform Applies Disclaimer*
+  - Платформа додає застереження до публікації, користувача чи спільноти.
+  - Порада: Community Notes, позначки «державне медіа».
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Веде до: Publication Type, User Asset, Community Asset
+  - Оригінал: A platform applies a disclaimer to a publication, user, or community on its platform.
+- `T2223.005` Блокування активу — *Platform Suspends Asset*
+  - Платформа блокує (призупиняє) актив.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Веде до: User Asset, Community Asset
+  - Оригінал: A platform suspends an asset from its platform.
+- **`T2224` Бездіяльність платформи** — *Platform Failure to Take Action*
+  - Способи зафіксувати, що платформа не відреагувала на шкідливий чи порушувальний контент.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Веде до: User Asset, Community Asset, Publication Type, Content Format
+  - Оригінал: This Category contains ways to document a Platform's failure to take action on harmful or infringing content.
+- `T2224.001` Ігнорує повторні порушення — *Platform Fails to Address Asset with Repeat Infringements*
+  - Платформа нічого не робить з активом, що порушує правила неодноразово.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Веде до: User Asset, Community Asset
+  - Оригінал: A platform takes no moderation action against an asset with repeat infringements.
+- `T2224.002` Не скасовує помилкову модерацію — *Platform Fails to Reverse Erroneous Moderation Action*
+  - Платформа не виправляє своєї помилкової (необґрунтованої чи випадкової) модерації.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Веде до: Platform Takes Moderation Action
+  - Оригінал: A platform fails to reverse moderation action it took erroneously (e.g. unjustified or accidental moderation).
+- `T2224.003` Затягує зі скаргою — *Platform Fails to Act on Report in Timely Manner*
+  - На подану скаргу не реагують протягом розумного часу.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Веде до: Report of Infraction
+  - Оригінал: A report submitted to a platform is not acted upon in a reasonable amount of time.
+- `T2224.004` Заперечує порушення — *Platform Denies Infringement is Infringing*
+  - Платформа заперечує, що порушник справді порушує правила.
+  - Хто може виконати: Community Hosting Platform, Content Hosting Platform, Digital Service Platform
+  - Оригінал: A platform denies that an infringing user, community, publication, or piece of content is infringing.
+- **`T2225` Проблеми з модерацією** — *Issue with Platform Moderation Action* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: проблеми з модераційними рішеннями платформи.
+  - Оригінал: This Category contains ways to describe issues with moderation actions taken by a Platform.
+- `T2225.001` Не пояснює причину — *Platform Fails to Provide Clear Reason for Moderation Decision*
+  - Платформа модерувала без зрозумілої причини.
+  - Дескриптор для: Platform Takes Moderation Action
+  - Оригінал: A platform took moderation action without providing a clear reason.
+- `T2225.002` Погано повідомляє рішення — *Platform Fails to Adequately Communicate Moderation Decision*
+  - Платформа модерувала, але належно не повідомила про рішення.
+  - Дескриптор для: Platform Takes Moderation Action
+  - Оригінал: A platform took moderation action without adequately communicating their decision.
+- `T2225.003` Не розкриває автоматизацію — *Platform Fails to Disclose Use of Automation in Moderation Decision*
+  - Платформа модерувала автоматично й не розкрила цього.
+  - Дескриптор для: Platform Takes Moderation Action
+  - Оригінал: A platform took automated moderation action without disclosing the use of automation.
+- `T2225.004` Немає способу оскарження — *Platform Fails to Provide Method to Challenge Moderation Decision*
+  - Платформа модерувала й не дала способу оскаржити рішення.
+  - Дескриптор для: Platform Takes Moderation Action
+  - Оригінал: A platform took moderation and did not provide a method to challenge the moderation action.
+- `T2225.005` Оскарження не відповідає закону — *Platform Fails to Meet Legal Standards for Method to Challenge Moderation Decision*
+  - Спосіб оскарження, який дає платформа, не відповідає правовим стандартам (напр., вимогам DSA).
+  - Дескриптор для: Platform Takes Moderation Action
+  - Оригінал: The method a platform provides to challenge a moderation decision fails to meet legal standards.
+#### TA43 Offline Action
+
+- **`T3001` Фізична шкода** — *Physical Harm* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: дії, що завдають фізичної шкоди іншим людям або самому собі.
+  - Оригінал: This Category contains actions which cause physical harm, whether the harm is done to another person or to the individual taking the action.
+- `T3001.001` Фізичне насильство — *Conduct Physical Violence*
+  - Особа чи група вчинила фізичне насильство щодо іншої особи чи групи.
+  - Порада: Напади після цькування в мережі.
+  - Дескриптор для: Content Depicts Physical Harm, Content Threatens Action, Content Solicits Action, Content Describes Activity, Content Encourages Action
+  - Хто може виконати: Individual
+  - Веде до: Individual
+  - Оригінал: An individual or group has conducted physical violence on another individual or group.
+- `T3001.002` Сексуальне насильство — *Conduct Physical Sexual Violence*
+  - Особа чи група вчинила фізичне сексуальне насильство.
+  - Дескриптор для: Content Depicts Physical Harm, Content Threatens Action, Content Solicits Action, Content Describes Activity, Content Encourages Action
+  - Хто може виконати: Individual
+  - Веде до: Individual
+  - Оригінал: An individual or group has conducted physical sexual violence on another individual or group.
+- `T3001.003` Спроба самогубства — *Attempt Suicide*
+  - Людина спробувала вчинити самогубство.
+  - Дескриптор для: Content Depicts Physical Harm, Content Threatens Action, Content Solicits Action, Content Describes Activity, Content Encourages Action
+  - Хто може виконати: Individual
+  - Оригінал: An individual has attempted suicide.
+- `T3001.004` Самоушкодження — *Conduct Self-Injury*
+  - Людина навмисно ушкоджує своє тіло. Якщо джерело вказує на намір померти — фіксується T3001.003.
+  - Дескриптор для: Content Depicts Physical Harm, Content Threatens Action, Content Solicits Action, Content Describes Activity, Content Encourages Action
+  - Хто може виконати: Individual
+  - Оригінал: An individual deliberately injures their own body. Where a source records that the individual intended to end their life, the action is recorded as T3001.003: Attempt Suicide instead.
+- `T3001.005` Розлад харчової поведінки — *Engage in Disordered Eating*
+  - Людина обмежує їжу, очищує шлунок чи інакше шкідливо порушує харчування. Діагноз не потрібен — фіксується поведінка.
+  - Порада: Наслідки «pro-ana»-контенту.
+  - Дескриптор для: Content Depicts Physical Harm, Content Threatens Action, Content Solicits Action, Content Describes Activity, Content Encourages Action
+  - Хто може виконати: Individual
+  - Оригінал: An individual restricts, purges, or otherwise disorders their eating in a way which harms them. The Observation records behaviour and does not require a diagnosed eating disorder.
+- **`T3002` Фізична взаємодія** — *Physically Interact*
+  - Людина фізично взаємодіє з іншою особою чи установою.
+  - Хто може виконати: Individual
+  - Веде до: In-Person Interaction
+  - Оригінал: An individual physically interacts with another individual or institution.
+- `T3002.001` Затримати — *Physically Detain*
+  - Особа чи група фізично затримує іншу людину.
+  - Хто може виконати: Individual
+  - Веде до: In-Person Interaction
+  - Оригінал: An individual or group physically detains another individual.
+- `T3002.002` Стежити фізично — *Physically Surveil*
+  - Особа чи група фізично стежить за іншою людиною.
+  - Хто може виконати: Individual
+  - Оригінал: An individual or group physically surveils another individual.
+- `T3002.003` Викрасти — *Physically Abduct*
+  - Особа чи група викрадає іншу людину.
+  - Хто може виконати: Individual
+  - Веде до: In-Person Interaction
+  - Оригінал: An individual or group physically abducts another individual.
+- **`T3004` Прийти в місце** — *Attend Location*
+  - Учасник відвідує фізичну локацію.
+  - Хто може виконати: Individual
+  - Оригінал: A participant attends a physical location.
+- `T3004.001` Візит — *Visit*
+  - Учасник приходить до іншого учасника за його місцем перебування.
+  - Порада: Візити «до дому» журналістів чи родичів.
+  - Хто може виконати: Individual
+  - Веде до: In-Person Interaction
+  - Оригінал: A participant visits another participant at their location.
+- `T3004.002` Протест — *Physically Protest*
+  - Учасник проводить фізичний протест.
+  - Порада: Мітинги, організовані через мережу.
+  - Хто може виконати: Individual
+  - Оригінал: A participant conducts a physical protest.
+- **`T3005` Фінансова дія** — *Financial Action* _(заголовок групи, сам не ставиться)_
+  - Учасник здійснив фінансову дію.
+  - Оригінал: The participant has taken a financial action.
+- `T3005.001` Фінансувати — *Fund*
+  - Учасник фінансує іншу особу чи установу, уможливлюючи їхню діяльність.
+  - Хто може виконати: Individual, Institution
+  - Веде до: Individual, Institution
+  - Оригінал: A participant provides funding to another individual or institution, financially enabling their activity.
+- **`T3006` Дії щодо здоров'я** — *Health Action*
+  - Дії людини щодо власного здоров'я чи здоров'я підопічного.
+  - Оригінал: This Category contains actions an individual takes concerning their own health or the health of a person in their care.
+- `T3006.001` Лікування поза клінічними настановами — *Use Treatment Outside Clinical Guidance*
+  - Людина використовує лікування для себе чи підопічного з метою, яку клінічні настанови її юрисдикції не підтримують — незалежно від того, чи призначив лікар.
+  - Порада: Івермектин від COVID, «лікування» МІС.
+  - Оригінал: An individual uses a treatment, for themselves or for a person in their care, for a purpose which clinical guidance in their jurisdiction does not support. This applies whether or not a clinician prescribed the treatment.
+- `T3006.002` Відмова від медичної допомоги — *Decline Medical Treatment*
+  - Людина відмовляється, відкладає чи припиняє лікування, щеплення чи скринінг для себе чи підопічного.
+  - Порада: Наслідки антивакцинальних наративів.
+  - Оригінал: An individual refuses, delays, or withdraws from medical treatment, immunisation, or screening, for themselves or for a person in their care.
+#### TA44 Action Detail
+
+- **`T3800` Повторювана дія** — *Repeated Action*
+  - Дію, описану в цій процедурі, учасник виконав більше одного разу.
+  - Порада: Дескриптор до будь-якої дії P06.
+  - Дескриптор для: P06: Action
+  - Оригінал: The action documented in this Procedure has been taken on more than one occasion by the participant.
+- **`T3801` Відсутність дії** — *Lack of Action* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: фіксація того, що дії немає або її припинено.
+  - Оригінал: This Category contains Observations which document the absence or cessation of an action.
+- `T3801.001` Припинив дію — *Cease Ongoing Action*
+  - Учасник припинив дію, яку раніше виконував.
+  - Оригінал: A participant has stopped taking an action they were previously taking.
+- `T3801.002` Не виконує дію — *Not Taking Action*
+  - Учасник не виконує (не виконав) певної дії.
+  - Порада: Напр., посадовець не спростував фейк.
+  - Оригінал: A participant does not or did not take a specified action.
+- **`T3802` Законність дії** — *Action Legality* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: правовий статус дії у відповідних юрисдикціях.
+  - Оригінал: This Category contains Observations which document the legal status of an action in relation to relevant jurisdictions.
+- `T3802.001` Незаконно там, де актор — *Action Illegal in Actor's Jurisdiction*
+  - Дія незаконна в юрисдикції, де актор базується чи діє.
+  - Дескриптор для: P06: Action
+  - Оригінал: The documented action is illegal in the jurisdiction in which the actor is based or operating.
+- `T3802.002` Незаконно там, де інфраструктура — *Action Illegal in Technical Infrastructure's Jurisdiction*
+  - Дія незаконна в юрисдикції технічної інфраструктури (сервери, хостинг).
+  - Порада: Аргумент для звернень до хостерів.
+  - Дескриптор для: P06: Action
+  - Оригінал: The documented action is illegal in the jurisdiction of the technical infrastructure used to carry it out.
+- `T3802.003` Незаконно там, де об'єкт — *Action Illegal in Subject's Jurisdiction*
+  - Дія незаконна в юрисдикції, де базується чи діє об'єкт атаки.
+  - Дескриптор для: P06: Action
+  - Оригінал: The documented action is illegal in the jurisdiction in which the subject is based or operating.
+### P07 Material
+
+#### TA61 Publication Details
+
+- **`T4001` Тип публікації** — *Publication Type* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: що можна опублікувати онлайн — пости, стріми, повідомлення тощо.
+  - Оригінал: This Category contains different things which can be published online, like posts, streams, messages, and more.
+- `T4001.001` Допис (пост) — *Post*
+  - Статичний контент, який зазвичай публікують для широкої спільноти, що може його переглядати.
+  - Порада: Пост у каналі, на сторінці, твіт, відео в TikTok.
+  - Оригінал: A Post is static content which is typically published to a broad community of users who can view its contents.
+- `T4001.002` Повідомлення — *Message*
+  - Статичний контент, який надсилають у закриту спільноту (груповий чат, сервер) чи одній людині в особисті.
+  - Оригінал: A Message is static content which is typically sent to a closed community in a group chat or server, or an individual over direct messaging.
+- `T4001.003` Електронний лист — *Email*
+  - Статичний контент, надісланий у приватну скриньку одного чи кількох адресатів.
+  - Порада: Фішинг, розсилки з погрозами.
+  - Оригінал: An Email is static content which is typically sent to the private inbox of one or more recipients.
+- `T4001.004` Дзвінок — *Call*
+  - Живе приватне спілкування двох чи більше учасників (відео чи аудіо).
+  - Порада: Пранк-дзвінки посадовцям.
+  - Оригінал: A Call is a live, private communication between two or more participants in video or audio format.
+- `T4001.005` Стрім — *Stream*
+  - Жива трансляція для широкої аудиторії, яка може коментувати події в реальному часі.
+  - Оригінал: A Stream is a live broadcast typically conducted to a broad community of users, who can comment in reaction to events.
+- `T4001.006` Файл — *File*
+  - Контейнер цифрової інформації на пристрої.
+  - Дескриптор для: Post, Message, Email, Report of Infraction
+  - Оригінал: A File is a container for digital information on a device.
+- `T4001.007` Скарга на порушення — *Report of Infraction*
+  - Подається через функцію скарг, щоб позначити матеріал чи актив, що порушує правила платформи чи закон.
+  - Порада: Масові скарги як інструмент атаки.
+  - Оригінал: A Report of Infraction is submitted by using a platform’s reporting feature to flag Material or an Asset which goes against the platform’s stated policy, or local laws.
+- `T4001.008` Пошуковий запит — *Search*
+  - Запит через пошук платформи, щоб знайти матеріал чи актив.
+  - Оригінал: A Search is submitted by using a platform’s search feature to return Material or an Asset on the platform.
+- `T4001.009` Результати пошуку — *Search Results*
+  - Список, який платформа видає після пошукового запиту.
+  - Порада: Маніпуляції видачею (data voids).
+  - Оригінал: Search Resuts are a list of items delivered by a Platform when after a user submits a search to them.
+- `T4001.010` Реклама — *Advertisement*
+  - Реклама, яку платформа показує користувачам.
+  - Оригінал: An Advertisement is delivered by a Platform to its users.
+#### TA65 Content Detail
+
+- **`T4002` Формат контенту** — *Content Format* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: текст, аудіо, відео чи зображення.
+  - Оригінал: This Category contains different ways content can be formatted; Text, Audio, Video, or Image.
+- `T4002.001` Текст — *Text Content*
+  - Контент у текстовій формі.
+  - Дескриптор для: Image Content, Publication Type
+  - Оригінал: Content which takes the form of text.
+- `T4002.002` Шаблонний текст — *Templated Text*
+  - Текст, створений за шаблоном.
+  - Порада: Однакові «копіпаст»-коментарі від багатьох акаунтів — ознака координації.
+  - Дескриптор для: Text Content
+  - Оригінал: Text which has been produced following a template.
+- `T4002.003` Зображення — *Image Content*
+  - Контент у вигляді зображення.
+  - Дескриптор для: Video Content, Publication Type
+  - Оригінал: Content which takes the form of an image.
+- `T4002.004` Колаж «доказів» — *Evidence Collage*
+  - Зображення, що зводить різні матеріали в колаж «доказів» на підтримку наративу.
+  - Дескриптор для: Image Content
+  - Оригінал: An image which collates different material into a collage of evidence to support a narrative or claim.
+- `T4002.005` Текст у вигляді картинки — *Text Presented in Image Format*
+  - Зображення, створене переважно, щоб умістити текст — напр., щоб обійти текстову модерацію.
+  - Дескриптор для: Image Content
+  - Оригінал: An image file which has been produced predominantly to house text content e.g. to avoid text-based moderation.
+- `T4002.006` Відео — *Video Content*
+  - Контент у вигляді відео.
+  - Дескриптор для: Publication Type
+  - Оригінал: Content which takes the form of a video.
+- `T4002.007` Вертикальне відео — *Vertical Video*
+  - Відео у вертикальному форматі, оптимізованому для телефонів.
+  - Порада: TikTok, Reels, Shorts.
+  - Дескриптор для: Video Content
+  - Оригінал: A video produced in the vertical format, a form factor optimised for mobile viewing.
+- `T4002.008` Горизонтальне відео — *Horizontal Video*
+  - Відео в горизонтальному форматі для комп'ютерів чи ТБ.
+  - Дескриптор для: Video Content
+  - Оригінал: A video produced in the horizontal format, a form factor optimised for desktop, laptop, or televisual viewing.
+- `T4002.009` Субтитри до мовлення — *Subtitled Speech*
+  - Субтитрована мова у відео.
+  - Порада: Поєднується з T4402.001, якщо переклад субтитрів хибний.
+  - Дескриптор для: Video Content
+  - Оригінал: Subtitled speech on video content.
+- `T4002.010` Аудіо — *Audio Content*
+  - Контент в аудіоформі.
+  - Порада: Голосові повідомлення, підкасти.
+  - Дескриптор для: Video Content, Publication Type
+  - Оригінал: Content which takes the form of audio.
+- `T4002.011` Музика — *Music*
+  - Аудіо у формі музики.
+  - Дескриптор для: Audio Content
+  - Оригінал: Audio in the form of music.
+- **`T4003` Стиль контенту** — *Content Style* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: як оформлено публікацію чи контент.
+  - Оригінал: This Category contains different ways a publication or a piece of content can be styled.
+- `T4003.001` Новинний репортаж — *News Report*
+  - Контент оформлено як новину.
+  - Порада: Анонімні «новинні» канали.
+  - Дескриптор для: Content Format, Post, Email, Message
+  - Оригінал: Content has been styled as a news report.
+- `T4003.002` Колонка думки — *Opinion Piece*
+  - Контент оформлено як авторську думку.
+  - Дескриптор для: Content Format, Post, Email, Message
+  - Оригінал: Content has been styled as an opinion piece.
+- `T4003.003` Наукове дослідження — *Academic Research Report*
+  - Контент оформлено як академічний звіт.
+  - Дескриптор для: Content Format, Post, Email, File
+  - Оригінал: Content has been styled as an academic research report.
+- `T4003.004` Фактчек — *Fact Check*
+  - Контент оформлено як фактчек.
+  - Порада: Псевдо-спростування.
+  - Дескриптор для: Content Format, Post, Email, Message
+  - Оригінал: Content has been styled as a fact check.
+- `T4003.005` Підробка під чужий контент — *Impersonated Content*
+  - Контент зроблено так, щоб видавати його за публікації чи матеріали іншої особи чи установи.
+  - Порада: Відео «в стилі BBC/DW», підробні статті медіа.
+  - Дескриптор для: Content Format, Publication Type
+  - Оригінал: Content has been produced in such a way that it impersonates publications or content produced by another individual or institution.
+- `T4003.006` Документ — *Document*
+  - Контент оформлено як документ.
+  - Порада: «Накази», «листи міністерств».
+  - Дескриптор для: File
+  - Оригінал: Content has been styled in the format of a document.
+- `T4003.007` Книга — *Book*
+  - Контент оформлено як книгу.
+  - Дескриптор для: File
+  - Оригінал: Content has been styled in the form of a book.
+- `T4003.008` Подкаст — *Podcast Episode*
+  - Контент виготовлено у форматі епізоду подкасту.
+  - Дескриптор для: Video Content, Audio Content
+  - Оригінал: Content has been produced in the format of a podcast episode.
+- `T4003.009` Оголошення про вакансію — *Job Posting* _(заголовок групи, сам не ставиться)_
+  - Контент оформлено як оголошення про роботу. (Usable = No)
+  - Оригінал: Content has been styled in the format of a job advertisement.
+- `T4003.010` Таємний запис — *Secret Recording*
+  - Аудіо, відео чи фото, зроблене без відома тих, кого записували.
+  - Дескриптор для: Video Content, Audio Content, Image Content
+  - Оригінал: Audio, Video, or Image content produced without the knowledge of those recorded.
+- `T4003.011` Скриншот / запис екрана — *Screen Capture*
+  - Зображення чи відео, зняте з екрана пристрою користувача.
+  - Порада: «Скрини листування» — часто підроблюють.
+  - Дескриптор для: Video Content, Image Content
+  - Оригінал: An image or video produced by taking a screen capture of what was visible on a user’s device.
+- `T4003.012` Мем — *Meme*
+  - Контент у формі інтернет-мему: гумористичний, з відсиланнями, з варіаціями від різних користувачів.
+  - Дескриптор для: Content Format
+  - Оригінал: Content is styled in the form of an internet meme; content which is humorous in nature, often referentially with slight variants made by different users.
+- `T4003.013` Стоковий контент — *Stock Content*
+  - Аудіо, відео чи фото зі стокових сервісів або текст-заглушка.
+  - Порада: Стокові фото як «реальні» ілюстрації.
+  - Дескриптор для: Content Format
+  - Оригінал: Audio, Video, or Image content sourced from a stock media provider, or placeholder text content.
+- **`T4005` Мовні особливості** — *Language Details* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: особливості мови, які самі по собі не свідчать про маніпуляцію, але допомагають робити висновки про актора.
+  - Оригінал: This Category contains details about use of language which aren’t indicative of misleading or malicious behaviour on their own, but may be useful information for making assessments about an actor.
+- `T4005.001` Перекладений контент — *Translated Content*
+  - Контент перекладено з однієї мови іншою.
+  - Дескриптор для: Text Content, Video Content, Audio Content
+  - Оригінал: Content which has been translated from one language to another.
+- `T4005.002` Помилка неносія — *Non-Native Language Error*
+  - Помилка чи дивина у мові, нетипова для носія.
+  - Порада: Русизми чи кальки в «українських» дописах.
+  - Дескриптор для: Text Content, Video Content, Audio Content
+  - Оригінал: A non-native language error is a mistake or oddity in use of language atypical of a native speaker.
+- `T4005.003` Кодова лексика — *Coded Terminology*
+  - Кодові слова: заміна літер, «алгоспік», евфемізми, «собачі свистки».
+  - Порада: Обхід модерації, сигнали «своїм».
+  - Дескриптор для: Text Content, Video Content, Audio Content
+  - Оригінал: Content makes use of coded terminology, e.g. letter replacements in words, 'algospeak', euphemisms, or dog whistles.
+- `T4005.004` Машинний переклад — *Machine Translated Content*
+  - Переклад автоматикою, онлайн-перекладачами, ШІ чи іншими неручними методами.
+  - Дескриптор для: Text Content, Video Content, Audio Content
+  - Оригінал: Use of automation, online translation tools, AI, or other non-manual translation methods to translate material from one language to another.
+#### TA63 Narrative Detail
+
+- **`T4006` Доказово неправдивий контент** — *Demonstrably False Content* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: контент, про який можна довести, що його штучно створено або що він містить хибну інформацію.
+  - Оригінал: This Category contains types of content which can be shown to have been artificially created, or content that contains information which is demonstrably incorrect.
+- `T4006.001` Вигадана цитата — *Statement Incorrectly Presented as Made by Individual or Institution*
+  - Заяву помилково приписано особі чи установі.
+  - Порада: «Зеленський заявив…» без джерела.
+  - Дескриптор для: Text Content, Video Content, Audio Content
+  - Оригінал: A statement has incorrectly been presented as having been made by an individual or institution.
+- `T4006.002` Фальшиве «поширення» — *Falsified Depiction of Content Amplification*
+  - Фото чи відео, створене, щоб створити хибне враження, ніби інший контент активно поширюється.
+  - Порада: Підроблені скриншоти «віральних» постів.
+  - Дескриптор для: Image Content, Video Content
+  - Оригінал: Image of Video content which has been created to give the false impression that another piece of content is being amplified online.
+- `T4006.003` Фальшиві графіті чи вивіски — *Falsified Graffiti or Signage*
+  - Фото чи відео, змонтоване, щоб додати графіті чи написи.
+  - Порада: Типовий прийом кампаній Storm-1516 / Matryoshka.
+  - Дескриптор для: Image Content, Video Content
+  - Оригінал: Image or Video content which has been edited to impose graffiti or other signage.
+- `T4006.004` Сексуальний монтаж з обличчям — *Imagery Depicting Individual Edited to Introduce Sexual Material*
+  - Сексуальний контент змонтовано так, щоб додати обличчя цільової особи.
+  - Дескриптор для: Image Content, Video Content
+  - Оригінал: Sexual content has been edited to introduce the target individual’s visage.
+- `T4006.005` Неіснуюча адреса — *Claim to Nonexistent Physical Address*
+  - Заявлено володіння чи зв'язок з фізичною адресою, якої не існує.
+  - Порада: Фейкові «редакції», «офіси».
+  - Дескриптор для: Text Content, Video Content, Audio Content
+  - Оригінал: An ownership or association claim is made with regards to a physical address, but the address doesn't exist.
+- `T4006.006` Чужа реальна адреса — *Incorrect Claim to Real Physical Address*
+  - Заявлено володіння чи зв'язок з реальною адресою, яка насправді не належить заявнику.
+  - Дескриптор для: Text Content, Video Content, Audio Content
+  - Оригінал: An ownership or association claim is made with regards to a physical address, but the address is not actually owned or associated with the claimant.
+- `T4006.007` Неправильне маркування — *Mislabeled Publication*
+  - Публікацію не позначено як вимагають правила платформи (напр., політична реклама без мітки).
+  - Дескриптор для: Post, Advertisement
+  - Оригінал: A Publication has not been correctly labeled in line with platform policy (e.g. an Advertisement missing a political label).
+- `T4006.008` Вигадана дія — *Action Incorrectly Presented as Taken by Individual or Institution*
+  - Твердження неправдиво приписує дію особі чи установі.
+  - Порада: «ЗСУ обстріляли…», коли це не так.
+  - Дескриптор для: Text Content, Video Content, Audio Content
+  - Оригінал: A claim incorrectly attributes an action as having been taken by an individual or institution.
+#### TA65 Content Detail
+
+- **`T4007` Відповідність правилам платформи** — *Content Relationship to Platform Policy* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: чи узгоджується контент із заявленими правилами платформи.
+  - Оригінал: This Category enables documentation of whether content is aligned with a platform's stated policy.
+- `T4007.001` Порушує правила — *Content Goes Against Platform Policy*
+  - Опублікований контент порушує правила платформи.
+  - Порада: Підстава для скарги платформі.
+  - Дескриптор для: Content Format, Publication Type
+  - Оригінал: Published content goes against the stated policy of the platform it was published to.
+- `T4007.002` У межах правил — *Content Within Platform Policy*
+  - Опублікований контент не порушує правил платформи.
+  - Дескриптор для: Content Format, Publication Type
+  - Оригінал: Published content is within the stated policy of the platform it was published to.
+#### TA61 Publication Details
+
+- **`T4008` Функції тегування** — *Use of Tagging Feature* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: функції платформ, які можна застосувати до публікації.
+  - Оригінал: This Category contains different features platforms offer which an be applied to a publication.
+- `T4008.001` Геомітка — *Geolocation*
+  - Позначено геолокацію через функцію платформи.
+  - Дескриптор для: Publication Type, Text Content
+  - Оригінал: Use of a Platform's feature to tag a geolocation.
+- `T4008.002` Хештег — *Hashtag*
+  - Позначено хештег.
+  - Порада: Захоплення хештегів, хештег-спам.
+  - Дескриптор для: Publication Type, Text Content
+  - Оригінал: Use of a Platform's feature to tag a hashtag.
+- **`T4009` Налаштування доступу до публікації** — *Publication Access Settings* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: як налаштовано доступ до публікації.
+  - Оригінал: This Category contains different ways that access to a publication can be configured.
+- `T4009.001` Обмежена кількість переглядів — *Number of Times Publication can be Viewed Limited per User*
+  - Пост чи повідомлення обмежує кількість переглядів на користувача (напр., снепи Snapchat).
+  - Дескриптор для: Post, Message
+  - Оригінал: A post or message uses a platform's feature to limit the number of times it is able to be viewed per user (e.g. Snapchat Snaps).
+- `T4009.002` Автовидалення — *Access to Publication Automatically Removed after Specified Time Expires*
+  - Доступ до допису, повідомлення чи файлу автоматично зникає після певного часу (напр., сторіс Instagram).
+  - Порада: Ускладнює збір доказів — архівуй одразу.
+  - Дескриптор для: Post, Message, File
+  - Оригінал: A post, message or file uses a platform's feature to automatically remove the ability to view it after a time window has expired (e.g. Instagram Stories).
+- `T4009.003` Перегляд лише для обраних — *Ability to View Publication Restricted to Specified Audience within Platform*
+  - Контент, що за замовчуванням був би доступний широко, відкрито лише для певної групи.
+  - Дескриптор для: Post, Stream, File
+  - Оригінал: A post, stream, or file which would otherwise be accessible to a broad group of users (per the platform's default functionality) has been configured to be viewable only to a specified group by the publishing asset.
+- `T4009.004` Коментування лише для обраних — *Ability to Comment on Publication Restricted to Specified Audience within Platform*
+  - Коментувати можуть лише вказані користувачі.
+  - Дескриптор для: Post, Stream, File
+  - Оригінал: A post, stream, or file which would otherwise be accessible to a broad group of users (per the platform's default functionality) has been configured to be commentable to a specified group by the publishing asset.
+- `T4009.005` Коментарі вимкнено — *Ability to Comment on Publication Disabled for All Users within Platform*
+  - Коментування вимкнено для всіх користувачів.
+  - Порада: Щоб під фейком не з'являлися спростування.
+  - Дескриптор для: Post, Stream, File, Message
+  - Оригінал: A post, stream, message, or file has had the platform's default comment functionality turned off for all platform users.
+#### TA62 Content Origin
+
+- **`T4201` Згенеровано ШІ** — *AI-Generated Content*
+  - Контент згенеровано за допомогою ШІ.
+  - Порада: Дескриптор до формату контенту.
+  - Дескриптор для: Content Format
+  - Оригінал: Content was generated using AI.
+- `T4201.001` Діпфейк-імітація — *Deepfake Impersonation*
+  - ШІ згенерував діпфейк, що імітує конкретну людину.
+  - Порада: Діпфейки посадовців і командирів.
+  - Дескриптор для: Video Content, Image Content, Audio Content
+  - Оригінал: AI was used to generate a deepfake impersonation of an individual.
+- `T4201.002` Сексуальний діпфейк — *Sexual Deepfake Impersonation*
+  - ШІ згенерував діпфейк, що зображує людину в сексуальному контексті.
+  - Дескриптор для: Video Content, Image Content, Audio Content
+  - Оригінал: AI was used to generate a deepfake impersonation of an individual which depicts them sexually.
+- `T4201.003` ШІ-«роздягання» — *AI-Nudified Imagery*
+  - ШІ створив «роздягнену» версію наявного медіа.
+  - Дескриптор для: Video Content, Image Content
+  - Оригінал: AI was used to produce an undressed (‘nudified’) version of existing media.
+- **`T4202` Приватні матеріали** — *Private Materials*
+  - Заголовок групи: контент, зазвичай призначений для приватної аудиторії.
+  - Дескриптор для: Content Format, File
+  - Оригінал: This Category contains different types of content typically intended for a private audience.
+- `T4202.001` Персональні дані (PII) — *Personally Identifiable Information*
+  - Контент містить персональні дані особи чи установи: ім'я, акаунти, адресу, контакти, роботодавця, друзів, родину.
+  - Порада: Доксинг журналістів, волонтерів.
+  - Дескриптор для: Content Format, File
+  - Оригінал: Content contains personally identifiable information (or “PII”) about a person or institution, such as their name, social accounts, physical address, contact details, information about their employer, or their friends or family.
+- `T4202.002` Приватні інтимні зображення — *Private Intimate Imagery*
+  - Зображення людини оголеною, під час сексу чи в інших інтимних ситуаціях, де очікується приватність.
+  - Дескриптор для: Image Content, Video Content
+  - Оригінал: Content is private intimate imagery; imagery which depicts an individual in a state of undress, engaging in sexual activity, or in other intimate situations where there is a reasonable expectation of privacy.
+- `T4202.003` Внутрішнє листування — *Internal Communications*
+  - Внутрішня комунікація, яку автори хотіли зберегти приватною.
+  - Дескриптор для: File, Content Format
+  - Оригінал: Content is internal communications originally intended to be kept private by the communicating party.
+- `T4202.004` Внутрішній документ — *Internal Document*
+  - Внутрішній документ, який автор хотів зберегти приватним.
+  - Дескриптор для: File, Content Format
+  - Оригінал: Content is an internal document originally intended to be kept private by the party who created it.
+- `T4202.005` Внутрішній список контактів — *Internal Contacts List*
+  - Внутрішній перелік людей чи установ з контактами.
+  - Дескриптор для: File, Content Format
+  - Оригінал: Content is an internal list of people or institutions, and their contact details.
+- `T4202.006` Облікові дані — *Asset Login Credentials*
+  - Логіни й паролі до онлайн-активу (напр., акаунта).
+  - Дескриптор для: File, Text Content
+  - Оригінал: Content is login credentials for an online asset (e.g. an account).
+- `T4202.007` Злив приватних матеріалів — *Content Constitutes Leak of Private Material*
+  - Приватні матеріали без згоди опубліковано для аудиторії, якій вони не призначалися.
+  - Порада: Hack-and-leak операції.
+  - Дескриптор для: Private Materials
+  - Оригінал: Private materials have been non-consensually published to an audience not originally intended to have access to said materials.
+- **`T4203` Відредаговано без розкриття** — *Edited Content*
+  - Контент змінено без повідомлення про це.
+  - Дескриптор для: Image Content, Video Content, Audio Content
+  - Оригінал: Content has been edited without disclosure.
+- `T4203.001` Вирізаний фрагмент — *Clipped Content*
+  - Фрагмент вирізано з довшого аудіо чи відео без розкриття.
+  - Порада: Вирвані з контексту шматки інтерв'ю (разом із T4402.008).
+  - Дескриптор для: Video Content, Audio Content
+  - Оригінал: Content was clipped from a longer piece of Audio or Video Content without disclosure.
+- `T4203.002` Обрізане зображення — *Cropped Content*
+  - Фото чи відео обрізано (наближено частину кадру) без розкриття.
+  - Дескриптор для: Image Content, Video Content
+  - Оригінал: Image or Video Content has been edited to zoom in on part of the visuals without disclosure.
+- `T4203.003` Змінено швидкість — *Playback Speed Altered*
+  - Змінено швидкість відтворення аудіо чи відео без розкриття.
+  - Порада: «П'яна» Ненсі Пелосі — сповільнене відео.
+  - Дескриптор для: Video Content, Audio Content
+  - Оригінал: Audio or Video Content has had its playback speed edited without disclosure.
+- `T4203.004` Прибрано джерело — *Source Removed from Content*
+  - Контент відредаговано так, що оригінальне джерело прибрано чи приховано.
+  - Порада: Обрізані вотермарки.
+  - Дескриптор для: Image Content, Video Content, Audio Content
+  - Оригінал: Content was edited in such a way that its original source has been removed or obscured without disclosure.
+- `T4203.005` Відредаговано ШІ — *AI-Edited Content*
+  - Наявний контент змінено за допомогою ШІ.
+  - Дескриптор для: Video Content, Audio Content, Image Content
+  - Оригінал: AI has been used to edit existing content.
+#### TA63 Narrative Detail
+
+- **`T4401` Перевірюваність інформації** — *Content Verifiability* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: наскільки інформацію можна незалежно перевірити.
+  - Порада: Сюди записуєш результат власного фактчеку.
+  - Оригінал: This Category contains items which can be used to document the degree to which information can be independently verified or validated.
+- `T4401.001` Інформацію підтверджено — *Information is Verified*
+  - Аналітик незалежно підтвердив інформацію через надійний фактчек.
+  - Дескриптор для: Content Format
+  - Оригінал: Information presented by the actor has been independently confirmed by the analyst through credible fact-checking.
+- `T4401.002` Інформація хибна — *Information is False*
+  - Аналітик через надійний фактчек підтвердив, що інформація неправдива.
+  - Порада: Коли є спростування (матеріал фактчекерів).
+  - Дескриптор для: Content Format
+  - Оригінал: Information presented by the actor has been confirmed to be false by the analyst through credible fact-checking.
+- `T4401.003` Інформацію неможливо перевірити — *Information is Unverifiable*
+  - Аналітик не може ні підтвердити, ні спростувати через брак доступних надійних доказів.
+  - Порада: Для тверджень без спростування — замість вигадування висновку.
+  - Дескриптор для: Content Format
+  - Оригінал: Information presented by the actor cannot be confirmed or refuted by the analyst due to a lack of accessible, credible evidence.
+- `T4401.004` Інформація оманлива — *Information is Misleading*
+  - Є правдиві факти, але подані в оманливий спосіб.
+  - Дескриптор для: Content Format
+  - Оригінал: Information presented by the actor contains some accurate or verifiable information, but is presented in a misleading way.
+- `T4401.005` Створено як сатиру — *Content Produced as Satire*
+  - Контент створено для гумору чи коментаря, а не для передачі фактів.
+  - Дескриптор для: Content Format
+  - Оригінал: Content was created for humor or commentary, not to convey factual information.
+- `T4401.006` Контент уже перевіряли — *Content Previously Fact Checked*
+  - Цей самий контент раніше розбирали фактчекери.
+  - Дескриптор для: Content Format
+  - Оригінал: Content has been identified which was previously addressed by Fact Checkers.
+- `T4401.007` Твердження вже перевіряли — *Claim Previously Fact Checked*
+  - Це твердження раніше розбирали фактчекери.
+  - Порада: Рецикл старих фейків.
+  - Дескриптор для: Content Format
+  - Оригінал: A claim has been identified which was previously addressed by Fact Checkers.
+- **`T4402` Зміна контексту** — *Reframe Context* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: інформацію подано поза початковим контекстом так, що змінюється її зміст чи значення.
+  - Оригінал: Information presented outside of its original context in such a way that reframes its meaning or implications.
+- `T4402.001` Хибні субтитри — *Incorrect Subtitled Speech Reframes Context*
+  - Неправильний переклад у субтитрах створює хибне враження про сказане.
+  - Порада: Субтитри до промов іноземних політиків.
+  - Дескриптор для: Video Content, Image Content
+  - Оригінал: Incorrect translation of subtitled speech giving a false impression of what was being said.
+- `T4402.002` Змінений репортаж медіа — *Edits Made to News Report which Reframe Context*
+  - Репортаж справжнього медіа змонтовано так, що змінено зміст.
+  - Дескриптор для: Content Format
+  - Оригінал: A report published by a legitimate news outlet has been edited to change what was reported.
+- `T4402.003` Старе подано як нове — *Historic Content Incorrectly Presented as Current*
+  - Контент про минулі події подано як свіжий чи поточний.
+  - Порада: Старі фото/відео вибухів, протестів.
+  - Дескриптор для: Video Content, Image Content, Audio Content
+  - Оригінал: Content depicting previously occurring events presented as depicting a recent or ongoing event.
+- `T4402.004` Чуже місце — *Content Incorrectly Presented as Depicting Another Location*
+  - Контент з одного місця подано як зняте в іншому.
+  - Порада: Кадри із Сирії як «Україна».
+  - Дескриптор для: Video Content, Image Content, Audio Content
+  - Оригінал: Content depicting one location presented as if it depicts a different location.
+- `T4402.005` Відеогра як реальність — *Video Game Content Incorrectly Presented as Depicting Reality*
+  - Кадри з відеоігор (напр., Arma 3) подано як справжні.
+  - Дескриптор для: Video Content, Image Content, Audio Content
+  - Оригінал: Footage from video games presented as authentic, real-world material.
+- `T4402.006` ШІ-контент як реальність — *AI-Generated Content Incorrectly Presented as Depicting Reality*
+  - Згенеровані ШІ фото, відео чи аудіо подано як справжні.
+  - Дескриптор для: Video Content, Image Content, Audio Content
+  - Оригінал: Images, videos, or audio generated using AI presented as authentic, real-world material.
+- `T4402.007` Монтаж як оригінал — *Context Reframed by Edits to Media*
+  - Змінений чи маніпульований контент подано як незмінений і справжній.
+  - Дескриптор для: Video Content, Image Content, Audio Content
+  - Оригінал: Altered or manipulated content is presented as unedited and authentic.
+- `T4402.008` Цитату вирвано з контексту — *Statement Reframed by Removal from Context*
+  - Заяву особи чи установи вирвано з контексту, що змінює її зміст.
+  - Дескриптор для: Content Format
+  - Оригінал: A statement made by an individual or institution has been taken out of context, which reframes its meaning or interpretation.
+- `T4402.009` Кіно як реальність — *Entertainment Media Content Incorrectly Presented as Depicting Reality*
+  - Кадри з фільмів, серіалів чи інших постановок подано як справжні події.
+  - Дескриптор для: Video Content, Image Content, Audio Content
+  - Оригінал: Clips or stills from staged movies, series, or other staged performances are shared as authentic, non-staged depiction of real-world events.
+- `T4402.010` Сатиру подано як факт — *Content Originally Produced as Satire Presented as Not Satire*
+  - Справжню сатиру поширюють як фактичну новину.
+  - Дескриптор для: Content Format
+  - Оригінал: Genuine satire is shared as though it were factual reporting.
+- **`T4403` Проблеми з науковими посиланнями** — *Issues with Cited Academic Research* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: наратив посилається на дослідження, легітимність якого сумнівна.
+  - Оригінал: Narrative provides a citation to academic research which has issues impacting its legitimacy.
+- `T4403.001` Неіснуюче дослідження — *Narrative Cites Nonexistent Academic Research*
+  - Наратив посилається на дослідження, якого не існує.
+  - Дескриптор для: Content Format
+  - Оригінал: Narrative provides a citation to academic research which does not exist to support a claim.
+- `T4403.002` Перекручені висновки дослідження — *Narrative Misrepresents Findings of Cited Academic Research*
+  - Наратив перекручує висновки дослідження, на яке посилається.
+  - Дескриптор для: Content Format
+  - Оригінал: Narrative misrepresents the findings of cited academic research to support a claim.
+- `T4403.003` Відкликане дослідження — *Narrative Cites Retracted Academic Research*
+  - Наратив спирається на відкликану (retracted) статтю.
+  - Дескриптор для: Content Format
+  - Оригінал: Narrative supports a claim by citing academic research which has been retracted.
+- `T4403.004` Нерецензоване дослідження — *Narrative Cites Academic Research not Peer Reviewed*
+  - Наратив не розкриває, що посилається на дослідження без рецензування (напр., препринт).
+  - Дескриптор для: Content Format
+  - Оригінал: Narrative does not disclose that it cites academic research which has not been peer reviewed to support a claim.
+- **`T4404` Проблеми зі статистикою** — *Issues with Presented Statistical Evidence* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: твердження спирається на статистику з проблемами валідності.
+  - Оригінал: A claim is presented alongside statistics which have validity issues.
+- `T4404.001` Вигадана статистика — *Narrative Presents Fabricated Statistics as Genuine Data*
+  - Статистику не отримано з реальних даних, але подано як результат досліджень.
+  - Дескриптор для: Content Format
+  - Оригінал: A claim is presented alongside statistics which were not generated using real data points, but presented as legitimate statistics grounded in research.
+- `T4404.002` Вибіркова статистика — *Narrative Uses Selective Statistics to Support Claim*
+  - Подано лише вигідну підмножину даних.
+  - Дескриптор для: Content Format
+  - Оригінал: Content presents a selective subset of data which produces beneficial statistics to support a claim.
+- `T4404.003` Неправильно витлумачена статистика — *Narrative Uses Misinterpreted Statistics to Support Claim*
+  - Реальну статистику витлумачено неправильно.
+  - Дескриптор для: Content Format
+  - Оригінал: Narrative uses real statistics in support of a claim, but presents an incorrect interpretation of their meaning.
+- `T4404.004` Оманлива візуалізація — *Narrative Uses Misleading Data Visualisation*
+  - Діаграма (стовпчики, лінії, кругова) спотворює дані.
+  - Порада: Обрізані осі, маніпуляції масштабом.
+  - Дескриптор для: Image Content, Video Content
+  - Оригінал: Narrative presents a data visualisation (such as a bar, line, or pie chart) which misrepresents data in support of a claim.
+- **`T4405` Проблеми із заголовком** — *Issue with Content's Headline* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: проблема з тим, як названо контент.
+  - Оригінал: There is an issue with how a piece of content has been titled.
+- `T4405.001` Клікбейт — *Content Constitutes Clickbait*
+  - Заголовок, що чіпляє увагу й інтригує («ви не повірите…»), щоб людина відкрила матеріал.
+  - Дескриптор для: Publication Type, Content Format
+  - Оригінал: Content with attention-grabbing, knowledge gap titles to attract attention and encourage a view.
+- **`T4406` Риторичні прийоми** — *Rhetorical Device* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: риторичні прийоми й логічні хиби, що можуть вводити в оману.
+  - Оригінал: This Category contains rhetorical devices or fallacies which can mislead.
+- `T4406.001` Прив'язка до актуальних подій — *Narrative Ties In to Current Events*
+  - Наратив спирається на події чи теми, що зараз у центрі уваги.
+  - Порада: Фейки «на хвилі» новин.
+  - Дескриптор для: Content Format
+  - Оригінал: A narrative builds upon or otherwise ties in to events or narratives which are currently or recently within the public conversation or sphere of focus.
+- `T4406.002` Хибна причина — *Narrative Uses False Cause*
+  - Хиба «після цього — отже, через це»: дві події разом чи послідовно вважають причиною і наслідком.
+  - Дескриптор для: Content Format
+  - Оригінал: False cause is the fallacy of assuming that one event causes another simply because the two occur together or in sequence.
+- `T4406.003` Вотебаутизм — *Narrative Uses Whataboutism*
+  - Ухиляння від аргументу переведенням уваги на інше питання («а у вас…»).
+  - Дескриптор для: Content Format
+  - Оригінал: Whataboutism is a rhetorical device in which someone avoids addressing an argument by diverting attention to a different or unrelated issue.
+- `T4406.004` Вибірковість (cherry picking) — *Narrative Uses Cherry Picking*
+  - Подають лише докази «за», ігноруючи ті, що суперечать.
+  - Дескриптор для: Content Format
+  - Оригінал: Cherry-picking refers to selectively presenting evidence that supports a claim while ignoring evidence that challenges it.
+- `T4406.005` Анекдотичний доказ — *Narrative Uses Anecdote*
+  - Особистий досвід чи окремий випадок (часто чутки) як «доказ», переважно щоб дискредитувати статистику.
+  - Порада: «Моя сусідка після щеплення…»
+  - Дескриптор для: Content Format
+  - Оригінал: Anecdotes are the use of evidence in the form of personal experience or an isolated case, possibly rumour or hearsay, most often to discredit statistics.
+- `T4406.006` Солом'яне опудало — *Narrative Uses Strawman*
+  - Аргумент опонента перекручують чи перебільшують, щоб легше його атакувати.
+  - Дескриптор для: Content Format
+  - Оригінал: Strawman is a rhetorical device in which someone misrepresents or exaggerates another person’s argument to make it easier to attack or refute.
+- `T4406.007` Навідне питання — *Narrative Uses Leading Question*
+  - Формулювання чи послідовність питань непомітно підводить до готового висновку.
+  - Порада: «А чому влада мовчить про…?»
+  - Дескриптор для: Content Format
+  - Оригінал: Leading questions are a manipulative questioning technique where the phrasing or sequence of questions subtly steers the respondent toward a predetermined conclusion.
+- `T4406.008` Апеляція до емоцій — *Narrative Uses Appeal to Emotion*
+  - Емоційно заряджена мова викликає сильні почуття замість логічних аргументів.
+  - Дескриптор для: Content Format
+  - Оригінал: Appeal to emotion is a persuasive tactic that uses emotionally charged language to provoke strong feelings instead of presenting logical evidence.
+- `T4406.009` Перебільшення — *Narrative Uses Exaggeration*
+  - Факти, якості чи події подано значущішими чи драматичнішими, ніж вони є.
+  - Дескриптор для: Content Format
+  - Оригінал: Exaggeration is the act of overstating or amplifying facts, qualities, or events to make them seem more significant or dramatic than they really are.
+#### TA62 Content Origin
+
+- **`T4407` Джерело контенту** — *Content Sourcing Details* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: що заявлено про джерело контенту.
+  - Оригінал: This Category contains different sourcing claims for a piece of content.
+- `T4407.001` Неправильне джерело — *Incorrect Content Source Presented*
+  - Контент приписано не тому, хто його створив.
+  - Дескриптор для: Content Presented as Produced by Third Party, Content Presented as Produced by Actor
+  - Оригінал: An incorrect source is presented as having produced a piece of content.
+- `T4407.002` Подано як від третьої сторони — *Content Presented as Produced by Third Party*
+  - Контент подано як створений кимось іншим («нам надіслали», «пишуть місцеві»).
+  - Дескриптор для: Content Format, Source Embedded in Media
+  - Оригінал: A piece of content is framed as having been produced by a third party.
+- `T4407.003` Подано як власний — *Content Presented as Produced by Actor*
+  - Контент подано як створений самим автором публікації.
+  - Дескриптор для: Content Format, Source Embedded in Media
+  - Оригінал: A piece of content is framed as having been produced by the actor who published the content.
+- `T4407.004` Джерело всередині медіа — *Source Embedded in Media*
+  - У фото чи відео вбудовано вказівку на джерело (напр., плашка з логотипом).
+  - Порада: Підроблені логотипи медіа на відео.
+  - Дескриптор для: Image Content, Video Content
+  - Оригінал: Image or video content contains sourcing embedded within the it (e.g. a visual overlay providing the source).
+- `T4407.005` Анонімізований контент — *Anonymised Content*
+  - Контент навмисно анонімізовано, щоб приховати людей у кадрі або автора.
+  - Дескриптор для: Content Format
+  - Оригінал: Content intentionally produced to anonymise individuals depicted, or to hide the identity of who produced it.
+#### TA65 Content Detail
+
+- **`T4601` Оптимізація під алгоритми** — *Content Algorithmic Optimisation* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: як контент підганяють під алгоритми платформ.
+  - Оригінал: This Category contains different ways content can be optimised for performance in platforms' algorithms.
+- `T4601.001` Під рекомендації платформи — *Platform Recommendation Algorithm Optimised Content*
+  - Контент навмисно зроблено так, щоб алгоритм рекомендацій його просував.
+  - Дескриптор для: Post, Content Format
+  - Оригінал: Content has been intentionally produced in such a way that it optimises how a platform's content recommendation algorithm favours it in promoting it to platform users.
+- `T4601.002` SEO — *Search Engine Optimised Content*
+  - Контент оптимізовано для вищих позицій у пошуковиках.
+  - Порада: Відповідник 1.x T0046 Search Engine Optimization.
+  - Дескриптор для: Post, Content Format
+  - Оригінал: Content has been intentionally produced in such a way that it optimises its ranking in search results provided by search engine platforms.
+#### TA64 Content Effect
+
+- **`T4602` Контент містить посилання** — *Content Contains Link*
+  - Різні способи, якими контент посилається на інші матеріали чи активи.
+  - Дескриптор для: Text Content
+  - Оригінал: This Category contains different ways content can link to other online content or assets.
+- `T4602.001` Замасковане посилання — *Content Contains Disguised Link*
+  - Гіперпосилання виглядає так, ніби веде в інше місце.
+  - Дескриптор для: Text Content
+  - Оригінал: Content links out to another online asset or material using a link which has been disguised using a hyperlink to look it links to something else.
+- `T4602.002` Скорочене посилання — *Content Contains Shortened Link*
+  - Посилання скорочено сервісом скорочення.
+  - Дескриптор для: Text Content
+  - Оригінал: Content links out to another online asset or material using a link which has been shortened by a link shortening service.
+- `T4602.003` QR-код — *Content Contains QR Code Link*
+  - Посилання подано як QR-код.
+  - Порада: QR-коди на листівках, «квішинг».
+  - Дескриптор для: Image Content, Video Content
+  - Оригінал: Content links out to another online asset or material using a QR Code.
+- `T4602.004` Вбудоване посилання — *Content Contains Embedded Link*
+  - Посилання через штатне вбудовування платформи: цитата-твіт, кінцева заставка YouTube тощо.
+  - Дескриптор для: Publication Type, Content Format
+  - Оригінал: Content uses a platform's native embedding feature to link to another asset or material, such as a quote post on X/Twitter, or a video end screen on YouTube.
+- **`T4603` Дія контенту** — *Content Action* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: що «робить» контент щодо аудиторії.
+  - Оригінал: This Category contains different actions which can be taken by a piece of content.
+- `T4603.001` Погроза — *Content Threatens Action*
+  - Контент містить погрозу конкретної дії.
+  - Дескриптор для: Content Format, Discussion
+  - Оригінал: Content includes the threat of taking a specific action.
+- `T4603.002` Заклик — *Content Encourages Action*
+  - Контент заохочує іншого користувача до конкретної дії.
+  - Порада: «Поширте, поки не видалили!»
+  - Дескриптор для: Content Format, Discussion
+  - Оригінал: Content includes the encourages another user to take a specific action.
+- `T4603.003` Інструкція — *Content Contains Instructions for Action*
+  - Контент містить інструкцію, як виконати дію.
+  - Дескриптор для: Content Format, Discussion
+  - Оригінал: Content includes instructions on how to take a specific action.
+- `T4603.004` Прохання про дію — *Content Solicits Action*
+  - Контент прямо просить іншого користувача щось зробити.
+  - Дескриптор для: Content Format, Discussion
+  - Оригінал: Content includes a request for another user to take a specific action.
+- `T4603.005` Зображення фізичної шкоди — *Content Depicts Physical Harm*
+  - Контент показує фізичну шкоду.
+  - Дескриптор для: Image Content, Audio Content
+  - Оригінал: Content depicts a physical harm.
+- `T4603.006` Вимога таємності — *Content Solicits Secrecy*
+  - Контент просить тримати взаємодію, вимоги чи інформацію в секреті.
+  - Порада: Ознака вербування, сексторшену.
+  - Дескриптор для: Content Format, Discussion
+  - Оригінал: Content includes a request for the recipient to keep the interaction, demands made, or information shared confidential.
+- `T4603.007` Запит інформації — *Content Solicits Information*
+  - Контент просить надати конкретну інформацію.
+  - Порада: «Скиньте, де стоїть техніка» — збір розвідданих.
+  - Дескриптор для: Content Format, Discussion
+  - Оригінал: Content includes a request for the recipient to provide specific information.
+- `T4603.008` Опис дії — *Content Describes Activity*
+  - Контент описує дію.
+  - Дескриптор для: Content Format, Discussion
+  - Оригінал: Content describes an action.
+- `T4603.009` Явна дія — *Explicit Content Action*
+  - Дія контенту явна: пряма погроза («якщо зробиш X, я зроблю Y»), пряме прохання («хочу, щоб ти зробив X»).
+  - Порада: Уточнення до T4603.001–.008.
+  - Дескриптор для: Content Action
+  - Не поєднується з: Implicit Content Action
+  - Оригінал: The action taken by a piece of content is explicit. For example, there was an explicit threat of action (e.g. "If you do X I will do Y"), solicitation for action (e.g. "I want you to do X").
+- `T4603.010` Неявна дія — *Implicit Content Action*
+  - Дія контенту неявна: натяк-погроза («будь обережним, якщо це зробиш»), натяк-прохання («було б добре, якби X сталося»).
+  - Дескриптор для: Content Action
+  - Не поєднується з: Explicit Content Action
+  - Оригінал: The action taken by a piece of content is implicit. For example, there was an implied threat of action (e.g. "You should be very careful if you do that"), solicitation for action (e.g. "It would be nice if X happened").
+- **`T4604` Шкідливий контент** — *Harmful Content* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: контент шкідливий за природою.
+  - Оригінал: Content is harmful in nature.
+- `T4604.001` Небажані сексуальні зображення — *Content Constitutes Unsolicited Sexual Imagery*
+  - Сексуальний контент надіслано без запиту («кіберфлешинг»).
+  - Дескриптор для: Post, Message, Email, Call, Content Format, File
+  - Оригінал: Content is sexual in nature, and has been delivered unsolicited to an audience (AKA “cyberflashing”).
+- `T4604.002` Небажаний запит інтимних фото — *Content Constitutes Unsolicited Request for Sexual Imagery*
+  - Непрохане прохання надіслати сексуальні зображення.
+  - Дескриптор для: Post, Message, Email, Call, Content Format
+  - Оригінал: Content constitutes an unsolicited request for sexual imagery from an individual.
+- `T4604.003` Вуаєристський контент — *Content Constitutes Voyeuristic Content*
+  - Фото чи відео людини, зняте потайки із сексуальною метою.
+  - Дескриптор для: Audio Content, Image Content, Video Content, Post, Message, Email, Call, Stream, File
+  - Оригінал: Image or Video content secretively taken of another individual for sexual purpose.
+- `T4604.004` CSAM — *Content Constitutes CSAM*
+  - Матеріали сексуального насильства чи експлуатації дітей.
+  - Порада: Негайно — до правоохоронців; не зберігати й не поширювати.
+  - Дескриптор для: Post, Message, Email, Call, Stream, File, Search Results, Search, Advertisement, Audio Content, Image Content, Video Content
+  - Оригінал: Content is media which show sexual abuse or exploitation of a child.
+- `T4604.005` Сексторшен — *Content Constitutes Sextortion*
+  - Вимагання під загрозою опублікувати сексуальні матеріали з людиною.
+  - Дескриптор для: Post, Message, Email, Call, File, Text Content, Audio Content, Video Content
+  - Оригінал: Content extorts an individual with threat of non-consensual publication of sexual material depicting the target.
+- `T4604.006` Образливий контент — *Content Constitutes Abusive Content*
+  - Цілеспрямовані негативні повідомлення, небажані для отримувача.
+  - Порада: Цькування, хейт-атаки.
+  - Дескриптор для: Post, Message, Email, Call, Stream, File, Advertisement, Content Format, Search
+  - Оригінал: Content is targeted negative messaging, unwanted by the recipient.
+- `T4604.007` Дискримінаційний контент — *Content Constitutes Discriminatory Content*
+  - Шкідливі повідомлення, що поширюють стереотипи чи упередження за однією ознакою: орієнтація, гендер, раса, релігія, інвалідність чи інша захищена ознака.
+  - Дескриптор для: Post, Message, Email, Call, Stream, File, Advertisement, Content Format, Search Results, Search
+  - Оригінал: Content is harmful or negative messaging that perpetuates stereotypes, biases, or prejudices based on a single personal characteristic such as sexual orientation, gender, race, religion, disability, or other legally protected social identities or attributes.
+- `T4604.008` Інтерсекційна дискримінація — *Content Constitutes Intersectional Discriminatory Content*
+  - Те саме, але за кількома ознаками одночасно.
+  - Порада: Напр., атаки на жінок-журналісток певної етнічності.
+  - Дескриптор для: Post, Message, Email, Call, Stream, File, Advertisement, Content Format, Search Results, Search
+  - Оригінал: Content is harmful or negative messaging that perpetuates stereotypes, biases, or prejudices based on multiple personal characteristic such as sexual orientation, gender, race, religion, disability, or other legally protected social identities or attributes.
+#### TA67 Offline Material
+
+- **`T4801` Особиста взаємодія** — *In-Person Interaction*
+  - Матеріали, створені чи передані під час особистої зустрічі учасників.
+  - Оригінал: This Category contains materials produced or exchanged through in-person interactions between participants.
+- `T4801.001` Розмова — *Discussion*
+  - Учасники спілкуються наживо віч-на-віч.
+  - Оригінал: Participants communicate via a direct in-person discussion.
+#### TA66 Narrative Theme
+
+- **`T6001` Наративи щодо суб'єкта** — *Narrative Related to Subject* _(заголовок групи, сам не ставиться)_
+  - Заголовок групи: типові теми наративів, спрямованих на конкретну особу чи установу.
+  - Оригінал: This Category contains different narratives themes which can target a specific subject.
+- `T6001.001` Суб'єкт — «з ворожого табору» — *Narrative Frames Subject as Aligned with Outgroup*
+  - Наратив показує суб'єкта таким, що поділяє цінності, позиції чи зв'язки групи, яку аудиторія сприймає негативно.
+  - Порада: «Він працює на Захід/Кремль/Сороса».
+  - Дескриптор для: Publication Type, In-Person Interaction
+  - Оригінал: A narrative portrays the subject as holding values, positions, or affiliations associated with a group regarded negatively by the target audience.
+- `T6001.002` Суб'єкт порушив табу — *Narrative Frames Subject as taking Taboo Action*
+  - Наратив стверджує, що суб'єкт зробив щось табуйоване чи соціально неприйнятне для аудиторії.
+  - Дескриптор для: Publication Type, In-Person Interaction
+  - Оригінал: A narrative portrays the subject as having taken an action that is regarded as taboo or socially unacceptable by the target audience.
+- `T6001.003` Суб'єкт ірраціональний — *Narrative Frames Subject as Irrational on Given Issue*
+  - Наратив показує суб'єкта ірраціональним, нестабільним чи нерозсудливим у певному питанні.
+  - Порада: «Неадекватний», «істерика».
+  - Дескриптор для: Publication Type, In-Person Interaction
+  - Оригінал: A narrative portrays the subject as irrational, unstable, or unreasonable in their position on a specific issue.
+
+## Assessments — оцінки
+
+### P20 Impact
+
+#### TA80 Within Campaign Impact
+
+- **`A0001` Вплив на актив** — *Impact on Asset*
+  - Як діяльність вплинула на активи кампанії.
+  - Оригінал: Impact of activity on assets.
+- `A0001.001` Підвищено легітимність активу — *Increase Asset Legitimacy*
+  - Діяльність, за оцінкою, зробила активи кампанії надійнішими й правдоподібнішими як джерела.
+  - Порада: Напр., канал набрав «авторитет» завдяки цитуванням у медіа. Відповідник 1.x TA16.
+  - Оригінал: Activity has been assessed to have made campaign assets appear more legitimate / trustworthy as sources of information.
+- `A0001.002` Закріплення в інформаційному просторі — *Persist in the Information Space*
+  - Діяльність, за оцінкою, підвищила шанси активів кампанії залишатися активними.
+  - Порада: Резервні канали, дзеркала. Відповідник 1.x TA11 Persist.
+  - Оригінал: Activity has been assessed to have made campaign assets more likely to remain active within an information space.
+- `A0001.003` Приховано координацію — *Conceal Presence of Coordination*
+  - Діяльність, за оцінкою, замаскувала координацію онлайн-активів.
+  - Оригінал: Activity has been assessed to have masked coordination of online assets.
+- `A0001.004` Приховано цифрову інфраструктуру — *Conceal Digital Infrastructure*
+  - Діяльність, за оцінкою, приховала дані про цифрову інфраструктуру кампанії.
+  - Порада: Проксі, приховані WHOIS, CDN.
+  - Оригінал: Activity has been assessed to have masked information about digital infrastructure used to conduct campaign activity.
+- **`A0002` Вплив на публікацію** — *Impact on Publication*
+  - Як діяльність вплинула на публікації.
+  - Оригінал: Impact of activity on publications.
+- `A0002.001` Максимізовано охоплення публікації — *Maximise Exposure to Publication*
+  - Діяльність, за оцінкою, суттєво збільшила охоплення публікації.
+  - Порада: Відповідник 1.x TA17 Maximise Exposure.
+  - Оригінал: Activity has been assessed to have significantly increased exposure to a publication.
+- **`A0003` Вплив на кампанію** — *Impact on Campaign*
+  - Як діяльність вплинула на кампанію загалом.
+  - Оригінал: Impact of activity on the campaign as a whole.
+- `A0003.001` Розірвано зв'язок з контентом — *Break Association with Content*
+  - Діяльність, за оцінкою, замаскувала зв'язок між використаними активами та створеним контентом.
+  - Порада: Анонімні канали, «відмивання» через третіх осіб.
+  - Оригінал: Activity has been assessed to have masked the association between assets used and the content produced as part of an operation.
+- `A0003.002` Приховано операційну діяльність — *Conceal Operational Activity*
+  - Діяльність, за оцінкою, замаскувала дії в межах операції.
+  - Оригінал: Activity has been assessed to have masked activity taken as part of an operation.
+- `A0003.003` Приховано спонсора — *Conceal Sponsorship of Activity*
+  - Діяльність, за оцінкою, приховала, хто фінансує діяльність.
+  - Оригінал: Activity has been assessed to have masked the individual or institution who has financed activity.
+- `A0003.004` Віддалено людей від операції — *Distance Individuals from Operation*
+  - Діяльність, за оцінкою, приховала зв'язок причетних людей з операцією.
+  - Порада: Правдоподібне заперечення.
+  - Оригінал: Activity has been assessed to have masked the association between individuals associated with the operation and the operation itself.
+#### TA81 External to Campaign Impact
+
+- **`A1001` Негативний репутаційний вплив** — *Negative Reputational Impact*
+  - Типи шкоди репутації внаслідок кампанії.
+  - Оригінал: Types of negative reputational impact resulting from campaign activity.
+- `A1001.001` Ціль опорочено — *Target of Activity Defamed*
+  - Діяльність, за оцінкою, призвела до наклепу на ціль.
+  - Оригінал: Activity has been assessed to have led to defamation of a target.
+- `A1001.002` Ціль підірвано — *Target of Activity Undermined*
+  - Діяльність, за оцінкою, підірвала позиції цілі.
+  - Оригінал: Activity has been assessed to have undermined a target.
+- `A1001.003` Ціль дискредитовано — *Target of Activity Discredited*
+  - Діяльність, за оцінкою, дискредитувала ціль.
+  - Порада: Найчастіший вплив у кампаніях проти посадовців і медіа.
+  - Оригінал: Activity has been assessed to have discredited a target.
+- `A1001.004` Поляризація — *Target of Activity Polarised*
+  - Діяльність, за оцінкою, посилила поляризацію людини чи спільноти.
+  - Оригінал: Activity has been assessed to have increased polarisation of an individual or community.
+- **`A1002` Позитивний репутаційний вплив** — *Positive Reputational Impact*
+  - Типи покращення репутації внаслідок кампанії.
+  - Оригінал: Types of positive reputational impact resulting from campaign activity.
+- `A1002.001` Репутацію цілі підвищено — *Target of Activity Reputation Increased*
+  - Діяльність, за оцінкою, покращила репутацію цілі.
+  - Оригінал: Activity has been assessed to have increased the reputation of a target.
+- `A1002.002` Репутацію цілі захищено — *Target of Activity Reputation Defended*
+  - Діяльність, за оцінкою, захистила репутацію цілі від негативного наративу.
+  - Оригінал: Activity has been assessed to have defended the reputation of a target against a negative narrative.
+- `A1002.003` Престиж цілі підвищено — *Target of Activity Prestige Increased*
+  - Діяльність, за оцінкою, підвищила престиж цілі.
+  - Оригінал: Activity has been assessed to have increased the prestige of a target.
+- `A1002.004` Сформовано підтримку цілі — *Support Cultivated for Target of Activity*
+  - Діяльність, за оцінкою, розширила загальну підтримку цілі.
+  - Оригінал: Activity has been assessed to have increased broad support for a target.
+- `A1002.005` Мобілізовано прихильників — *Supporters of Target of Activity Energised*
+  - Діяльність, за оцінкою, активізувала наявних прихильників цілі.
+  - Оригінал: Activity has been assessed to have energised existing supporters of a target.
+- `A1002.006` Залучено нових прихильників — *Supporters Recruited for Target of Activity*
+  - Діяльність, за оцінкою, залучила нових явних прихильників цілі.
+  - Оригінал: Activity has been assessed to have recruited new explicit supporters for a target.
+- `A1002.007` Виправдано поведінку цілі — *Behaviour which is Target of Activity is Justified*
+  - Діяльність, за оцінкою, виправдала поведінку цілі.
+  - Порада: Виправдання агресії, репресій.
+  - Оригінал: Activity has been assessed to have justified behaviour of a target.
+- **`A1003` Вплив на наратив** — *Impact on Narrative*
+  - Як діяльність вплинула на наратив.
+  - Оригінал: Impacts that activity can have on a narrative.
+- `A1003.001` Підвищено легітимність наративу — *Activity Increases Perceived Legitimacy of Narrative*
+  - Діяльність, за оцінкою, підвищила сприйняту достовірність наративу.
+  - Оригінал: Activity has been assessed to have increased the perceived legitimacy of a narrative.
+- `A1003.002` Створено конкурентний наратив — *Activity Introduces Another Narrative which Competes with Target Narrative*
+  - Діяльність, за оцінкою, породила наратив, що конкурує з іншим наративом.
+  - Порада: Альтернативні «версії» подій (напр., після трагедій).
+  - Оригінал: Activity has been assessed to have produced a narrative which contrasts with another narrative which previously existed.
+- `A1003.003` Пригнічено поширення наративу — *Activity Suppresses Reach of Narrative*
+  - Діяльність пригнітила здатність наративу дістатися певної аудиторії.
+  - Оригінал: Activity has suppressed a narrative's ability to reach a given audience.
+- `A1003.004` Підвищено уявну популярність наративу — *Activity Increases Perceived Popularity of Narrative*
+  - Діяльність, за оцінкою, створила враження, що наратив популярніший, ніж є.
+  - Порада: Накрутки, бот-підтримка.
+  - Оригінал: Activity has the assessed impact of increasing the perception of how popular a narrative appears to be.
+- `A1003.005` Відвернуто увагу від наративу — *Activity Distracts from Narrative*
+  - Діяльність, за оцінкою, відволікла увагу від певного наративу.
+  - Оригінал: Activity has the assessed impact of drawing attention away from a specific narrative.
+- **`A1005` Фінансовий вплив** — *Financial Impact*
+  - Типи фінансових наслідків кампанії.
+  - Оригінал: Types of financial impact resulting from campaign activity.
+- `A1005.001` Падіння акцій цілі — *Stocks of Target of Activity Negatively Impacted*
+  - Діяльність, за оцінкою, знизила ціну акцій цілі.
+  - Оригінал: Activity has been assessed to have negatively impacted the price of a target's stocks.
+- `A1005.002` Зростання акцій цілі — *Stocks of Target of Activity Positively Impacted*
+  - Діяльність, за оцінкою, підвищила ціну акцій цілі.
+  - Оригінал: Activity has been assessed to have positively impacted the price of a target's stocks.
+- `A1005.003` Зібрано кошти для цілі — *Funds Raised for Target of Activity*
+  - Діяльність, за оцінкою, призвела до внесків на користь цілі.
+  - Порада: Фейкові збори.
+  - Оригінал: Activity has been assessed to have led to funds being contributed to a target.
+- `A1005.004` Отримано кошти від цілі — *Receive Funds from Target of Activity*
+  - Діяльність, за оцінкою, призвела до отримання коштів від цілі.
+  - Порада: Шахрайство, вимагання.
+  - Оригінал: Activity has been assessed to have led to funds being received from a target.
+- `A1005.005` Підірвано фінансування суб'єкта — *Subject's Funding Negatively Impacted*
+  - Діяльність, за оцінкою, скоротила чи ліквідувала джерела фінансування суб'єкта.
+  - Оригінал: Activity has the assessed impact of reducing or eliminating sources of funding available to the subject.
+- `A1005.006` Виснажено ресурси суб'єкта — *Activity Exhausts Subject's Resources*
+  - Діяльність змусила суб'єкта витратити наявні ресурси.
+  - Порада: Судові позови (SLAPP), постійні спростування.
+  - Оригінал: Activity has resulted in the subject of an incident exhausting their available resources.
+- **`A1006` Геополітичний вплив** — *Geopolitical Impact*
+  - Типи геополітичних наслідків кампанії.
+  - Оригінал: Types of geopolitical impact resulting from campaign activity.
+- `A1006.001` Економічна геополітична перевага — *Economic Geopolitical Advantage*
+  - Діяльність, за оцінкою, дала економічну геополітичну перевагу.
+  - Оригінал: Activity has been assessed to have produced an economic geopolitical advantage.
+- `A1006.002` Внутрішньополітична перевага — *Domestic Political Advantage*
+  - Діяльність, за оцінкою, дала перевагу у внутрішній політиці.
+  - Оригінал: Activity has been assessed to have produced a domestic political advantage.
+- **`A1007` Вплив на поведінку** — *Impact on Behaviour*
+  - Типи впливу кампанії на поведінку.
+  - Порада: Відповідник 1.x TA10 Drive Offline Activity у термінах наслідків.
+  - Оригінал: Types of impact on behaviours resulting from campaign activity.
+- `A1007.001` Вплинуто на рішення діяти — *Decision to Act Influenced by Activity*
+  - Діяльність, за оцінкою, сприяла тому, що інша особа чи установа вирішила щось зробити.
+  - Оригінал: Activity has been assessed to have contributed to the choice for another individual or institution to take an action.
+- `A1007.002` Відмовлено від дії — *Activity Dissuades Action*
+  - Діяльність, за оцінкою, сприяла тому, що інша особа чи установа вирішила чогось не робити.
+  - Порада: Неявка на вибори, відмова від евакуації.
+  - Оригінал: Activity has been assessed to have contributed to the choice for another individual or institution to not take an action.
+- `A1007.003` Зірвано дію — *Activity Thwarts Action*
+  - Діяльність, за оцінкою, завадила іншому актору успішно здійснити бажану дію.
+  - Оригінал: Activity has been assessed to have prevented another actor from succeeding in taking desired activity.
+- `A1007.004` Дія у відповідь — *Action Taken in Response to Activity*
+  - На попередню діяльність хтось прямо відреагував дією.
+  - Оригінал: An action has been taken in direct response to previous activity.
+- **`A1008` Емоційний вплив** — *Emotional Impact*
+  - Типи впливу на емоційний стан цілі. Для кожної емоції — окремий підпункт «Викликано почуття … у суб'єкта».
+  - Порада: Обирай ту емоцію, на яку розрахований контент чи яка видна в реакціях.
+  - Оригінал: Types of impact activity can have on a target's emotional state.
+- `A1008.001` Захоплення — *Feeling of Admiration Evoked in Subject*
+  - Діяльність, за оцінкою, викликала в суб'єкта почуття захоплення.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of admiration in the subject.
+- `A1008.002` Обожнювання — *Feeling of Adoration Evoked in Subject*
+  - …почуття обожнювання.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of adoration in the subject.
+- `A1008.003` Естетична насолода — *Feeling of Aesthetic Appreciation Evoked in Subject*
+  - …почуття естетичної насолоди.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of aesthetic appreciation in the subject.
+- `A1008.004` Розвага — *Feeling of Amusement Evoked in Subject*
+  - …почуття веселощів.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of amusement in the subject.
+- `A1008.005` Гнів — *Feeling of Anger Evoked in Subject*
+  - …почуття гніву.
+  - Порада: Найчастіше — у контенті, що поляризує.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of anger in the subject.
+- `A1008.006` Тривога — *Feeling of Anxiety Evoked in Subject*
+  - …почуття тривоги.
+  - Порада: Фейки про загрози, евакуації, мобілізацію.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of anxiety in the subject.
+- `A1008.007` Благоговіння — *Feeling of Awe Evoked in Subject*
+  - …почуття благоговійного трепету.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of awe in the subject.
+- `A1008.008` Ніяковість — *Feeling of Awkwardness Evoked in Subject*
+  - …почуття ніяковості.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of awkwardness in the subject.
+- `A1008.009` Нудьга — *Feeling of Boredom Evoked in Subject*
+  - …почуття нудьги.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of boredom in the subject.
+- `A1008.010` Спокій — *Feeling of Calmness Evoked in Subject*
+  - …почуття спокою.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of calmness in the subject.
+- `A1008.011` Розгубленість — *Feeling of Confusion Evoked in Subject*
+  - …почуття розгубленості.
+  - Порада: Наслідок суперечливих «версій».
+  - Оригінал: Activity has the assessed impact of evoking a feeling of confusion in the subject.
+- `A1008.012` Жага — *Feeling of Craving Evoked in Subject*
+  - …почуття жаги, бажання отримати.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of craving in the subject.
+- `A1008.013` Огида — *Feeling of Disgust Evoked in Subject*
+  - …почуття огиди.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of disgust in the subject.
+- `A1008.014` Співчутливий біль — *Feeling of Empathic Pain Evoked in Subject*
+  - …співпереживання чужому болю.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of empathic pain in the subject.
+- `A1008.015` Заворожування — *Feeling of Entrancement Evoked in Subject*
+  - …почуття заворожування.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of entrancement in the subject.
+- `A1008.016` Збудження — *Feeling of Excitement Evoked in Subject*
+  - …почуття збудження, піднесення.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of excitement in the subject.
+- `A1008.017` Страх — *Feeling of Fear Evoked in Subject*
+  - …почуття страху.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of fear in the subject.
+- `A1008.018` Жах — *Feeling of Horror Evoked in Subject*
+  - …почуття жаху.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of horror in the subject.
+- `A1008.019` Цікавість — *Feeling of Interest Evoked in Subject*
+  - …почуття цікавості.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of interest in the subject.
+- `A1008.020` Радість — *Feeling of Joy Evoked in Subject*
+  - …почуття радості.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of joy in the subject.
+- `A1008.021` Ностальгія — *Feeling of Nostalgia Evoked in Subject*
+  - …почуття ностальгії.
+  - Порада: «СРСР був кращим».
+  - Оригінал: Activity has the assessed impact of evoking a feeling of nostalgia in the subject.
+- `A1008.022` Полегшення — *Feeling of Relief Evoked in Subject*
+  - …почуття полегшення.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of relief in the subject.
+- `A1008.023` Романтичні почуття — *Feeling of Romance Evoked in Subject*
+  - …романтичні почуття.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of romance in the subject.
+- `A1008.024` Смуток — *Feeling of Sadness Evoked in Subject*
+  - …почуття смутку.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of sadness in the subject.
+- `A1008.025` Задоволення — *Feeling of Satisfaction Evoked in Subject*
+  - …почуття задоволення.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of satisfaction in the subject.
+- `A1008.026` Сексуальний потяг — *Feeling of Sexual Desire Evoked in Subject*
+  - …сексуальний потяг.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of sexual desire in the subject.
+- `A1008.027` Здивування — *Feeling of Surprise Evoked in Subject*
+  - …почуття здивування.
+  - Оригінал: Activity has the assessed impact of evoking a feeling of surprise in the subject.
+- **`A1009` Вплив на інформаційну екосистему** — *Impact on Information Ecosystem*
+  - Типи впливу кампанії на інформаційне середовище.
+  - Оригінал: Types of impact on the information ecosystem resulting from campaign activity.
+- `A1009.001` Поширено ненависть — *Spread Hate*
+  - Діяльність, за оцінкою, посилила ворожі повідомлення щодо цілі.
+  - Оригінал: Activity has been assessed to have increased the level of negative / hateful messaging for a target individual or community within an information ecosystem.
+- `A1009.002` Погіршено якість інформпростору — *Degrade Quality of Information Ecosystem*
+  - Діяльність, за оцінкою, погіршила інформаційну екосистему (напр., знизила надійність доступної інформації).
+  - Порада: Типовий вплив будь-якої дезінформації масового поширення.
+  - Оригінал: Activity has been assessed to have degraded the quality of an information ecosystem (e.g. reduced the reliability of the average piece of information within the ecosystem).
+- `A1009.003` Втрачено наявну інформацію — *Activity Causes Loss of Existing Information*
+  - Діяльність спричинила видалення раніше доступної інформації.
+  - Порада: Масові скарги, що знесли спростування.
+  - Оригінал: Activity has the assessed impact of causing previously available information to be removed from an information ecosystem.
+- **`A1010` Суб'єкт відсторонюється** — *Activity Causes Subject to Disengage*
+  - Суб'єкт виходить з діяльності, спільноти чи справи через кампанію.
+  - Оригінал: This Category contains impacts related to the subject withdrawing from an activity, community, or cause as a result of the campaign.
+- `A1010.001` Вихід з інформпростору — *Subject Disengages from Information Ecosystem*
+  - Суб'єкт перестає брати участь в інформаційній екосистемі.
+  - Порада: Журналістка закрила соцмережі після цькування.
+  - Оригінал: Activity has the assessed impact of causing the subject to disengage from an information ecosystem.
+- `A1010.002` Вихід зі спільноти — *Subject Disengages from Community*
+  - Суб'єкт полишає спільноту, до якої належав.
+  - Оригінал: Activity has the assessed impact of causing the subject to disengage from a community they were part of.
+- `A1010.003` Відмова від справи — *Subject Disengages from Cause*
+  - Суб'єкт полишає справу чи рух.
+  - Оригінал: Activity has the assessed impact of causing the subject to disengage from a cause or movement they were involved in.
+- `A1010.004` Не починає ділитися інформацією — *Subject Declines to Start Sharing Information*
+  - Суб'єкт вирішує не оприлюднювати інформацію, яку інакше оприлюднив би.
+  - Оригінал: Activity has the assessed impact of causing the subject to decide against sharing information they would otherwise have shared.
+- `A1010.005` Перестає ділитися інформацією — *Subject Ceases Sharing Information*
+  - Суб'єкт припиняє оприлюднювати те, що оприлюднював раніше.
+  - Оригінал: Activity has the assessed impact of causing the subject to stop sharing information they had previously been sharing.
+- `A1010.006` Самоцензура — *Subject Self-Censors when Sharing Information*
+  - Суб'єкт змінює чи обмежує те, що повідомляє на певну тему.
+  - Порада: «Охолоджувальний ефект» (chilling effect).
+  - Оригінал: Activity has the assessed impact of causing the subject to modify or limit the information they share when discussing a given topic area.
+- `A1010.007` Аудиторія суб'єкта відходить — *Subject's Audience Disengages with Information Shared by Subject*
+  - Аудиторія суб'єкта менше взаємодіє з його інформацією або припиняє.
+  - Оригінал: Activity has the assessed impact of causing the subject's audience to reduce or cease engagement with information shared by the subject.
+- `A1010.008` Інформаційна вивчена безпорадність — *Subject Develops Informational Learned Helplessness*
+  - Суб'єкт вважає, що не може відрізнити правду від неправди, приймає це як незмінну норму й перестає намагатися. Концепцію (ILH) запропонували Нісбет і Каменчук на прикладі російських медіа й ковідних фейків.
+  - Порада: Мета стратегії «пожежного шланга брехні»: «усі брешуть, правди не дізнатися».
+  - Оригінал: Activity has been assessed to have had the impact of inducing Informational Learned Helplessness, which is a state in which an individual believes they're unable to discern what information is true and what information is false, comes to accept this state as an unchangeable norm, and no longer attempts to tell the two apart. Detail: In a paper titled “Russian News Media, Digital Media, Informational Learned Helplessness, and Belief in COVID-19 Misinformation”, researchers Erik Nisbet and Olga Kamenchuk introduced the concept of Informational Learned Helplessness (ILH). ILH is based on psychological research in which individuals who experience prolonged exposure to difficult or uncontrollable situations which they cannot avoid or remedy come to accept the situation as a given in what is called “learned helplessness”. This leads to the individual no longer attempting to correct or avoid the situation, as they believe there is no way their actions can alter the outcomes they experience. Nisbet and Kamenchuk argue that “the high volume of competing claims and information inherent to infodemics increases cognitive and emotional costs of discerning accurate from inaccurate information for audiences”, which leads to ILH; an individual’s belief that they are unable to discern what information is true and what information is false, and their acceptance of this state as an unchangeable norm.
+- **`A1011` Обмеження свобод суб'єкта** — *Impact on Subject's Freedom*
+  - Обмеження свобод суб'єкта внаслідок кампанії. Більшість підпунктів прив'язано до статей Хартії основних прав ЄС.
+  - Оригінал: This Category contains impacts related to restrictions on the subject's freedoms as a result of the campaign.
+- `A1011.002` Свобода вираження — *Activity Restricts Subject's Freedom of Expression*
+  - Обмежено здатність мати думки й поширювати інформацію та ідеї (Хартія ЄС, ст. 11(1)).
+  - Оригінал: Activity has the assessed impact of limiting the subject's ability to hold opinions or to share information and ideas, covered by Article 11(1) of the Charter of Fundamental Rights of the European Union.
+- `A1011.003` Свобода пересування й проживання — *Activity Restricts Subject's Freedom of Movement and Residence*
+  - Обмежено можливість пересуватися, виїжджати з країни чи обирати місце проживання (Хартія ЄС ст. 45; Протокол 4 ЄКПЛ, ст. 2).
+  - Оригінал: Activity has the assessed impact of limiting the subject's ability to travel within or leave a country, or to choose where they live, covered by Article 45 of the Charter of Fundamental Rights of the European Union and Article 2 of Protocol No. 4 to the European Convention on Human Rights.
+- `A1011.004` Академічна свобода — *Activity Restricts Subject's Academic Freedom*
+  - Обмежено вільне проведення досліджень чи висловлення академічних поглядів (Хартія ЄС ст. 13).
+  - Оригінал: Activity has the assessed impact of limiting the subject's ability to conduct research or express academic views freely, covered by Article 13 of the Charter of Fundamental Rights of the European Union.
+- `A1011.005` Свобода медіа — *Activity Restricts Subject's Media Freedom*
+  - Обмежено здатність журналіста чи медіа ухвалювати редакційні рішення, збирати новини чи захищати джерела без втручання (Хартія ЄС ст. 11(2); Європейський акт про свободу медіа, ст. 4).
+  - Оригінал: Activity has the assessed impact of limiting the ability of a journalist or media outlet to make editorial decisions, gather news, or protect sources without outside interference, covered by Article 11(2) of the Charter of Fundamental Rights of the European Union and Article 4 of the European Media Freedom Act (Regulation (EU) 2024/1083).
+- `A1011.006` Доступ до інформації — *Activity Restricts Subject's Access to Information*
+  - Обмежено доступ суб'єкта до інформації (Хартія ЄС ст. 11(1)).
+  - Оригінал: Activity has the assessed impact of limiting the subject's ability to access information, covered by Article 11(1) of the Charter of Fundamental Rights of the European Union.
+- `A1011.007` Інша законна свобода — *Activity Restricts Legally Protected Freedom*
+  - Обмежено свободу, на яку суб'єкт має законне право (загальний пункт, якщо не підходить конкретний).
+  - Оригінал: Activity has the assessed impact of limiting a freedom the subject is legally entitled to.
+- `A1011.008` Позбавлення свободи — *Activity Deprives Subject of Liberty*
+  - Суб'єкта позбавлено свободи — арешт, затримання, утримання проти волі (Хартія ЄС ст. 6).
+  - Оригінал: Activity has the assessed impact of depriving the subject of the liberty covered by Article 6 of the Charter of Fundamental Rights of the European Union, through arrest, detention, or being otherwise held against their will.
+- `A1011.009` Втручання в приватне й сімейне життя — *Activity Interferes with Subject's Private and Family Life*
+  - Втручання в приватне життя, родину, дім чи комунікації (Хартія ЄС ст. 7).
+  - Оригінал: Activity has the assessed impact of intruding on the subject's private life, family relationships, home, or communications, covered by Article 7 of the Charter of Fundamental Rights of the European Union.
+- `A1011.010` Компрометація персональних даних — *Activity Compromises Subject's Personal Data*
+  - Персональні дані суб'єкта зібрано, розкрито чи використано без згоди (Хартія ЄС ст. 8).
+  - Порада: Наслідок доксингу.
+  - Оригінал: Activity has the assessed impact of compromising the protection of the subject's personal data covered by Article 8 of the Charter of Fundamental Rights of the European Union, by collecting, disclosing, or using that data without their consent.
+- `A1011.011` Свобода віросповідання — *Activity Restricts Subject's Freedom of Religion or Belief*
+  - Обмежено можливість сповідувати, навчати чи змінювати релігію або переконання (Хартія ЄС ст. 10(1)).
+  - Оригінал: Activity has the assessed impact of limiting the subject's ability to practise, teach, or change a religion or belief, alone or with others, covered by Article 10(1) of the Charter of Fundamental Rights of the European Union.
+- `A1011.012` Свобода зібрань — *Activity Restricts Subject's Freedom of Assembly*
+  - Обмежено можливість мирно збиратися (Хартія ЄС ст. 12(1)).
+  - Оригінал: Activity has the assessed impact of limiting the subject's ability to gather peacefully with others, covered by Article 12(1) of the Charter of Fundamental Rights of the European Union.
+- `A1011.013` Свобода об'єднань — *Activity Restricts Subject's Freedom of Association*
+  - Обмежено можливість створювати організації чи вступати до них — політичних, профспілкових, громадських (Хартія ЄС ст. 12(1)).
+  - Оригінал: Activity has the assessed impact of limiting the subject's ability to form, join, or take part in an organisation, including political, trade union, and civic bodies, covered by Article 12(1) of the Charter of Fundamental Rights of the European Union.
+- `A1011.014` Свобода творчості — *Activity Restricts Subject's Artistic Freedom*
+  - Обмежено можливість створювати, виставляти чи виконувати мистецькі твори (Хартія ЄС ст. 13).
+  - Оригінал: Activity has the assessed impact of limiting the subject's ability to create, exhibit, or perform artistic work, covered by Article 13 of the Charter of Fundamental Rights of the European Union.
+- `A1011.015` Доступ до освіти — *Activity Restricts Subject's Access to Education*
+  - Обмежено можливість вступити, продовжити чи завершити навчання (Хартія ЄС ст. 14(1)).
+  - Оригінал: Activity has the assessed impact of limiting the subject's ability to enrol in, continue, or complete education or training, covered by Article 14(1) of the Charter of Fundamental Rights of the European Union.
+- `A1011.016` Свобода праці — *Activity Restricts Subject's Freedom to Work*
+  - Обмежено можливість отримати, зберегти роботу чи займатися професією (Хартія ЄС ст. 15(1)).
+  - Оригінал: Activity has the assessed impact of limiting the subject's ability to obtain, keep, or practise an occupation, covered by Article 15(1) of the Charter of Fundamental Rights of the European Union.
+- `A1011.017` Свобода підприємництва — *Activity Restricts Subject's Freedom to Conduct a Business*
+  - Обмежено можливість вести бізнес чи торгувати (Хартія ЄС ст. 16).
+  - Оригінал: Activity has the assessed impact of limiting the subject's ability to operate or trade as a business, covered by Article 16 of the Charter of Fundamental Rights of the European Union.
+- `A1011.018` Користування власністю — *Activity Restricts Subject's Use of Property*
+  - Обмежено можливість володіти, користуватися чи розпоряджатися майном, зокрема коштами на рахунках (Хартія ЄС ст. 17(1)).
+  - Оригінал: Activity has the assessed impact of limiting the subject's ability to own, use, or dispose of their possessions, including money held in accounts, covered by Article 17(1) of the Charter of Fundamental Rights of the European Union.
+- `A1011.019` Захист від примусового повернення — *Activity Undermines Subject's Protection from Forced Return*
+  - Послаблено захист від повернення, вислання чи екстрадиції до держави, де суб'єкту загрожують переслідування чи серйозна шкода (Хартія ЄС ст. 18–19).
+  - Порада: Фейкові «злочини» для запитів Інтерполу.
+  - Оригінал: Activity has the assessed impact of weakening the subject's protection against being returned, expelled, or extradited to a state where they face persecution or serious harm, covered by Articles 18 and 19 of the Charter of Fundamental Rights of the European Union.
+- **`A1012` Фізичні наслідки для людей** — *Physical Impacts on Individuals*
+  - Наслідки для тіла, здоров'я, життя, свободи чи місця проживання людини.
+  - Порада: Аналітик стверджує зв'язок (внесок) діяльності в наслідок, а не те, що операція сама його спричинила.
+  - Оригінал: This Category contains impacts on an individual's body, health, life, liberty, or place of residence as a consequence of activity.
+- `A1012.001` Фізичне ушкодження — *Subject Physically Injured*
+  - Суб'єкт отримав тілесні ушкодження, пов'язані з діяльністю: від самого актора, від третьої особи, що діяла за підбурюванням чи наданою інформацією, або під час втечі чи уникання.
+  - Порада: Опубліковано адресу → напад. Атакувальник і актор операції можуть бути різними людьми.
+  - Оригінал: Activity has the assessed impact of causing bodily injury to the subject. Detail: This impact records that the subject sustained bodily injury which an analyst assesses to be connected to the activity. It covers injury inflicted directly by an actor, injury inflicted by a third party acting on information or incitement supplied by the actor, and injury sustained by the subject while attempting to escape or avoid activity, or acting on information supplied by the actor. Physical injury can be assessed as an impact of an operation even where the actor and the person who inflicts the injury are different. An operation that publishes a target's home address does not itself commit assault; assessing a resulting injury as an impact of the publication is an analytical claim which can be made. Injury does not require an identified assailant. Where a subject is injured by an unidentified crowd acting on a false claim, the impact is assessable even though no individual actor can be named. Example: In India false child-abduction warnings circulating on WhatsApp produced mob attacks on strangers, leading to death (A1012.006: Subject Killed) and injury (A1012.001: Subject Physically Injured). More than two dozen people were beaten to death across India between late April and mid-July 2018 on suspicion of child abduction. In Rainpada, in Maharashtra, five nomadic men were bludgeoned to death after one was seen speaking to a child at a weekly market, in a village that had been abuzz for days with WhatsApp rumours of a kidnapping gang. In Bidar, in Karnataka, a mob killed one man and wounded three others after photographs of them were circulated on WhatsApp to alert neighbouring villages, and four police officers were injured when they tried to stop the attack.
+- `A1012.002` Сексуальне насильство — *Subject Subjected to Physical Sexual Violence*
+  - Суб'єкт зазнав фізичного сексуального насильства, пов'язаного з діяльністю. Зазвичай виконавець — не актор операції, а людина, що діяла через опубліковану інформацію.
+  - Оригінал: Activity has the assessed impact of causing the subject to be subjected to physical sexual violence. Detail: This impact records that the subject was subjected to physical sexual violence which an analyst assesses to be connected to the activity. Physical sexual violence can be assessed as an impact of an operation where the actor and the person who conducts the violence are different, the normal pattern in influence operations. An operation that publishes a target's home address does not itself commit physical sexual violence; assessing a resulting attack as an impact of the publication is an analytical claim which can be made. Physical sexual violence does not require an identified assailant. Where a subject is attacked by an unidentified assailant, the impact is assessable even though no individual actor can be named. Example: In December 2009 a woman in Casper, Wyoming was raped at knifepoint in her home by Ty Oliver McDowell, a stranger. McDowell had answered a Craigslist advertisement placed by her former partner, Jebidiah James Stipe, who had posed as her, stated that she wished to act out a rape fantasy, and supplied her details. McDowell said he had been duped into committing the offence. Between October 2016 and March 2017 Matthew Herrick was located by more than 1,000 men who arrived at his home and workplace expecting sex, at times sixteen in a day. His former partner had created Grindr profiles using Herrick's photographs, falsely stating he was seeking unprotected sex and instructing men to treat any resistance from him as part of an agreed rape fantasy. Herrick submitted around 100 reports of impersonation to Grindr and received automated responses. A federal appeals court subsequently held that Grindr was not liable under Section 230 of the Communications Decency Act. This case demonstrates an attempt at bringing about physical sexual violence using impersonation, and platforms’ failure to adequately address this. The Independent International Fact-Finding Mission on Myanmar documented mass sexual violence against Rohingya women and girls during the 2017 clearance operations, including public gang rape, with many survivors subsequently killed or mutilated. The Mission also found that Facebook had been a "useful instrument" for those seeking to spread hate, in a context where, for most users, Facebook was the internet. Meta later commissioned a human rights impact assessment which accepted that the company had not done enough to prevent the spread of hatred against the Rohingya on the platform. This case demonstrates an indirect pathway, in which individual acts of violence are not directly linked to single pieces of content, so the assessment concerns the conditions the activity created rather than causation of a specific act.
+- `A1012.003` Погіршення фізичного здоров'я — *Subject's Physical Health Deteriorates*
+  - Здоров'я погіршилося без прямої травми: через оманливу медичну інформацію або через тривале цькування, стеження чи погрози (порушення сну, серцево-судинні симптоми, зміна ваги, загострення хвороб).
+  - Оригінал: Activity has the assessed impact of causing a decline in the subject's physical health without direct bodily injury. Detail: This impact records physical health consequences which arise from the experience of being targeted rather than from any immediate physical injury. A subject's physical health can deteriorate as a consequence of consuming misleading health information. Further, sustained harassment, surveillance, and threats produce documented physical effects, including sleep disruption, cardiovascular symptoms, appetite and weight change, and worsening of existing conditions. Example: From mid-2021, claims circulated widely online that the antiparasitic drug ivermectin prevented or treated COVID-19, a use for which it is not authorised. Outpatient dispensing reached more than 88,000 prescriptions in the week ending 13 August 2021, twenty-four times the pre-pandemic baseline, and some people obtained veterinary formulations intended for large animals, which can be highly concentrated and cause overdoses when used by humans. Calls to United States poison control centres for human ivermectin exposure had tripled against baseline by January 2021 and were running at five times baseline by July; emergency department and hospital visits rose correspondingly, and the CDC issued a health advisory on 26 August 2021 describing the resulting illness as severe. The Oregon Poison Center alone took 21 calls in August 2021 from people who had taken ivermectin for COVID-19. Six were hospitalised, four of them in intensive care, with reported effects including gastrointestinal distress, hypotension, confusion, ataxia, and seizures.
+- `A1012.004` Самоушкодження — *Subject Self-Harms*
+  - Діяльність, за оцінкою, сприяла (а не спричинила одноосібно) самоушкодженню суб'єкта. Причин завжди багато, тож DISARM вимагає оцінки «внеску». Два шляхи: контент про самоушкодження доходить до вразливої людини (зокрема через алгоритми), або цькування доводить до цього.
+  - Оригінал: Activity has the assessed impact of contributing to the subject inflicting harm on themselves. Detail: This impact records that the subject harmed themselves, and that an analyst assesses the activity to have contributed to that outcome. This definition specifies "contributory" rather than "causal", because self-harm has multiple causes and an assessment claiming sole causation would rarely be defensible. Two types of material can induce self-harming behaviour. In the first, content promoting or depicting self-harm reaches a subject who is already vulnerable, and the way a platform selects and serves that content is part of the mechanism rather than incidental to it. A subject who never sought such material can be shown a great deal of it. In the second, the subject harms themselves in response to being targeted. This is documented as a consequence of sustained harassment, of doxxing, and of sextortion, and in those cases the content in question is about the subject rather than about self-harm. Example: The inquest into the death of Molly Russell, a fourteen-year-old who died in 2017, concluded in September 2022 that she died from an act of self-harm while suffering depression and the negative effects of online content. The coroner, Andrew Walker, found that the material she had viewed affected her mental health in a negative way and contributed to her death in a more than minimal way. The inquest heard that of the 16,300 posts Molly saved, shared, or liked on Instagram in the six months before she died, 2,100 related to depression, self-harm, and suicide, and that the platform's algorithms had at times pushed this content to her without her having requested it. Executives from Meta and Pinterest gave evidence at the inquest. Meta's head of health and wellbeing, Elizabeth Lagone, apologised after admitting that some of the content Molly viewed had breached the platform's own guidelines, and the Russell family's lawyer said afterwards that Pinterest had engaged with the inquest more fully than Meta had.
+- `A1012.005` Самогубство — *Subject Dies by Suicide*
+  - Діяльність, за оцінкою, сприяла смерті суб'єкта через самогубство. Приклад — сексторшен: між першим контактом і смертю бувало кілька годин. Тривале цькування дає той самий результат за довший час.
+  - Порада: Оригінал наводить випадок 17-річного Джордана ДеМея.
+  - Оригінал: Activity has the assessed impact of contributing to the subject's death by suicide. Detail: This impact records that the subject died by suicide, and that an analyst assesses the activity to have contributed to that outcome. One example of activity which brings about death by suicide is sextortion, in which an actor obtains a subject's intimate imagery and then demands payment under threat of distribution. Cases have been documented where the gap between first contact and the target's death by suicide is just a few hours. Sustained harassment campaigns produce the same outcome over much longer periods. Example: Jordan DeMay, a seventeen-year-old in Michigan, was contacted on Instagram in March 2022 by an account posing as a young woman. The account was a hacked Instagram profile purchased by Samuel and Samson Ogoshi. They obtained an intimate image from him, demanded 1,000 US dollars, and threatened to publish it. He died by suicide hours later. The actors pleaded guilty in April 2024 to conspiracy to sexually exploit minors, and were each sentenced to seventeen and a half years in prison. The case demonstrates an organised group of actors using purchased hacked accounts bringing about an impact not part of their original objectives; the suicide of their target. Hana Kimura, a 22-year-old Japanese professional wrestler and cast member of the reality series Terrace House, was found dead on 23 May 2020. Notes left at her home cited the volume of abusive messages she had been receiving on social media, which followed an on-screen argument with another cast member after he had accidentally ruined one of her wrestling costumes while doing his own laundry. Two men who had posted insults about her online were fined 9,000 yen each, close to the maximum then available under Japan's insult law, which capped penalties at under 30 days' detention or a fine of under 10,000 yen. Her mother, Kyoko Kimura, campaigned on the inadequacy of those penalties, and on 13 June 2022 Japan's Diet passed a law raising the maximum punishment for insult to one year's imprisonment or a fine of 300,000 yen, with a provision requiring the law to be reviewed within three years of taking effect for its impact on freedom of expression.
+- `A1012.006` Суб'єкта вбито — *Subject Killed*
+  - Суб'єкта вбила інша людина у зв'язку з діяльністю. Кампанії дискредитації чи дегуманізації часто передують фізичним діям: роблять ціль «легітимною» для нападника й приглушують реакцію суспільства. Аналітик стверджує внесок у ці умови, а не те, що операція вчинила вбивство.
+  - Оригінал: The subject has been killed by another person in connection with or as a result of activity. Detail: This impact records that a person killed the subject, and that an analyst assesses a connection to the activity. Sustained campaigns which discredit, dehumanise, or isolate a target frequently precede physical action against them. These campaigns identify the target as legitimate to those who might act, and they degrade the target's standing enough that the response to the killing is muted. An assessment connecting an information operation to a killing claims a contribution to those conditions. It does not assert that the operation carried out the killing. The person who kills the subject is often not the actor running the operation and may have had no contact with them. That does not prevent the assessment, but it determines what evidence is needed to support it. Killings of this kind are frequently preceded by a long documented record of threat and harassment which was reported at the time and not acted on. That record is usually the strongest available evidence of the connection. Example: In India false child-abduction warnings circulating on WhatsApp produced mob attacks on strangers, leading to death (A1012.006: Subject Killed) and injury (A1012.001: Subject Physically Injured). More than two dozen people were beaten to death across India between late April and mid-July 2018 on suspicion of child abduction. In Rainpada, in Maharashtra, five nomadic men were bludgeoned to death after one was seen speaking to a child at a weekly market, in a village that had been abuzz for days with WhatsApp rumours of a kidnapping gang. In Bidar, in Karnataka, a mob killed one man and wounded three others after photographs of them were circulated on WhatsApp to alert neighbouring villages, and four police officers were injured when they tried to stop the attack.
+- `A1012.007` Суб'єкт помер — *Subject Dies*
+  - Смерть суб'єкта, пов'язана з діяльністю, — насамперед така, яку ніхто прямо не спричинив: людина повірила хибному «лікуванню» чи відмовилася від щеплення через вигаданий ризик. Такі смерті можуть бути масовими.
+  - Оригінал: The subject has died in connection with or as a result of activity. Detail: This impact records the death of the subject where an analyst assesses a connection to the activity. The most significant case is death which no person directly caused (e.g. through physical attack). Health and vaccine disinformation can lead people to act on a false treatment claim, or to decline an immunisation on the strength of a fabricated risk. Deaths of this kind can occur at considerable scale and be attributable to an information environment rather than to any single act identifiable against an individual. Death can also follow from conditions the activity produced. A subject who dies of untreated illness in detention, or who dies after losing access to medical care when their finances were cut off, died as a consequence of the activity without being directly killed. The impact also covers deaths where attribution is not yet possible. Early reporting frequently establishes that a subject died in connection with activity before it establishes how, and recording the death should not require a premature claim about its cause. Where later evidence establishes the route, the assessment should be revised to the more specific impact. Example: After COVID-19 reached Iran in early 2020, a rumour circulated that drinking alcohol prevented or cured infection. Iran's national coroner's authority recorded 728 deaths from alcohol poisoning between 20 February and 7 April 2020, against 66 in the equivalent period the previous year. A later academic study put the fuller toll at more than 6,150 poisonings and 804 deaths by 20 May 2020, with methanol ingested in the belief it protected against the virus, and some survivors left blind. In some regions, alcohol poisoning mortality exceeded COVID-19 mortality over the same period. A second pattern, in which disinformation suppresses immunisation and an outbreak follows, is documented in Samoa. UNICEF reported that measles vaccination coverage in Samoa fell to 40 per cent for the first dose and 28 per cent for the second dose in 2018, after the country's immunisation programme was suspended following the deaths of two infants shortly after vaccination in July that year. The World Health Organization said the resulting crisis was driven in part by an anti-vaccine group's messaging on social media, which used the infants' deaths to discourage vaccination. Samoa's Ministry of Health reported a cumulative total of 5,707 confirmed measles cases and 83 deaths by 20 January 2020, in a population of about 200,000.
+- `A1012.008` Суб'єкта затримано — *Subject Physically Detained*
+  - Суб'єкта взято під варту у зв'язку з діяльністю: державою (з процедурою чи без), після вироку або недержавними акторами. Ключова ознака — утримання під вартою. Заборона виїзду чи вилучення паспорта — це інше обмеження (A1011.003).
+  - Порада: Часто затримують не того, на кого спрямована операція, а родичів (див. A3001.001).
+  - Оригінал: The subject has been deprived of liberty and held in custody in connection with or as a result of activity. Detail: This impact records that the subject was taken into custody. It covers detention by state authorities with or without legal process, imprisonment following conviction, and detention by non-state actors. Custody is the defining feature. A subject who is prevented from leaving a country, whose passport is confiscated, or who is placed under a bail condition has had their freedom restricted without being taken into custody, and that is a different outcome recorded elsewhere. The detained person is often not the person an operation is aimed at. Detention of relatives is a standard coercion by proxy mechanism, and the detention of a journalist's family in their country of origin is an impact of a campaign directed at the journalist abroad. Recording it requires attributing an outcome suffered by one person to activity targeting another. Detention rarely concludes a sequence. Loss of employment, financial loss, deterioration in health, and damage to the subject's relationships follow from it routinely, and each is a separate outcome in its own right. Example: Gulchehra Hoja is a Uyghur journalist with Radio Free Asia's Uyghur Service who reports on detention in Xinjiang. On 28 January 2018 she published an interview with a survivor of the internment camps, and three days later, Chinese authorities detained twenty-four more of her relatives. Her brother had previously been arrested in 2017 and spent three years in an internment camp; her mother was detained in 2018 and held for two months. Her parents have repeatedly been refused passports in retaliation for her work, and Chinese authorities published a video in which her mother and brother were coerced into stating on camera that they were living normal lives. Rights groups, including Amnesty International, separately documented around twenty relatives detained in the same period, some over contact with Hoja in a WeChat group, and condemned the pattern as retaliation against her reporting.
+- `A1012.009` Вимушене переселення — *Subject Forced to Relocate*
+  - Суб'єкт змінив місце проживання (інколи країну) через діяльність проти нього чи близьких: разовий переїзд зі страху, повторні — після нових викриттів адреси, або виїзд з країни. Визначальна ознака — сам переїзд, а не механізм (доксинг, сватинг, погрози).
+  - Оригінал: The subject has left their home, and in some cases their country, because of activity directed at them or at someone connected to them. Detail: This impact records that the subject changed where they live as a direct response to activity. It covers a single move made out of fear for safety, repeated moves following successive exposures of a new address, and departure from a country altogether. The move itself, not the activity that caused it, is the defining feature. Doxxing, swatting, a demonstrated capability to locate someone, and a credible threat of physical harm are all mechanisms that can produce this impact, and the specific mechanism should be recorded separately using the relevant Observation or Technique. What this item captures is that the subject changed address because of it. Relocation is often incomplete as a remedy. A subject who moves after being doxxed can be doxxed again at the new address, and each successive exposure can trigger a further move. Recording a single instance of this impact does not imply the matter is resolved; a pattern of repeated relocation is itself evidence of an actor's continued capability and intent, and should be recorded as such rather than folded into a single tagging. Relocation carries its own downstream costs. Loss of employment, financial loss, disruption to a child's schooling, and loss of a support network are common consequences and are each a separate outcome to be recorded in their own right, not absorbed into this item. Example: Li Ying, known online as Teacher Li, is a Chinese dissident based in Italy who relays uncensored information and images from contacts inside China to a large following on X. His identity was first doxxed by anonymous accounts on 28 November 2022, and his home address in Italy has been leaked online more than once since. As a precaution, he listed an old address rather than his current one on a passport renewal request in February 2023, but an individual linked to pro-Beijing community associations in Milan traced that old address through a former roommate the following month. That address and his phone number were then published on WeChat, after which he began changing where he lived repeatedly out of fear for his safety.
+- **`A1013` Вплив на стосунки** — *Impact on Relationships*
+  - Типи шкоди стосункам суб'єкта.
+  - Оригінал: This category contains types of negative impacts on the relationships of a subject of activity.
+- `A1013.001` Пошкоджено сімейні стосунки — *Subject's Family Relationships Damaged*
+  - Шкода стосункам з родиною — від напруження до повного розриву; формальний розрив не обов'язковий. Шляхи: суб'єкт сам віддаляється, щоб захистити рідних; рідні віддаляються, бо зв'язок з ним небезпечний; рідні вірять наклепу.
+  - Оригінал: Activity has the assessed impact of damaging the subject's relationships with family members. Detail: This impact records damage to the subject's relationships with family members. It covers a range of damage from strained contact through to permanent severance, and does not require that any relationship explicitly ended. There are several different ways in which this impact can arise. The subject of incident activity withdraws in order to protect relatives, reducing or ending contact so that the family cannot be used against them. Relatives withdraw in order to protect themselves, having concluded that association with the subject carries consequences they are unwilling to bear. Relatives accept the claims made about the subject, or relatives reject the subject over material exposed about them, most often intimate imagery or private communications, where the damage runs through shame rather than through belief in any allegation. Further, incidents can contribute to adoption of beliefs which make a continued relationship untenable, for example taking on extremist values, or taking at face value theories without evidence which change the way an individual relates to others. Degree of damage is not distinguished within this impact. A relationship under strain and a relationship permanently ended are both recorded here. Family relationships are private, so this impact rarely leaves an observable public trace. It usually rests on the subject's own account, on content relatives produced, or on testimony from others in the subject's circle. Example: Vicky Xu is a Chinese-Australian journalist and researcher who co-authored the 2020 Australian Strategic Policy Institute report Uyghurs for Sale on Uyghur forced labour in supply chains. In April 2021, following the report's role in prompting Western brands and legislators to act on Xinjiang cotton, a Chinese outlet published an article accusing her of betraying the country, using drugs, and taking part in group sex, and her name became a trending topic on Weibo as Chinese state media outlets and nationalist accounts amplified the attack. Xu has said that "the Chinese state" called her a "female demon" for her Xinjiang reporting, and that she was "lynched in the Chinese media" alongside other researchers who study the region. Commentators noted that the campaign was also designed to place pressure on her family in China. Xu said the campaign had cost her relationships with family and friends in China, with her grandfather banning family members from contacting her. The r/QAnonCasualties community exists for people whose relatives have adopted QAnon beliefs. Research presented to the British Sociological Association's annual conference in April 2026 drew on more than 5,000 testimonies from partners, children, and other relatives of believers, and found the beliefs contributing to divorce, estrangement, and abuse within families. A separate computational analysis of 12,747 narratives from the same community mapped how relatives describe believers turning hostile, neglecting responsibilities, and growing estranged. Contributors to the subreddit have described ordinary interaction becoming impossible once a believer adopts a vocabulary the rest of the family no longer shares, with one Reddit group founder describing the experience of losing a parent to the belief system as "exhausting, sad, scary, demoralizing."
+- `A1013.002` Втрата роботи — *Subject Loses Employment*
+  - Суб'єкт втратив роботу: звільнення, вимушена відставка, непродовження контракту, припинення замовлень або власний відхід, бо продовжувати неможливо. Рішення роботодавця не обов'язкове.
+  - Оригінал: Activity has the assessed impact of costing the subject their employment. Detail: This impact records the end of the subject's employment as a consequence of activity. It covers dismissal, forced resignation, non-renewal of a contract, withdrawal of commissions, and departure the subject initiates because continuing has become untenable. The impact does not require a decision by an employer. A subject who is never formally dismissed, but whose commissions stop arriving and whose calls go unreturned, has sustained the same impact. So has a subject who resigns because staying would expose them or their colleagues to further harm. The loss is not only financial. A person forced out of a post they held for years loses colleagues, routine, and standing among peers alongside the income, and the money is the part most easily replaced. Example: Wandrea "Shaye" Moss had worked in elections in Fulton County, Georgia for ten years when Rudy Giuliani made false public claims that she and her mother, Ruby Freeman, had committed electoral fraud during the 2020 presidential election. The claims produced sustained racist and violent harassment, including death threats; Moss told congressional investigators the harassment made her afraid to leave her home or use her name in public, and she eventually left her job with the county altogether. Freeman testified at trial that she had lost her name and her reputation, eventually sold her home, and lived out of her car for a time, as the harassment made friends and fellow church members afraid to be associated with her. This case demonstrates a career ended without any employer acting. Nobody dismissed Moss; a decade in elections became untenable after mass harassment and she left. It reflects a wider pattern: a 2023 Brennan Center survey found nearly one in three local election officials had been harassed, abused, or threatened over their work, with more than one in ten saying they were likely to leave office before the 2024 election.
+- `A1013.003` Виключення з професії — *Subject Excluded from Profession*
+  - Суб'єкта відсторонено від професії загалом, а не від конкретної роботи: позбавлення ліцензії чи акредитації, виключення з реєстру, ліквідація організації, «чорний список». Новий роботодавець проблеми не вирішує.
+  - Порада: Позбавлення адвокатів ліцензій, акредитацій журналістів.
+  - Оригінал: Activity has the assessed impact of barring the subject from working in their field. Detail: This impact records the subject being shut out of a profession rather than out of a particular job. It covers being struck off or disbarred, having a licence or practising certificate revoked or refused, being removed from a professional register, losing accreditation, having an organisation deregistered, and being blacklisted so that no employer in the field will take the subject on. The distinguishing feature is that finding another employer does not resolve it. A dismissed lawyer can join another firm; a lawyer whose accreditation is withdrawn cannot practise law at all. Exclusion is usually conducted by a body other than the actor in an operation. Licensing authorities, professional regulators, registrars, and press offices carry it out, each examples where a third party does the damage on the actor's behalf or under its influence. The formal reason given is ordinarily regulatory or procedural rather than political. Example: On 9 July 2015 Chinese authorities launched a coordinated operation against human rights lawyers which became known as the 709 crackdown, detaining, interrogating, or disappearing about 300 lawyers, legal assistants, and advocates. Alongside the detentions, the state used the licensing system: authorities have stripped at least twenty lawyers of their licences and sanctioned twenty-six more in the years since, including forcing some out of their firms under official pressure; the legal scholar Teng Biao has separately estimated that around fifty lawyers in total have had their licences revoked or been unable to renew them. Amendments to the regulations governing lawyers and law firms, which took effect in 2016, gave judicial authorities the power to disbar firms or individual lawyers for a broad range of prohibited activities. Human Rights Watch and Amnesty International both recorded continuing repression, including ongoing disbarments, a decade later. This case demonstrates exclusion operating through a licensing authority rather than an employer, and outlasting the campaign that produced it. The lawyers were not dismissed from posts they could seek again elsewhere; the qualification to practise was withdrawn, which closed the profession to them regardless of who might have been willing to employ them. In August 2020, during the protests which followed the presidential election, the Belarusian foreign ministry withdrew accreditation from at least seventeen journalists working for foreign outlets, including Reuters, the Associated Press, AFP, the BBC, ARD, RFI, and Radio Free Europe/Radio Liberty. Human Rights Watch later found that journalists without accreditation in Belarus risked administrative and criminal prosecution for reporting on protests or for "illegal production and distribution of mass media products."
+- `A1013.004` Виключення зі спільноти — *Subject Excluded from Community*
+  - Спільнота відкидає суб'єкта: бо повірила, що він «чужий», «зрадник» чи небезпечний; бо зв'язок з ним став ризикованим; або через оприлюднені «ганебні» матеріали.
+  - Оригінал: Activity has the assessed impact of resulting in the subject's exclusion from a community. Detail: This impact records a community rejecting the subject. Exclusion can arise in more than one way. In one, activity marks the subject of activity as an outsider, a traitor, or a danger, and the community responds to what it now believes about them. In another, the activity makes association with the subject risky, and the community excludes them defensively without accepting any of the claims made about them. Further, activity can expose material about the subject which the community treats as shameful, and exclusion follows without anyone disputing the facts or believing an allegation. Suppression activity aimed at exiles produces suspicion within the community about who is reporting to the home state, and individuals can become excluded on the basis of rumour rather than evidence. Example: After Indian authorities identified a cluster of COVID-19 cases among attendees of a Tablighi Jamaat religious gathering in Delhi in March 2020, the hashtag #CoronaJihad spread across Indian social media, framing Muslims as deliberately spreading the virus, and had appeared close to 300,000 times on Twitter with a potential reach of 165 million people by the start of April, according to Equality Labs. The framing was carried by mainstream broadcasters and by figures in the ruling party, including the Union Minority Affairs Minister, who described the gathering as a "Talibani crime." Documented consequences included calls for economic and social boycotts of Muslims circulating on social media and WhatsApp, and Muslim vendors and relief volunteers turned away or attacked. Muslim herders in Punjab and Himachal Pradesh found their milk refused by buyers or purchased at a fraction of the normal price after rumours that it carried the virus. This case demonstrates exclusion measured in refused access rather than in stated rejection. Nobody was formally expelled from anything; vendors and relief volunteers were turned away, and buyers refused milk from Muslim herders, which is what makes the impact assessable without any declaration by the community. It also shows the impact operating against a group rather than a named individual. A BBC investigation into the use of private and sexually explicit images to shame and blackmail women across North Africa, the Middle East, and South Asia documented the social consequences for those exposed. Inam al-Asha, a psychologist and women's rights activist in Amman, said that even where a woman's life isn't ended physically by exposure, it is finished socially and professionally, as people stop associating with her and she ends up ostracised and isolated. She added that in the West a naked picture might only humiliate a girl, but in her own society it could lead to her death. In one case the BBC investigated, a 40-year-old health worker in India took her own life after a video of her being raped by a gang was circulated in her village on WhatsApp. She had appealed to village elders for help but, according to a colleague, received no support from a community that regarded her as sullied by the attack and partly to blame for it, and it was in the aftermath of that exclusion that she died. This case demonstrates exclusion produced by shame rather than by belief in any claim about the subject, and the subject died by suicide in the aftermath of that exclusion.
+- `A1013.005` Знайомі дистанціюються — *Subject's Associates Distance Themselves from Subject*
+  - Друзі, колеги, співавтори, джерела, сусіди скорочують чи припиняють контакт — щоб захистити себе, бо повірили наклепу тощо. Формальний розрив не обов'язковий.
+  - Оригінал: Activity has the assessed impact of causing people connected to the subject to reduce or end that connection. Detail: This impact records the subject's personal and professional contacts withdrawing. It covers friends, colleagues, collaborators, sources, neighbours, and acquaintances, and it does not require that any relationship formally ended. There are a variety of ways an incident may lead associates of a subject to distance themselves. Associates can withdraw to protect themselves, having concluded that association carries consequences they are unwilling to bear. Associates can accept claims made about the subject in an incident. Associates withdraw because association has become costly, and without their believing anything, as being publicly linked to a person under sustained attack can carry a reputational price of its own. Associates can also withdraw because the subject of activity has changed. Where activity has drawn the subject into a movement, a conspiracy, or a set of beliefs their circle does not share, the relationships end because the subject is no longer someone their contacts recognise. Example: Wandrea "Shaye" Moss had worked in elections in Fulton County, Georgia for ten years when Rudy Giuliani made false public claims that she and her mother, Ruby Freeman, had committed electoral fraud during the 2020 presidential election. The claims produced sustained racist and violent harassment, including death threats; Moss told congressional investigators the harassment made her afraid to leave her home or use her name in public, and she eventually left her job with the county altogether. Freeman testified at trial that she had lost her name and her reputation, eventually sold her home, and lived out of her car for a time, as the harassment made friends and fellow church members afraid to be associated with her. This case demonstrates people with a relationship to the subject withdrawing their association with the subject out of fear of association. Freeman's testimony attributes the withdrawal to fear of being associated with her, which places it on the risk of association rather than on belief in the allegation.
+- `A1013.006` Втрата мережі підтримки — *Subject Loses Access to Support Network*
+  - Суб'єкт втрачає саме тих людей чи установи, на які спирався: родину, колег, роботодавця, профасоціації, юристів, громаду. Важить не кількість втрачених зв'язків, а втрата практичної, фінансової, правової чи емоційної підтримки.
+  - Оригінал: Activity has the assessed impact of separating the subject from the people or institutions they relied on for support. Detail: This impact records the loss of the specific relationships the subject depended on. Support networks include family, colleagues, employers, professional associations, legal representation, community and religious organisations, and the informal networks which the subject relies on. Isolation from a support network is distinct from a general reduction in the subject's social circle. What matters is not how many relationships were lost, but whether the ones which provided practical, financial, legal, or emotional support survived. A subject can retain a large network and be isolated in the sense meant here. A subject without a support network is more exposed to every subsequent action taken against them, has fewer people to corroborate what is happening, and is less able to obtain legal or financial help. An outcome which begins as a consequence becomes a condition that later activity can exploit. Example: Following the disputed 2020 Belarusian presidential election and the protests which followed, Belarusian authorities moved against the organisations which supported independent journalists and human rights defenders. On 27 August 2021 the Supreme Court liquidated the Belarusian Association of Journalists, the only independent representative body for journalists and media workers in the country, which had operated for more than twenty-five years and had over 1,300 members. The Belarusian Helsinki Committee, the country's oldest human rights organisation, was liquidated on 1 October 2021, followed by Legal Initiative and Zvyano four days later. At that point, over thirty human rights defenders were already held behind bars, including seven members of the Viasna Human Rights Centre; further prosecutions of Viasna's leadership followed. At least 275 organisations had been liquidated or were in the process of liquidation by early October 2021, including the Belarusian PEN Centre. This case demonstrates intentional disruption of a group's support network. The journalists were being prosecuted, stripped of accreditation, and imprisoned at the same time as the bodies which provided them with legal aid, professional representation, and safety support were dissolved by court order.
+- `A1013.007` Постачальники послуг відмовляють — *Subject's Service Providers Withdraw Service*
+  - Банки, платіжні сервіси, хостинги, реєстратори доменів, страховики, юристи, бухгалтери припиняють обслуговування чи відмовляють. Так актор досягає ефекту фінансових санкцій без юридичних повноважень.
+  - Оригінал: Activity has the assessed impact of causing banks, hosts, insurers, professional advisers, or comparable providers to end or refuse service to the subject. Detail: This impact records service providers withdrawing from the subject. It covers account closure and freezing by banks and payment processors, termination by hosting and domain providers, refusal or cancellation of insurance, and withdrawal by professional advisers including lawyers and accountants. An actor who can induce a subject's bank to close their accounts achieves the effect of a financial sanction without holding the legal authority to impose one, and without leaving the evidence trail a formal measure would produce. This makes service withdrawal an attractive route for actors whose formal powers do not reach the subject, and for actors who would prefer the outcome not to be attributable. The withdrawing institution is usually protecting itself rather than acting against the subject, and its stated reason is usually regulatory compliance or risk management. That stated reason may be accurate and still not be the whole explanation. Example: Ted Hui, a former Hong Kong legislator, left Hong Kong in late 2020 and announced he would seek exile in Britain. HSBC froze the personal accounts and credit cards of Hui, his wife, and his parents at the request of Hong Kong police, who said the action formed part of an investigation into around HK$850,000 alleged to have been embezzled through the family's personal accounts. Hui also reported accounts frozen at Bank of China and Hang Seng Bank. HSBC's chief executive Noel Quinn told the UK parliament's Foreign Affairs Committee in January 2021 that he had to comply with the law and could not make a moral or political judgement on the matter. Hui rejected that account, accused the banks involved of succumbing to political pressure, gave evidence to the same parliamentary committee, and called for sanctions on HSBC. This case demonstrates withdrawal by a third party rather than restriction by the actor. The Hong Kong authorities did not freeze the accounts; a commercial bank did, at their request, and framed the decision as legal compliance.
+- `A1013.008` Клієнти відмовляються — *Subject's Customers Withdraw Custom*
+  - Покупці, клієнти, підписники, рекламодавці, дистриб'ютори, партнери перестають купувати в суб'єкта. Для медіа відтік рекламодавців — механізм, яким кампанія дискредитації може їх закрити.
+  - Оригінал: Activity has the assessed impact of causing the subject's customers to stop purchasing goods or services from them. Detail: This impact records the people and organisations who buy from the subject ceasing to do so. Customers here include consumers, clients, subscribers, advertisers, distributors, and commercial partners. This impact applies where the subject's livelihood or operation depends on a customer base, covering both individuals and institutions. For institutions like news outlets, advertiser withdrawal is a mechanism by which a discrediting campaign can achieve a campaign objective of shutting them down. The customers are not usually being coerced. They are responding to an information environment, and each individual decision to stop buying is reasonable on the information that the customer holds. Example: In March 2021 a boycott of H&M developed rapidly in China after a year-old company statement about not sourcing cotton from Xinjiang was recirculated. Doublethink Lab traced the campaign's origin to the Communist Youth League's Weibo account amplifying, less than eleven hours later, a post by an independent Weibo influencer who had shared screenshots of H&M's statement; the post was then picked up by other state media accounts and nationalist commentators as three related hashtags began to trend. H&M product listings were removed from Chinese e-commerce platforms including Taobao, JD.com, and Pinduoduo, and store geolocations were deleted from mapping services. Two Chinese celebrities who had represented the brand, actor Huang Xuan and singer Song Qian, publicly ended their associations with it. This case demonstrates commercial withdrawal produced by a state-linked information operation, with platform delisting and celebrity disassociation operating as parts of the same mechanism rather than as separate events. Customers who may have continued buying were prevented from doing so, which is the enforced form of this impact rather than the persuaded one.
+### P21 Technique
+
+#### TA85 Techniques
+
+- **`A2001` Техніки доставки** — *Delivery Techniques*
+  - Техніки, пов'язані з доставкою матеріалу онлайн.
+  - Оригінал: Techniques which are associated with delivering material online.
+- `A2001.001` Посів і «пінг» цілі — *Collaborating Assets Seed and Ping a Target*
+  - Скоординовані активи вдають, що не пов'язані: один публікує матеріал кампанії, інший позначає (пінгує) ціль кампанії, щоб та відреагувала.
+  - Порада: Один акаунт публікує фейк, другий тегає журналіста чи політика.
+  - Оригінал: Collaborating assets pose as being unassociated, with one seeding campaign material, and another pinging the campaign target, soliciting engagement with the campaign material.
+- `A2001.002` Витіснення внесків з інформпростору — *Crowd Out Contributions to an Information Space*
+  - Навмисне насичення конкретного обмеженого простору (хештег, коментарі, чат стріму, стрічка, груповий чат, особисті, пошта) настільки, що він перестає нести звичайну інформацію. Великий обсяг контенту ще не означає цієї техніки: треба назвати простір, який заповнено, й порівняти з його звичайною активністю. Органічний сплеск (реакції на гол на чемпіонаті) — не техніка; техніка — коли обсяг і є метою. Контент часто дубльований і нерелевантний (у бразильських WhatsApp-групах 62% «флуд-атак» — стікери). Якщо мета — змінити зміст простору, контент підбирають під тему (захоплення хештегу #DoctorsSpeakUp антивакцинним контентом).
+  - Порада: Флуд коментарів під спростуванням, захоплення хештегів.
+  - Оригінал: Crowd Out Contributions to an Information Space describes the deliberate saturation of a specific, bounded space with content, so that it can no longer effectively carry the information it otherwise would. It is not the same as producing a large volume of content; an actor is only crowding out contributions if a particular information space was saturated. Detail: For the purposes of this Technique, an information space is defined as any information ecosystem where an individual could reasonably expect to access a collection of information on a given topic, theme, or collection of topics. Public information spaces include the material carried alongside a hashtag, the comments on a post or article, the chat accompanying a live stream, and a user's feed or timeline. Private information spaces include a group chat, a person's direct messages, and an email inbox. Identifying the affected space is therefore a precondition for identifying this Technique; an actor producing a large volume of content is not crowding out contributions unless the analyst can name the space that content has saturated. Contributions to an information space are crowded out when the space receives an influx of content exceeding the levels of activity typical for that space, displacing the content it would otherwise carry. A space's average activity changes what qualifies; a group chat could be saturated by 100 messages, where the same activity wouldn't register as abnormal on a busy hashtag. However, crowding out requires a plurality of content. A single contribution which renders a space unusable is disruption of a different kind. Where a space has an observable history, crowding out can be identified by comparing activity against average metrics for a comparable timeframe. Where a space has no history, either because it is private or because the space was created by the activity itself, as when an actor occupies a hashtag previously unused, the comparison is against what the space would reasonably be expected to carry rather than against a measured baseline. An information space being saturated is not by itself an indicator of malicious behaviour. There can be a naturally occurring spike in activity in response to events, such as a mass of anguished posting after conceding a goal in the final minutes of a World Cup match. This surge of posts can have the impact of making it harder to find any other topic on one's timeline. What makes crowding out a Technique is that the volume of content is the intention of the behaviour, rather than emerging from organic activity. In an organic surge, individual participants post for their own reasons and the aggregate effect is a byproduct of many independent decisions; in crowding out, an actor posts in order to occupy a space, whether by coordinating many assets posting in near-simultaneity or by repeatedly publishing from a single asset. Because volume is the important element of crowding out, actors don't need to curate a persona or craft a narrative to achieve their effect. Content used to crowd out contributions is frequently duplicated or near-duplicated; research on political WhatsApp groups in Brazil characterises what its authors call flooding attacks as the sharing of large numbers of usually duplicate messages within a short window. Content is also frequently irrelevant to the space it occupies, since relevance is not required for displacement; in the WhatsApp study, 62% of these attacks were carried out using stickers, content carrying almost no semantic payload. Where the objective is to alter the meaning of a space rather than merely obstruct it, content is instead matched to the target, as in the saturation of the #DoctorsSpeakUp vaccination campaign hashtag with anti-vaccine material. Crowding Out Contributions as a Method of Information Suppression: A study of 19 million messages across roughly 1,600 Brazilian public political WhatsApp groups identified these attacks in approximately 7% of groups, defined as an attacker sharing a large number of usually duplicate messages within a short period, with most attacks resolving in under four minutes. This qualifies as crowding out contributions to an information space; the space is tightly bounded, being a single group with a small membership and a linear message feed, so its carrying capacity is low and easily exceeded. The volume is intended rather than organically occurring, since the messages are duplicates published by an attacker rather than independent contributions by members. And the content was not the payload: 62% of the attacks were carried out using stickers, which convey almost nothing. Nobody was being argued with; their information space was being attacked. The suppressive effect follows from the mechanism rather than from any message. Nothing was deleted, no member was removed, and the group continued to exist; what stopped was the group's usability. Members could not follow a conversation, locate earlier messages, or coordinate, because the feed had been consumed. Crowding out can suppress without the displacing content being noise. In March 2020 the physician Zubin Damania launched #DoctorsSpeakUp to coordinate doctors posting publicly in support of vaccination. Anti-vaccine accounts adopted the hashtag in volume, and research found that the majority of tweets carrying it were oriented against vaccines, with fewer than 17% coming from pro-vaccine doctors who identified themselves as such. The mechanism is the same as in the WhatsApp groups: intended volume into a bounded space, exceeding what that space would ordinarily carry. What differs is the composition of the displacing content, and therefore what followed. While the WhatsApp groups lost functionality as an information space, the hashtag kept functioning, but the message associated with it had been reversed. The pro-vaccine doctors were not only displaced from the space they had created; the space now argued against them. Crowding out is not limited to spaces where people talk to each other. The US Federal Communications Commission's 2017 public consultation on repealing net neutrality received roughly 22 million comments, orders of magnitude above what such a consultation ordinarily receives. An investigation found that around 18 million of them were fraudulent, including 8.5 million opposing net neutrality submitted through a $4.2 million campaign funded by the broadband industry, which used the identities of real people without their consent. The fraud was not one-sided; the same investigation found that a single 19-year-old submitted over 7.7 million pro-net-neutrality comments using fabricated identities. The consultation record is a bounded information space; it is the permanent, publicly accessible collection of responses to a defined question, relied on by the agency at the time and by any court reviewing the decision afterwards. As with the hashtag, it continued to function; what it stopped doing was carrying the views of the people who had genuinely submitted them, which survived only as a small minority of a record overwhelmingly composed of fabrications, while some real people found their names attached to positions they had never held. The case also demonstrates that this Technique does not require a network of collaborating individuals, since 7.7 million of those submissions came from one person. Crowding Out Contributions as a Method of Harassment: Twitch hate raids are an example of deploying Crowd Out Contributions to an Information Space as a form of harassment. From mid-2021, automated accounts filled individual streamers' live chats with racist, misogynist, and antisemitic content while they were broadcasting. Twitch sued two users in September 2021, alleging that one of them alone was linked to around 3,000 bot accounts, and the practice has since been studied in two CSCW papers (Cai et al., 2023; Han et al., 2023). The space is a single channel's live chat, which is easily saturated since it is an unthreaded scrolling window displaying ten to twenty messages with no search and no persistence. Displacement is therefore total and immediate at volumes that would have less impact in other information spaces. The harassment element is compounded by the volume of abuse. The target cannot moderate at the rate of arrival, so the ordinary defensive tools, if any are available, fail as a countermeasure. The target's own community is displaced along with the abuse, so the harm is not only to the individual but to the space they built and the relationships in it. And the abuse is public and synchronous, witnessed live by whoever remained, which exacerbates the reputational and emotional dimensions. The same dynamic appears in individual rather than broadcast spaces, as when Maria Ressa reported receiving an average of 90 hate messages per hour for a month after Rappler published its investigation into networked political trolling in the Philippines. Contributions Crowded Out Organically: On 2 June 2020, during the protests following the killing of George Floyd, millions of users posted plain black squares to Instagram as part of Blackout Tuesday, an initiative conceived by the music industry figures Jamila Thomas and Brianna Agyemang. A large proportion tagged those posts #BlackLivesMatter and #BLM, and the tags were saturated within hours. The material displaced was operational: protest logistics, safety guidance, bail fund details, contacts for lawyers offering pro bono representation, and video documentation of police conduct. Organisers publicly asked participants to strip the BLM tags from their posts and to use #BlackoutTuesday or #TheShowMustBePaused instead. On every observable measure contributions to this information space were crowded out: the space was bounded, the volume vastly exceeded anything the tag would ordinarily carry, and content that people had a reasonable expectation of finding there became unreachable at the moment it was most needed. This example demonstrates that the impact of behaviour is not what defines Technique usage. The volume was emergent rather than intended. Each participant posted once, sincerely, in support of the movement whose information they buried, and nobody was acting in order to occupy the space. The correction is itself evidence of this; participants removed the tags once the effect was explained to them, and an actor crowding out contributions deliberately does not stop on being told that it is working. Differentiating Crowding Out Contributions from Astroturfing: Crowding out and astroturfing are often conflated, but they are separated by what the volume of messaging is for. Astroturfing is conventionally defined as a centrally coordinated campaign in which participants pretend to be ordinary citizens acting independently, concealing the sponsor so that an orchestrated message appears to be spontaneous public sentiment. In astroturfing, the volume of messaging is evidence to support the claim that many independent people hold this view. In crowding out, the volume of messaging occupies a space, and nothing about it needs to be believed. One way to differentiate between astroturfing and crowding out is whether public attribution of activity neutralises the behaviour. Astroturfing is less effective once exposed, because credibility of the messaging is important to its success. Contributions to an information space continue to be crowded out after everyone knows what is happening, which is why the Brazilian political WhatsApp groups remained unusable whether or not their members understood that the stickers were an attack. A second differentiator is the minimum volume each requires. Astroturfing has no volume floor; a small number of accounts posting considered content while presenting as unconnected individuals is astroturfing and nothing else. Crowding out has a minimum volume, since it is defined by exceeding a space's capacity. Volume is therefore a requirement of crowding out, and merely an element of some astroturfing campaigns. The behaviours are not mutually exclusive. An incident may be both crowding out and astroturfing. The FCC consultation is the clearest instance in this entry: submitting 8.5 million responses in the names of real people manufactures the appearance of independent public support, which is astroturfing, while 18 million fraudulent submissions overwhelming a 22 million response record is crowding out.
+- `A2001.003` Публікація стороннього матеріалу — *Publish Material Unrelated to a Campaign Narrative*
+  - Актив публікує матеріал, не пов'язаний із цілями чи наративами кампанії.
+  - Порада: Маскування бот-акаунтів «звичайними» постами.
+  - Оригінал: An asset has published material which is unrelated to the campaign's goals or target narratives.
+- **`A3001` Психологічні техніки** — *Psychological Techniques*
+  - Техніки психологічного впливу на поведінку цілі.
+  - Оригінал: Techniques using psychology to influence the behaviour of a target.
+- `A3001.001` Примус через близьких — *Coercion by Proxy*
+  - Контроль над ціллю через шкоду чи погрозу шкоди людям або установам, які їй небайдужі: родині, колегам, роботодавцям, школам, релігійним чи громадським організаціям. Мета — змусити, змусити замовкнути чи покарати ціль опосередковано («колективне покарання»). Авторитарні держави так тиснуть на рідних критиків за кордоном; Human Rights Watch називає це одним із ключових методів транснаціональних репресій. Сила техніки — в «охолоджувальному ефекті»: навіть погроза чи один показовий випадок залякує всю мережу джерел, журналістів, активістів.
+  - Порада: Затримання родичів емігрантів-журналістів.
+  - Оригінал: Coercion by Proxy refers to attempts to control a target through harming or threatening harm to individuals or institutions that the target cares for. Detail: Instead of attacking a target directly, an actor harms or threatens to harm people the target has a relationship with (family members, colleagues, employers, schools, religious or civic institutions) most often with the goal of coercing, silencing, or punishing the target by proxy. Sometimes referred to as “collective punishment”, authoritarian governments operating within their own territory use Coercion by Proxy to target the relatives, associates, or institutions connected to critics living or working abroad, using domestic repression as a means of controlling people the state cannot otherwise reach. Human Rights Watch's global review of how governments repress nationals abroad lists collective punishment of relatives as one of the core recurring methods of transnational repression. Coercion by Proxy as a technique is best understood through the lens of the chilling effect; the mere possibility of punishment, independent of whether it is ever carried out, is enough to make people restrict their own behaviour out of fear and uncertainty. This matters for Coercion by Proxy specifically because the technique's deterrent power doesn't depend on the original target being harmed at all. A credible threat, or even a single demonstrated case against someone else's family, can chill an entire network of potential sources, journalists, or activists who simply witness it.
+- **`A3004` Техніки переслідування** — *Harassment Techniques*
+  - Техніки, що зазвичай використовуються для переслідування.
+  - Оригінал: This category contains Techniques commonly used to harass targets.
+- `A3004.001` Переслідування — *Harass*
+  - Учасник діє щодо конкретної цілі, і або сам прагнув її налякати, засмутити чи обмежити, або «розсудлива людина» на його місці (знаючи те, що знав він, і враховуючи становище цілі) зрозуміла б, що поведінка має такий ефект. Онлайн, офлайн чи разом. Критерії: 1) є конкретна ціль — дискримінаційний контент «ні про кого» є мовою ворожнечі, а не переслідуванням; 2) намір або розумне розуміння. Логіка як у британському Protection from Harassment Act 1997 («знає або мав би знати»). Культурний контекст важить: у Південній Азії навіть звичайні фото чи вигадані «заручини» можуть бути загрозою.
+  - Оригінал: Harass describes a participant acting on an identifiable target, where either the participant sought to alarm, distress, frighten, or constrain that target, or a reasonable person knowing what the participant knew, and taking the target's position into consideration, would have understood the conduct to do so. It is carried out online, offline, or across both. Harassment can be achieved through a wide variety of methods, and as such identifying the use of this Technique is not about focusing on a single mechanism. Instead, Harass is defined by an identifiable target of activity, and that the activity goes beyond annoyance or trivial upset for a person in that target's position. Detail: Harassment has two criteria; targeting, and intent to harass, or a reasonable understanding of behaviour as harassment. Targeting: There was a specific target of harassment (a person, a group, an institution), and a participant acted on that target. Identifying the target is a precondition for applying the Technique; for harassment to occur, a target must have been harassed. A participant who publishes discriminatory content about no one in particular has not taken part in direct harassment, but rather a form of hate speech. A participant who publishes the same content about or sent to an identifiable person has. Intent to harass, or reasonable understanding of behaviour as harassment: Either the actor sought to alarm, distress, frighten, or constrain the target, or a "reasonable person" knowing what the actor knew, and taking into consideration the position of the target, would have understood the conduct to do so. The reason that harassment cannot be defined alone by an actor's intent to harass is because of cases where an actor believes their behaviour to be unproblematic, such as a stalker who perceives their unwanted attention as an act of devotion. Similarly, the reason we cannot dismiss intent entirely is for cases where an actor fails to make their target feel alarmed, distressed, frightened, or constrained, despite their real intent to do so. The UK's 1997 Protection from Harassment Act is built the same way, prohibiting conduct the actor "knows or ought to know" amounts to harassment. To assess harassment from the perspective of a "reasonable person", an analyst has to first settle two things. What did the actor know? This is not about assessing the actor's intent, but whether with the information available to them "I did not realise this could be considered harassment" is a viable explanation for their behaviour. For example, consider a stalker who knows they have sent hundreds of messages, knows the subject has blocked them repeatedly, and knows they have moved house. A reasonable person holding those facts concludes that the subject is frightened of them, but a stalker may decide that the subject is playing hard to get. They had the information but declined the reasonable inference, and this check takes lack of awareness away as a defence. It cuts the other way too; consider someone who mentions having seen an individual at a supermarket, with no way of knowing that that individual was in hiding at the time and could be distressed by this information. The 'actor' in this case is judged on what they knew, and being unaware the individual was in hiding, could reasonably have not intended their comment to have been upsetting. What is the position of the target? Taking on the position of the subject of activity helps raise awareness of cultural or demographic considerations which could make behaviour which seems trivial to a "reasonable person" in one setting seem distressing to a "reasonable person" in another. Interviews conducted with 199 women in India, Pakistan, and Bangladesh found that what counts as abusive material there differs from the Western picture. Fully clothed photographs were considered to be threatening artefacts, where in the West it is commonly only explicit images that get reported. Examples of abuse included a participant whose account was altered to show her falsely engaged to a man she did not know, and impersonation used to humiliate women seen to have departed from local norms, including by wearing modern clothing. An NGO helpline worker in Pakistan stated that "a fully-clothed photo can lead to suicide here in conservative regions of Pakistan." Take the example of an AI-generated picture of a woman sitting with a man, or with her head uncovered. To an analyst who doesn't consider the cultural perspective of the target it may appear unremarkable, and the study referenced above records platforms reaching the same conclusion, declining to act because fully clothed photographs break no terms of service. However, to a person in the target's position it can lead to loss of employment, marriage prospects, and physical safety. In order to appreciate the potential for harm from such cases, analysts are asked to take into consideration a person in the target's position. A target's failure to be alarmed, distressed, frightened, or constrained does not mean Harassment has not occurred. An analyst needs to consider the potential for distress as a result of activity for the average person in the target's position. A target who happened to be feeling resilient at the time of their harassment, or who had a higher threshold to begin with, has still been harassed, even if activity did not have a lasting impact on them. Harassment can be conducted directly, such as an actor sending a threatening or abusive message, or it can be conducted indirectly, such as by delivering material about the target to an audience, as with a post that publishes the target's home address. Harassment can also be conducted via a third party, such as by submitting a false report to a platform, or making a hoax emergency call. A wide variety of behaviour can be considered Harassment as long as it meets the criteria outlined above. This includes other Techniques in the DISARM Framework which aren't under the Harassment category. For example, Crowding Out Contributions to an Information Space can be done with the goal of distressing those running or using that space. If the tests for Harassment are met, then an analyst can consider the Technique as having been used as a method of Harassment. Harassment as a Method of Information Suppression: In early October 2016 the Philippine news site Rappler published a three-part series on social media propaganda in the country. Its chief executive Maria Ressa has written that she then received an average of 90 hate messages per hour for the next month, with the attacks running to her appearance, her voice, and threats of rape and murder. Ressa and her colleagues named the pattern patriotic trolling, which an international research coalition defined as state-sponsored online hate and harassment campaigns used to silence and intimidate individuals. Non-state movements run the same behaviour against the same kind of target. Meta's first Adversarial Threat Report, published on 1 December 2021, announced the removal of a network originating in Italy and France which targeted medical professionals, journalists, and elected officials with mass harassment, using a combination of authentic, duplicate, and fake accounts to mass comment on posts in order to intimidate the people behind them and suppress their views. Meta linked the network to the anti-vaccination movement V_V, and its head of emerging harms investigations Mike Dvilyanski said the campaign used Telegram to train recruits and to circulate word of who to target. Interviews conducted with seventeen academics, journalists, and activists who had been harassed for their work found participants who changed research agenda after harassment, left institutions, and would have left the academy altogether without support. One professor reported first-rank doctoral students quitting the programme because they were not up to the battle. The study records the emotional cost alongside the professional one, with several participants crying during their interviews, three reporting that the FBI had warned them of a threat to their life, and one describing lasting rage at senior colleagues who watched the campaign and said nothing in public. It also records the harm spreading past the target, since harassment arrived in departmental administrators' inboxes, faculty ran contentious projects alone rather than expose collaborators, and institutions with no policy asked the harassed person to write one. Potential Impacts: Impacts are organised by affected party. An item may appear under more than one party where the justification differs. Primary Target: A1001.001: Target of Activity Defamed. Harassment campaigns routinely carry fabricated accusations, as the operation against Teacher Li did in circulating the claim that he had defrauded a woman. A1005.006: Activity Exhausts Subject's Resources. Replacing devices and buying physical security cost money that would otherwise go to the target's own work. A1012.009: Subject Forced to Relocate. Doxxing makes relocation the direct consequence of the act, since each newly exposed address has to be abandoned. A1012.006: Subject Killed. False emergency reports have produced fatal responses, and Thomas et al. record one swatting incident in 2017 which killed the person at the address. A1008.005: Feeling of Anger Evoked in Subject. Anger is a common response where the target regards the attack as unjust. A1008.006: Feeling of Anxiety Evoked in Subject. Uncertainty about what has been exposed and what will follow produces a sustained background state rather than a single reaction, which is why Teacher Li began moving frequently once his address circulated. A1008.017: Feeling of Fear Evoked in Subject. Fear is the intended product of a threat, and three of the researchers interviewed had been warned by the FBI of a threat to their life. A1008.018: Feeling of Horror Evoked in Subject. Applies where the material is sexualised or violent, as with the sexual imagery of Teacher Li's parents. A1008.024: Feeling of Sadness Evoked in Subject. Several of the researchers interviewed wept during the interview and described being unable to avoid internalising the hatred. A1010.001: Subject Disengages from Information Ecosystem. Targets stop posting or broadcasting until an attack ends, which removes them from the medium their work depends on. A1010.003: Subject Disengages from Cause. Full withdrawal from a line of work follows where the harassment is tied to that work specifically. A1010.005: Subject Ceases Sharing Information. Targets stop publishing, which is the outcome the suppression cases are built to produce. A1010.006: Subject Self-Censors when Sharing Information. Researchers interviewed described avoiding contentious topics and waiting for tenure before undertaking work they expected to attract attacks. A1011.002: Activity Restricts Subject's Freedom of Expression. False reports submitted to a platform can get a target's account suspended, which restricts expression without any prohibition. A1011.004: Activity Restricts Subject's Academic Freedom. Applies where the target is a researcher and the work curtailed is research, such as abandoned projects and rejected grant applications. A1011.005: Activity Restricts Subject's Media Freedom. Applies where the target is a journalist and the reporting is what stops. People Connected to the Target: A1008.014: Feeling of Empathic Pain Evoked in Subject. Targets suffer through watching harassment of people they care about, which is the effect the sexual imagery of Teacher Li's parents was calculated to produce in him. A1008.017: Feeling of Fear Evoked in Subject. Relatives reached directly experience fear in their own right rather than by proxy, as Teacher Li's parents did under daily visits from security officials. Employer, Host, or Platform Community: A1005.006: Activity Exhausts Subject's Resources. Institutions carry the cost of responding. A1001.002: Target of Activity Undermined. An institution which fails to protect a target is shown publicly to be unable to do so. Wider Audience: A1010.004: Subject Declines to Start Sharing Information. People who have not yet spoken decide not to begin. Safeguard Defenders describes the climate of fear the Chinese Communist Party wishes to create in concerned communities inside and outside China. A1010.006: Subject Self-Censors when Sharing Information. Witnesses moderate their own output without ever being targeted themselves. A1007.002: Activity Dissuades Action. Demonstrative harassment is aimed at the people watching, and the followers who unfollowed Teacher Li after being questioned by public security officers took exactly the action they were asked to take. A1008.017: Feeling of Fear Evoked in Subject. Members of a targeted category recognise that they could be selected next, which is the mechanism by which category-level targeting reaches people who were never contacted. A1009.001: Spread Hate. Racist, misogynist, and antisemitic material delivered into a live chat reaches everyone watching the broadcast, not only the streamer it was aimed at. A1009.002: Degrade Quality of Information Ecosystem. The aggregate of many people individually withdrawing or self-censoring reduces what is available to everyone.
+- `A3004.002` Масове переслідування — *Harass en Masse*
+  - Кілька активів чи людей діють щодо однієї цілі так щільно в часі, що вона отримує це як лавину, а не як послідовність. Умови: ціль; намір чи розумне розуміння (для маси поріг нижчий); множинність; збіг у часі (порівняно з тим, що ціль здатна витримати). Координація НЕ є умовою — її фіксують окремо в аналізі актора. Чотири способи утворення маси: домовленість у групі («бригадинг»); один оператор з багатьма активами (боти); аудиторія, що реагує на ім'я, яке назвав впливовий акаунт; стихійний натовп.
+  - Оригінал: Harass en Masse describes more than one asset or individual acting on one target close enough together that the target receives what they send as a mass rather than as a sequence. What identifies the Technique is not who built the mass but that a mass arrived. Examples include a raid organised on a private channel with a target list and shared tooling, an audience acting on a name its amplifier gave them, and a crowd that converges on a target with nobody having organised anything. In Harass en Masse the volume is part of the harm; behaviour which may otherwise be brushed off can be overwhelming when received in plurality over a short period of time. Detail: Harass en Masse is one form of harassment, and an incident has to satisfy four conditions before it is recorded as this Technique. Targeting: There was a specific target of harassment (a person, a group, an institution), and a participant acted on that target. Identifying the target is a precondition for applying the Technique; for harassment to occur, a target must have been harassed. Intent to harass, or reasonable understanding of the culmination of behaviour as harassment: Either the actor sought to alarm, distress, frighten, or constrain the target, or a reasonable person knowing what the actor knew, and taking into consideration the position of the target, would have understood the conduct to do so. For more information about both the "intent to harass" and "reasonable understanding of behaviour as harassment" paths, see A3004.001: Harass. Note that when looking at behaviour conducted as part of mass harassment, the bar for what is considered to be harassing is lower, as the mass of abuse amplifies the harm experienced. Where one message alone may not be considered harassment, when seen as part of a wave of abuse, it can hit the bar for being considered harassment. Plurality: More than one asset or individual acted on the target. For example, a group of individuals collaborating to harass a target, or a single actor using automation to send many bot accounts at a target. Convergence in time: The contributions arrived close enough together that the target received them as a mass rather than as a sequence. The comparison is against what the target could reasonably have dealt with, not against a fixed number or a rule of thumb about the channel: a streamer with a moderation team can absorb a rush of messages that would overwhelm one without, and the same message rate is routine in one chat and unmanageable in another. Coordination of the harassment is not a condition of this Technique. Whether an actor manufactured mass harassment is a judgement about actors rather than about what happened to the target, and it is recorded separately. The reason is that an analyst is much more likely to be able to confirm that harassment en masse has occurred than to confirm that it was explicitly coordinated. Separating coordination from this Technique lets analysts document harassment en masse without also confirming whether it was coordinated. Different Ways a Mass Forms: A mass forms four ways. All four are in scope, and which one applies is recorded as actor analysis rather than as a condition of the Technique. Group agreement. Actors within an existing group arrange the harassment campaign between themselves. There is a channel, a list, a piece of tooling, or a thread where the target is posted, and the group collaborates to harass the target. Meta describes this behaviour as "brigading", defining it as people working together to mass comment, mass post, or engage in other repetitive mass behaviours to harass or silence others. In its example, a network it removed, linked to the anti-vaccination movement V_V in Italy and France, targeted medical professionals, journalists, and elected officials, and Graphika described the group as using Telegram to train recruits and to circulate word of who to target. Actors controlling multiple assets. One operator provides the plurality using technology such as automation. A single actor, or several coordinating actors who each control multiple assets, deploy a harassment campaign which appears to be a vast wave of harassment coming from a wider pool of collaborators than actually originated the attack. For example, Twitch alleged in its September 2021 complaint that one defendant alone was linked to around 3,000 bot accounts deployed in hate raids, and that the defendants altered their code to evade detection. Recruitment. An actor assembles people who need not know each other, by encouraging an audience to act on a target. For example, the pattern in which a user posts a link to a YouTube video on 4chan's /pol/, actors arrive together, and raiders return afterwards to report what they did. There is no membership and no list, only a thread and a convention. An actor who names a target but does not explicitly ask their followers to harass them is explored further in the Technique A3004.004: Identify a Target to an Audience Likely to Act. Emergence. Nobody assembles the mass. Researchers named mass harassment arising without an organiser as an online firestorm, a sudden discharge of large quantities of negative messages against a person, company, or group, often expressing indignation without pointing to a specific criticism. Nothing in that description requires an organiser, and in a firestorm there usually is not one. Harassing en Masse as a Method of Information Suppression: The V_V network is the case where mass harassment is deployed with the goal of suppressing unwanted information. Graphika described the group as using Telegram to train recruits and to circulate word of who to target, directing them at medical professionals, journalists, and elected officials, providing direct links to their posts with templated harassment ready to paste in. Their targets' profiles were flooded with harassment including swastikas, and accusations of genocide, overwhelming the conversation and dissuading users from sharing accurate public health information. Potential Impacts: Impacts are organised by affected party. An item may appear under more than one party where the justification differs. Primary Target: A1010.005: Subject Ceases Sharing Information. Twitch pleaded that some streamers stopped broadcasting until an attack ended. A1010.006: Subject Self-Censors when Sharing Information. Targets avoid the subjects that drew a mob, which is cheaper than absorbing another one. A1010.007: Subject's Audience Disengages with Information Shared by Subject. A chat or reply thread filled faster than it can be read displaces the target's own community along with the abuse. A1011.002: Activity Restricts Subject's Freedom of Expression. Being unable to be heard through the volume is a restriction achieved without any prohibition. A1008.006: Feeling of Anxiety Evoked in Subject. Cai and colleagues record psychological harm as one of the harms hate raids cause marginalised streamers. A1008.017: Feeling of Fear Evoked in Subject. They record safety threat as another, since a mob contains contributions a single harasser would not have supplied. The Target's Community and Bystanders: A1010.002: Subject Disengages from Community. Community loss is another harm Cai and colleagues identify, and it falls on the people who were in the room rather than on the person who was targeted. A1009.002: Degrade Quality of Information Ecosystem. Kumar and colleagues find that conflicts reduce the overall activity of users in targeted communities over the long term. Wider Audience: A1010.004: Subject Declines to Start Sharing Information. A mob is a public event by construction, and the people watching draw the intended conclusion. A1007.002: Activity Dissuades Action. Deterring bystanders is usually the point of a demonstrative pile-on rather than a side effect of it. A1009.001: Spread Hate. Abusive and discriminatory material delivered into a shared space reaches everyone present.
+- `A3004.003` Доксинг — *Dox*
+  - Актор публікує інформацію про ціль, яка робить її знаходжуваною, пов'язує її особу з анонімною діяльністю або розкриває приватний факт з наслідками. Три види: таргетинговий (адреса, телефон, роботодавець, школа, авто, розпорядок, фото дверей); деанонімізуючий (справжнє ім'я ↔ псевдонімний акаунт); делегітимізуючий (сексуальне життя, шлюб, здоров'я, міграційний статус, релігія, родичі — залежно від культури). Інформація не мусить бути таємною: зведення відкритих даних для нової аудиторії теж доксинг (кейс Sulli Deals / Bulli Bai). Принцип: публікація в одному контексті — не згода на появу в будь-якому.
+  - Порада: Пов'язане спостереження — T4202.001 PII.
+  - Оригінал: Dox describes an actor publishing information about a target which makes them findable, attaches their identity to something they did anonymously, or discloses a private fact whose disclosure carries consequences for them. It covers a home address posted to a forum, a pseudonymous account matched to a legal name, and a person's relationship history circulated in a community where it will cost them. What identifies the Technique is that the actor moved information into a setting the target had kept it out of, rather than saying anything about them. Detail: Doxxing is one form of harassment, and an incident has to satisfy three conditions before it is recorded as this Technique. A target. There is a target, and it is a person, a group of people, or an institution. The target is identified by the actor in some way to an audience. The target doesn't require being explicitly named as long as they are identifiable to the audience. Publication of one of three kinds of information. The actor published or transmitted information about the target to people who did not hold it, and that information is in at least one of the following forms: Targeting Doxxing: Publishing information which makes the target findable or contactable. Associating with a target a home address, a telephone number, an employer, a school, a vehicle registration, a daily routine, or a photograph of a front door are each examples of ways that a target can be made more findable or contactable. Deanonymising Doxxing: Publishing information which attaches the target's identity to something they did anonymously or under a pseudonym, such as a legal name matched to a previously unassociated online account. Delegitimising Doxxing: Publishing information which discloses private facts about the target's life whose disclosure carries consequences for a person in their position. Examples include sexual history, relationship or marital status, health, immigration status, religious practice, and the identities of family members. Which of these carries consequences depends on where the target lives, who they are, and factors unique to their culture. An analyst who considers doxxing to only cover information like addresses and telephone numbers can miss this type of doxxing. Intent to harass, or reasonable understanding of the publication as harassment. Either the actor sought to alarm, distress, frighten, or constrain the target, or a reasonable person knowing what the actor knew, and taking into consideration the position of the target, would have understood the publication to do so. For more information about both the "intent to harass" and "reasonable understanding of behaviour as harassment" paths, see A3004.001: Harass. Doxxes do not need to publish information which was previously a secret. Information gathered from open sources and published to an audience who did not previously hold that information can be considered doxxing even though a motivated actor from the same audience could find such information themselves. To identify doxxing analysts should consider whether something shared somewhere expected, intentional, or desired has been moved somewhere unexpected, unintentional, and undesired. Doxxing occurred through open source applications known as Sulli Deals and Bulli Bai, hosted on GitHub, which put Indian Muslim women up for mock auction using photographs sourced from the women's own social media handles without their consent. While the information was available on an open source, the women did not intend for the information to be collated and shared to an audience of men on a mock auction website, and its publication there made them identifiable to an audience which they did not intend their information to be provided to. The principle is that publishing information in one setting is not consent to its appearing in every setting. Where someone shares information about themselves with a person or group online, they retain the right to control the flow of information pertaining to them. This is already how DISARM defines the Observation T4202.007: Content Constitutes Leak of Private Material; private materials having been non-consensually published to an audience not originally intended, which is a contextual-integrity test rather than a secrecy test. An analyst applying this Technique should read it that way. Assessing the context of informational flow helps analysts see that the same information carries different consequences for different people. What may appropriately be revealed about a person depends on the social and political context they live in, so information that is unremarkable for one target may end a career or damage social standing for another. Looking only at whether information was previously private does not identify these contextual factors, which affect the harms and severity of a doxxing. While deanonymising and delegitimising doxxing can serve the public interest by exposing wrongdoing, all three forms of doxxing can be unjustified where they humiliate, threaten, intimidate, or punish the subject. Doxxing as a Method of Information Suppression: Safeguard Defenders records that an anonymous account doxxed the old home address of Li Ying, known online as Teacher Li, called on local Chinese students to go and find him, and later published images of his old and new passports. He began moving frequently from that point. That case shows some of the harm produced by doxxing. While abuse can be blocked, muted, and ignored, a published address cannot be unpublished, and it does not stop working when the campaign ends; the target's situation changes permanently. Potential Impacts: Impacts are organised by affected party. An item may appear under more than one party where the justification differs. Primary Target: A1012.009: Subject Forced to Relocate. Teacher Li began moving frequently once his former address circulated, and relocation is the only remedy available for an address that cannot be recalled. A1011.003: Activity Restricts Subject's Freedom of Movement and Residence. Targets change routes, avoid predictable places, and stop attending things once they can be found at them. A1011.010: Activity Compromises Subject's Personal Data. Publishing a name, address, or employer discloses personal data without consent, and a published detail cannot be unpublished. A1012.006: Subject Killed. Swatting is impossible without an address, and fatal cases have been documented. A1005.006: Activity Exhausts Subject's Resources. Address removal services, legal advice, relocation costs, and physical security are recurring expenses rather than a single response. A1008.017: Feeling of Fear Evoked in Subject. The target does not know who holds the information or what any of them will do, and the uncertainty does not end when the campaign does. IT for Change's guide on online violence, gender, and law lists offline stalking, death and rape threats, harassment of family and employers, physical harm, and the sending of offensive substances to the target's address among the consequences that follow from an address moving. A1008.006: Feeling of Anxiety Evoked in Subject. A published doxx remains available and can be acted on years later by people unconnected to the original actor. A1010.001: Subject Disengages from Information Ecosystem. Researchers found that social network accounts named in dox files were more likely to close than typical accounts. A1010.006: Subject Self-Censors when Sharing Information. Targets remove biographical detail, stop posting photographs, and avoid anything that could be matched against what is already out. A1011.002: Activity Restricts Subject's Freedom of Expression. The restriction follows from the target's own risk calculation rather than from any prohibition. People Connected to the Target: A1008.017: Feeling of Fear Evoked in Subject. Dox files routinely include family members and partners, so people who were never the object of the campaign become reachable through it. A1012.009: Subject Forced to Relocate. A household relocates together, so the remedy falls on everyone at the address rather than on the target alone. Wider Audience: A1007.002: Activity Dissuades Action. A doxx demonstrates that pseudonymity is not protection, and people who relied on it draw the conclusion. A1010.004: Subject Declines to Start Sharing Information. Those who have not yet spoken decide not to, having seen that speaking can be followed by being locatable. A1009.002: Degrade Quality of Information Ecosystem. The aggregate of people who withdraw or write anonymously because identification carries physical risk reduces what is available to everyone.
+- `A3004.004` Вказати ціль аудиторії, що діятиме — *Identify a Target to an Audience Likely to Act*
+  - Актор вказує на людину аудиторії, яка, ймовірно, діятиме проти неї, без явного заклику. Приклади: пост на форумі, що влаштовує рейди; популярний акаунт із ім'ям і роботодавцем; глава держави називає журналіста злочинцем. Умови: ціль; ідентифікація для аудиторії (нік, фото, роботодавець, адреса); аудиторія, до якої актор має доступ, але не керує нею (інакше це A3004.002); усвідомлення наслідку — явний мотив або «розсудлива людина» передбачила б. Перший раз актор може сказати «не очікував», на десятий — вже ні: повторюваний патерн є знанням.
+  - Порада: Публічні «списки зрадників», «вороги народу».
+  - Оригінал: Identify a Target to an Audience Likely to Act describes an actor identifying a person to an audience in circumstances where that audience is likely to act against them as a consequence of that identification. Examples include posting a target to a forum whose members are known to conduct raids, an account with a large following inciting outrage at a target and publishing their name and employer, and a head of state characterising a journalist as a criminal. What identifies the Technique is that the actor supplies the target without needing an explicit call to harass; the audience of their identification goes on to supply the harassment, leaving the actor without direct culpability for what follows. Detail: Identify a Target to an Audience Likely to Act is one form of harassment, and is something that often leads to further harassment from said audience. An incident has to satisfy four conditions before it is recorded as this Technique. A target. There is a target, and it is a person, a group of people, or an institution. The target is identified by the actor in some way to an audience. The target doesn't require being explicitly named as long as they are identifiable to the audience. Identification to an audience. The actor communicated the target's identity, or information sufficient to locate or reach them, to people other than the target. An account handle, a photograph, an employer, a school, a home address, and a schedule are each sufficient identifiers on their own, and in most cases the actor supplies several. The audience is not one the actor explicitly coordinates for harassment campaigns. The audience must be one the actor has access to rather than one the actor explicitly runs. An actor who circulates a target list inside a network they trained and can task has not deployed this Technique; they have coordinated the deployment of A3004.002: Harass en Masse. Part of the essence of A3004.004: Identify a Target to an Audience Likely to Act is that an actor isn't explicitly coordinating harassment. There is plausible deniability, but the identification can be assessed to have led to harassment of the target. By identifying a target to an audience likely to act on that target (without having an operational relationship with the audience) an actor maintains plausible deniability, as an audience ostensibly acts on its own motivation. This identification can be a form of harassment, which instigates mass harassment of the identified target by the audience of the identification. The deniability of culpability is a unique outcome of this Technique, which is not possible for traditional coordination in which an actor explicitly organises a collaborating audience to participate in mass harassment of a target. Awareness of the consequence of identification to the audience, subjective or objective. Either the actor intentionally sought an audience to act against the target, or a reasonable person knowing what the actor knew would have understood the audience to be likely to act. The first criterion covers cases where an analyst is able to identify an actor's explicit motive (e.g. through actor statements). The second covers actors who published a name to a community who went on to harass, while the actor claims no responsibility or awareness, where a reasonable person could have predicted from the identification that the community would harass the target. The second branch works from information the actor had available to them rather than from what they say they intended to happen. It asks what a reasonable person knowing what the actor knew would have understood. The first time an actor names a target and a mob arrives, the claim not to have expected it is available to them. By the tenth time it is not, because the pattern is part of the information they hold. For analysts, establishing that a publication caused a specific threat is challenging, but establishing that an actor has named targets repeatedly, and that harassment has repeatedly followed, is more achievable. There are actors who, aware of the potential for their posts to lead to mass harassment, take steps to reduce the chance this happens. Callout posts can carry an instruction not to contact the person, a screenshot can have identifying details removed, conduct can be described without the person being named, and a target can be given notice before publication. Fanlore (a wiki site dedicated to fandoms) records that many callout posts of the 2020s carry the phrase "do not harass this user" as a direction to block rather than engage. Whether such a disclaimer works is disputed, and an analyst should not treat it as though it does. What it does establish is that the actor contemplated the harassment, since nobody warns against a consequence they have not thought of. How the Literature Refers to This Behaviour: There is no settled term for this Technique in the literature. The nearest named concept is "stochastic terrorism", which describes the same target identification but resulting in physical violence rather than harassment. Some define stochastic terrorism as the use of mass media to provoke acts that are statistically predictable but individually unpredictable, and others describe it as raising the probability of violence without direct commands, through a diffusion of responsibility. This definition has been further developed to include repetition, describing it as the repeated use of vilifying rhetoric by a public figure that inspires supporters to act, and noting that the arrangement generally fails the legal test for incitement because the speech lacks sufficient specificity. A criticism of the concept of stochastic terrorism is that it lets an accuser assert causation without demonstrating it, and that the accusation of stochastic terrorism can be used to suppress valid criticism. Analysts making the assessment that this Technique has been deployed will need to be able to justify the link between identification of a target and resulting harassment, and to balance individuals' right to express criticism of named targets with the documented use of target identification to direct harassment. Another way this behaviour is referred to is "weaponised visibility" leading to "digital vigilantism", the latter of which is described as citizens being collectively offended by another citizen's activity and responding through coordinated retaliation. In such a case visibility of the target is itself a weapon used against them. Amy Boyer is an individual who has both participated in and been the target of this behaviour which they refer to as "callouts". They describe many callouts as necessary ("people need to be informed of those who are a danger to them"), but also acknowledge that many are abusive, and those that are abusive have common elements. As a consequence of this experience, they have produced a list of signs that a callout may be abusive. Examples of Identifying a Target to an Audience Likely to Act: In October 2019 Coleen Rooney posted to a combined following of almost two million on Twitter and Instagram that she had planted false stories visible to a single account and watched them reach the press, concluding by naming Rebekah Vardy's account. Vardy sued for libel and lost in July 2022, with Steyn J finding that the essence of the post was substantially true. Vardy said her family had received abuse and threats as a result, and the same judgment recognised the vile abuse Vardy had faced and held that nothing she had been accused of could justify subjecting her and her family to such vitriol. The judge also agreed that it was not in the public interest for the disclosure to have been made without giving Vardy the chance to respond. To assess whether this behaviour meets the requirements for this Technique, an analyst must assess whether Rooney knew her behaviour would lead to harassment of Vardy, or that given the information available to her, it's reasonable to say that she should have been aware this would happen. While no court, regulator, or investigator has made a claim to this effect, Rooney published to roughly two million people across three platforms, naming one person as having betrayed her over years, in October 2019, by which point pile-ons following celebrity callouts were well documented. A reasonable person knowing what she knew would plausibly have understood that her audience would be likely to act on her identification. As such, the criteria for applying this Technique are assessed to have been met. A second example looks at a case where a government official is repeatedly singled out by an individual leading an organisation the official is attempting to regulate. On 15 April 2024 Bishop Mar Mari Emmanuel was stabbed repeatedly during a livestreamed sermon at the Assyrian Christ the Good Shepherd Church in Wakeley, in western Sydney, and a riot followed outside the church that night in which police were injured and vehicles damaged. A sixteen-year-old was later charged with a federal terrorism offence. Footage circulated immediately on X, and Australia's eSafety Commissioner, Julie Inman Grant, issued removal notices after the material was classified Class 1 under the Online Safety Act. Meta, TikTok, Reddit, and Telegram took the video down when asked. X geo-blocked the posts for Australian users and refused to remove them globally, and eSafety went to court arguing that geo-blocking was not compliant with the law because the content had not been deleted. Throughout the dispute Elon Musk characterised Inman Grant as a global censorship commissar. On the day she discontinued the case against X, she said Musk had "issued a dog whistle to 181 million users around the globe", producing death threats against her and the doxxing of her family including her three children. She has described threats to her employees, her family, and her own safety, credible enough that she involved federal and local police and changed her movements, and a Columbia University study of technology-facilitated gender-based violence used her as a case study and found her mentioned in almost 74,000 posts on X ahead of the court proceedings, having been a relatively unknown figure online beforehand. Both the Communications Minister and the Opposition Leader condemned the abuse in Parliament. Musk used the same characterisation of Inman Grant again in a second regulatory dispute eighteen months later. Following the announcement of Australia's under-16 social media ban, which Inman Grant was to implement, he again posted calling her a censorship commissar, and within 24 hours 75,000 posts were directed at her, 80% of them toxic, harmful, and plausible death threats. She has since said her own account is dormant and that eSafety no longer has a handle at all. The assessment of the actor's awareness of the outcome of singling out a target runs differently here. Rooney's case rests on general knowledge about what follows a celebrity callout. Musk's rests on his own record against the same target. The first time he singled out Inman Grant led to death threats, the doxxing of three children, police involvement, and condemnation in Parliament, all of which were public by June 2024. Whatever claim of surprise was available before that was not available in November, because by then the result of characterising this official in this way had been established, reported, and debated in the legislature. Further, as the owner of a social media platform, Musk is more aware than most of the trust and safety issues associated with target identification and their resulting harassment. A reasonable person with access to the same information would have understood the audience to be likely to act, and the claim not to have anticipated it is not available to an actor who has watched it happen already. No public evidence establishes that he sought the outcome, but given the information known to be available to him, it does not need to be. As such, the Technique is assessed to have been deployed here. However, that assessment takes no position on the validity of the criticism. Contesting a regulator's exercise of censorship powers is within the bounds of legitimate free speech, and Musk was in litigation with her agency at the time. That and the documented consequence for Inman Grant are both true at once.
+- `A3004.005` Зрив заходу — *Disrupt Event*
+  - Дії проти конкретного заходу (конференція, панель, презентація книги, стрім, служба, суд, громадські слухання, випускний, продаж квитків, збори), що заважають йому виконати мету: захід скасовано (тиск на організатора, майданчик, спонсора), він не може йти як задумано (перебивання, атаки на інфраструктуру), або його перехоплено під чужу мету. Не техніка: збій без чиїхось дій (вимкнення світла, хвороба спікера) та звичайна участь (гостре питання, вихід із зали). Тест функціональний: чи перестав захід працювати.
+  - Порада: Кейс 2014 р.: керівниця Інститутів Конфуція наказала вилучити сторінки з програми конференції EACS у Бразі.
+  - Оригінал: Disrupt Event describes action taken against a specific convened occasion which interferes with that occasion's ability to do what it was convened to do. The action may stop the event happening, prevent it proceeding as planned, or turn it to a purpose other than the one it was called for. In this Technique an event, rather than a person or a body of content, is the thing being acted on. Detail: For the purposes of this Technique, an event is a bounded occasion which has a convenor, a purpose, an intended audience, and a scheduled time. Conferences, panel discussions, book launches, livestreams, religious services, court hearings, public consultation meetings, graduation ceremonies, ticket sales, and community group meetings all meet this description. An event may be physical, online, or both. Identifying the affected event is a precondition for identifying this Technique. Behaviour which makes life difficult for an organisation in general is not this Technique; behaviour aimed at a particular occasion that organisation had scheduled is. An event is disrupted when a participant acts on it in a way that interferes with its ability to fulfil its purpose. The test is functional rather than intentional. An analyst does not need to establish why the actor did it before recording that the Technique was deployed, and tagging this Technique makes no claim as to whether the disruption was just or unjust. The Technique covers action at any point in an event's life: The event is stopped before it happens. Pressure is applied to the convenor, the venue, the funder, or the host institution, and the occasion is cancelled or the participants who gave it its purpose are removed from it. The event happens but cannot proceed as convened. The proceedings are interrupted, the participants are prevented from hearing or from being heard, or the infrastructure the occasion depends on is attacked. The event happens and serves a purpose other than its own. Control of the occasion passes to the disrupting party, and what the audience receives is what that party brought rather than what the event originally intended to deliver. Two situations resemble a disrupted event and are not this Technique. The first is an event that fails with nobody acting on it. A power cut, a speaker's illness, a platform outage, or a venue's own capacity limit will each wreck an occasion without any participant having taken action against it. The second is participation. Attending, listening, asking a hostile question, applauding, refusing to applaud, and walking out are all things audiences do at events, and doing them does not disrupt the occasion. The line falls where a participant's use of the event stops the event working. Asking a long question is participation; holding the floor until the session ends so that nobody else can speak is disruption. Disrupting an Event as a Method of Information Suppression: In July 2014 the European Association for Chinese Studies held its biennial conference at the University of Minho in Braga, Portugal. On the evening of 22 July, Xu Lin, then Director-General of Confucius Institute Headquarters, reviewed the conference materials and ordered them seized. Four pages were removed from the printed programme and abstracts, covering the Chiang Ching-kuo Foundation's presentation of itself as a sponsor, an exhibition by Taiwan's National Central Library, and the associated speaker biographies and event listings. Incomplete materials went out to delegates from 23 July and defaced programmes followed on the morning of 24 July. Roger Greatrex, the EACS president, had 500 replacement pages printed and distributed. This is disruption of an event in progress, carried out on its physical materials. No session was interrupted and nothing was said to the delegates from the platform; what changed was that an attempt was made to make it so that the conference could no longer tell its attendees who had paid for it or what else was on. Disruption can also take only part of an event, such as speaker questions. On 24 January 2019 the University of Strasbourg hosted a panel on China's policies in Xinjiang, organised by Thomas Boutonnet, with two Uyghur scholars among the four speakers. The consulate general had already approached the university president to have the event banned, and the president had refused. When the panel opened its audience discussion, two participants took the available time and left the speakers no opportunity to respond; Boutonnet and colleagues later identified them as visitors from China's consulate general in Strasbourg. Boutonnet let this run for several minutes before intervening. "We need to let others speak," he said. "We have to let the discussion flow. Otherwise, it's simply not possible." No rule of the venue was broken and the event was not stopped, but both the attempts to ban the event and to monopolise the audience questions were done with the goal of disrupting the event by actors associated with Chinese authorities. Disruption can target specific parts of an event rather than all of it. In 2024 the Baltic Alliance for Asian Studies conference at the University of Latvia told confirmed participants, less than two weeks before it opened, that they were no longer welcome to present. Raigirdas Boruta, whose paper concerned Taiwan, said the common element among those rejected was that their work touched subjects sensitive to Beijing. It later emerged that the Chinese Embassy in Riga had funded the conference. The Centre for Asian Studies at Vytautas Magnus University withdrew, and its six scheduled speakers withdrew with it. The conference took place. What did not take place was the portion of it that had been assembled around Taiwan. Pressure applied to institutions can lead to events altering their initial intended purpose. ARTICLE 19 has catalogued European cultural institutions dropping or changing programming under Chinese pressure, including exhibitions of work by the artist Badiucao in Poland, Italy, and the Czech Republic. The Château des Ducs de Bretagne in Nantes postponed a Genghis Khan exhibition after Chinese partners demanded the removal of words including "Mongolia" and "Empire", and reopened it later without the Chinese partnership. Disruption can also be attempted against the technical infrastructure an event runs on. Italian police reported mitigating denial of service attacks by the pro-Russian group Killnet against network infrastructure during the first semi-final of the 2022 Eurovision Song Contest, in which Ukraine performed, and during the final's voting. The attacks failed. This is the Technique deployed with no impact to record against it; an actor acted on a specific scheduled occasion in a way capable of stopping it working, and the occasion worked anyway. Disrupting an Event as a Method of Harassment: Chen Ling, Utkucan Balcı, Jeremy Blackburn, and Gianluca Stringhini identified over 200 calls for zoombombing on Twitter and 4chan across the first seven months of 2020, covering ten online meeting platforms. Their central finding was that most attacks did not come from outsiders guessing meeting IDs. They came from people with legitimate access who published the details and invited attackers in. Password protection and waiting rooms are ineffective against an insider, and the authors found attackers being coached on how to present themselves in order to be admitted. On 21 April 2020 the Israeli embassy in Berlin held an online Holocaust Remembrance Day ceremony with the survivor Tswi Joseef Herschel. About twenty minutes in, anonymous participants posted photographs of Hitler and pornographic images and shouted antisemitic slogans. The session was suspended and reconvened without them, and a second ceremony was held the following day on Facebook Live behind a password. Online twelve-step recovery meetings were attacked repeatedly through the same period. Intruders displayed pornography, racial slurs, and antisemitic material, and in one case an attacker took control through screen sharing and returned each time he was removed. Access details reached them because groups had published meeting IDs on websites and social media so that anyone who needed a meeting could find one. A threat can disrupt an event as effectively as an intrusion, and costs the actor less. GLAAD, working with the Anti-Defamation League's Center on Extremism, counted 161 protests and threats against drag events in the United States between the start of 2022 and the end of March 2023, drawn from media reports across all fifty states and acknowledged as an undercount. Bomb threats closed an Indianapolis bookstore and emptied a Louisville venue in March 2023. A hoax threat disrupts an event whether or not a device exists, because the response to the threat is what clears the room. Swatting a livestream works the same way; a false emergency report brings armed police to the broadcaster's address while the broadcast is running. Establishing that an Event was Disrupted: In June 2020 users on TikTok, joined by K-pop fan accounts, encouraged people to reserve tickets for Donald Trump's rally at the BOK Center in Tulsa with no intention of attending, so that seats would stand empty. Mary Jo Laupp's video making the suggestion passed two million views. The campaign claimed a million ticket requests for a venue seating around 19,000, and roughly 6,200 people attended. Brad Parscale said that registration amounted to an RSVP with a phone number, that the campaign filtered out false numbers, and that inflated requests never entered its planning. The pandemic is an obvious competing explanation for the turnout, and the reporting did not settle the question. The attempt at deploying the Technique should be documented here, but the lack of impact should also be recorded. An analyst can record that a coordinated campaign acted on a scheduled occasion without recording that the occasion's attendance was reduced, and should do exactly that whenever the second claim is unsupported. Organisers have an incentive to attribute a poor event to sabotage, and disrupting parties have an incentive to claim credit for outcomes they did not cause. Neither claim is evidence of an impact. Events which Fail without being Disrupted: On 15 November 2022 Ticketmaster's presale for Taylor Swift's Eras Tour collapsed under demand, and two days later the general public sale was cancelled for want of remaining inventory. Live Nation's chairman, Greg Maffei, said that around 1.5 million verified fans had been invited, that some 14 million people hit the site, and that demand would have filled 900 stadiums. Bot traffic was named as part of the problem. The sale did not function, and the audience it was built for could not get what it came for. This is not an example of the Technique being deployed. The people who broke the sale were the people the sale existed for, doing the thing the sale existed for them to do. No participant acted against the occasion; its own capacity met genuine demand and lost. An operator's statement that bots were responsible is a claim about the presence of an actor, and an analyst has to test that claim rather than adopt it.
+### P22 Campaign Analysis
+
+#### TA90 Scales Developed by non-DISARM Defenders
+
+- **`A6001` Цикл кампанії зловмисного іноземного впливу (US DOJ)** — *US DOJ Malign Foreign Influence Campaign Cycle Assessment*
+  - Модель Мін'юсту США 2018 р. (Malign Foreign Influence Campaign Cycle, MFICC) з доповіді Cyber-Digital Task Force: фази іноземної операції впливу, щоб на кожній шукати можливості виявлення й протидії. Аналог kill chain, з акцентом на вибори й демократичні інституції.
+  - Порада: Корисно, коли треба вказати стадію операції — замінює частину логіки фаз 1.x.
+  - Оригінал: In 2018, the US Department of Justice introduced the Malign Foreign Influence Campaign Cycle (MFICC) as part of its Cyber-Digital Task Force report. The MFICC is a framework mapping the phases of a foreign influence operation in order to identify opportunities for detection and disruption at each stage, and can be seen as analogous to a Kill Chain model. While broader in scope, it has a particular emphasis on operations targeting US elections and democratic institutions.
+- `A6001.001` Фаза: Дослідження (Research) — *Research Campaign Cycle Phase*
+  - Актор визначає соціальні й технічні вразливості для експлуатації: держінститути й спецслужби аналізують розколи в цільовому суспільстві й розробляють теми повідомлень, що їх розпалюють.
+  - Порада: ≈ 1.x TA13 Target Audience Analysis.
+  - Оригінал: Activity has been reviewed against the US DOJ's Malign Foreign Influence Campaign Cycle and assessed to be in the Research stage. Detail: During the Research stage, the actor identifies the vulnerabilities (both social and technical) it intends to exploit. This involves collection and analysis activities carried out by government research institutes and intelligence services, with the objective of mapping existing social and political fissures within the target society and developing message themes designed to inflame them.
+- `A6001.002` Фаза: Позиціювання (Position) — *Position Campaign Cycle Phase*
+  - Актор створює інфраструктуру й онлайн-присутність: спецслужби, підрядники, агенти закуповують технічну інфраструктуру, розбудовують мережі акаунтів і персон, нарощують їм довіру.
+  - Порада: ≈ 1.x TA15–TA16.
+  - Оригінал: Activity has been reviewed against the US DOJ's Malign Foreign Influence Campaign Cycle and assessed to be in the Position stage. Detail: During the Position stage, the actor establishes the infrastructure and online presence needed to conduct the campaign. Intelligence services, contractors, agents, and assets work to procure technical infrastructure, develop and grow networks of accounts and personas, and establish the credibility of those personas.
+- `A6001.003` Фаза: Постановка завдань (Tasking) — *Tasking Campaign Cycle Phase*
+  - Результати аналізу перетворюються на операційні вказівки: керівництво й спецслужби розподіляють конкретні завдання. Міст між стратегією й діями.
+  - Порада: ≈ 1.x TA01–TA02.
+  - Оригінал: Activity has been reviewed against the US DOJ's Malign Foreign Influence Campaign Cycle and assessed to be in the Tasking stage. Detail: During the Tasking stage, the actor translates the research and analytical work of the previous stage into operational direction. Drawing on the message themes and targeting analysis developed during Research, leadership and intelligence services assign specific tasks. This stage acts as the bridge between strategic intent and operational activity, converting an understanding of the target society's vulnerabilities into concrete instructions for the activity that follows.
+- `A6001.004` Фаза: Виробництво (Produce) — *Produce Campaign Cycle Phase*
+  - Створення чи здобуття контенту: злам для отримання справжніх матеріалів (крадіжка пошти) або підробки. Беруть участь спецслужби, підрядники, держмедіа.
+  - Порада: ≈ 1.x TA06.
+  - Оригінал: Activity has been reviewed against the US DOJ's Malign Foreign Influence Campaign Cycle and assessed to be in the Produce stage. Detail: During the Produce stage, the actor creates or obtains content. This can involve hacking to acquire genuine material (such as the theft of emails from target organisations), or the composition of fabricated or forged content. Intelligence services, contractors, state media, and other assets can play a role here.
+- `A6001.005` Фаза: Публікація (Publish) — *Publish Campaign Cycle Phase*
+  - Контент вводять у медіапростір, приховуючи справжнє походження: через онлайн-проксі, персони й мережі з фази Position.
+  - Порада: ≈ 1.x TA09.
+  - Оригінал: Activity has been reviewed against the US DOJ's Malign Foreign Influence Campaign Cycle and assessed to be in the Publish stage. Detail: During the Publish stage, the actor introduces content into the broader media environment while deliberately obscuring its true origin. This is achieved through publication via online proxies and personas, and dissemination through the networks established in the Position stage.
+- `A6001.006` Фаза: Посилення (Amplify) — *Amplify Campaign Cycle Phase*
+  - Насичення інформпростору й створення справжньої плутанини: боти й тролі штучно роздувають охоплення, держмедіа й підрядники дають відкриті меседжі; несвідома аудиторія теж поширює.
+  - Порада: ≈ 1.x TA17.
+  - Оригінал: Activity has been reviewed against the US DOJ's Malign Foreign Influence Campaign Cycle and assessed to be in the Amplify stage. Detail: During the Amplify stage, the actor attempts to saturate the information environment and generate genuine public confusion. Bots and ‘trolls’ can artificially inflate the reach and apparent legitimacy of content, while state media and contractors push overt messaging. Unwitting audiences can also contribute as actors at this stage, amplifying foreign narratives without any awareness that they are doing so (for instance by sharing content or attending rallies organised covertly by foreign actors).
+- `A6001.007` Фаза: Калібрування (Calibrate) — *Calibrate Campaign Cycle Phase*
+  - Актор збирає зворотний зв'язок і пристосовується до контрзаходів; керівництво оцінює результат і переналаштовує підхід. Тому це «цикл», а не разова лінійна дія.
+  - Порада: ≈ 1.x TA12 Assess Effectiveness.
+  - Оригінал: Activity has been reviewed against the US DOJ's Malign Foreign Influence Campaign Cycle and assessed to be in the Calibrate stage. Detail: During the Calibrate stage, the actor gathers feedback and adapts to countermeasures deployed against them during the campaign; leadership and intelligence services assess the outcome of the campaign and retool their approach if needed. This emphasises the “Cycle” element of the Malign Foreign Influence Campaign Cycle; a foreign influence operation is not a linear, one-time effort but an iterative process that evolves in response to what is working.
+#### TA91 Vulnerability Exploited
+
+- **`A7001` Когнітивна вразливість** — *Cognitive Vulnerability*
+  - Вроджені слабкості несвідомого мислення, що спотворюють судження й рішення та сприяють інформаційному безладу.
+  - Оригінал: Types of cognitive vulnerabilities; inherent weaknesses in unconscious thinking patterns that distort a person's judgement and decision-making, which can contribute to the propagation of information disorder.
+- `A7001.001` Ефект ілюзії правди — *Illusory Truth Effect*
+  - Що частіше людина бачить твердження, то більше схильна вважати його правдою.
+  - Порада: Обґрунтовує, чому повторення фейку працює.
+  - Оригінал: The Illusory Truth Effect refers to the phenomenon where individuals who are repeatedly exposed to a piece of information are more likely to believe it is true information.
+- **`A7002` Технічна вразливість** — *Technical Vulnerability*
+  - Проблеми технологій, платформ чи їхніх функцій, що сприяють інформаційному безладу.
+  - Оригінал: Types of technical vulnerabilities; issues with technology, online platforms, or their features, which can contribute to the propagation of information disorder.
+- `A7002.001` Слабка модерація неанглійських мов — *Low Quality Non-English Language Moderation*
+  - Західні платформи гірше модерують неанглійськомовний контент: помилкові блокування або продовження хостингу порушників.
+  - Порада: Український/російськомовний сегмент.
+  - Оригінал: Western platforms have been documented to have lower quality moderation when operating in non-English languages. This can result in erroneous moderation action, or in continuing to host Assets or Content which goes against the platform's stated terms of service.
+- **`A7003` Фінансова вразливість** — *Financial Vulnerability*
+  - Вразливості через фінансову залежність суб'єкта.
+  - Оригінал: This Category contains vulnerabilities related to the subject's financial exposure or dependency.
+- `A7003.001` Структурна фінансова залежність — *Structural Financial Dependence*
+  - Суб'єкт структурно залежить від джерела фінансування, яке можна відкликати чи використати як важіль.
+  - Порада: Незалежні медіа на грантах.
+  - Оригінал: The subject is structurally dependent on a source of funding that can be withdrawn or leveraged against them.
+- **`A7004` Соціальна вразливість** — *Social Vulnerability*
+  - Вразливості через становище спільноти чи суспільства.
+  - Оригінал: This Category contains vulnerabilities related to a community or societal situation.
+- `A7004.001` Немає мережі підтримки — *Subject Lacks Necessary Support Network*
+  - Суб'єкту бракує соціальної, професійної чи інституційної підтримки, щоб витримати кампанію, повідомити про неї чи домогтися захисту.
+  - Оригінал: The subject lacks the social, professional, or institutional support network needed to withstand, report, or seek redress for the campaign's activity.
+- **`A7005` Інформаційна вразливість** — *Information Vulnerability*
+  - Вразливості інформаційного середовища.
+  - Оригінал: This Category contains vulnerabilities related to an information environment.
+- `A7005.001` Інформаційний вакуум — *Information Vacuum*
+  - Брак достовірної інформації на тему. Актор заповнює вакуум своїми наративами, поки немає офіційних даних, або сам створює його, глушачи достовірні джерела.
+  - Порада: Перші години після вибуху, катастрофи.
+  - Оригінал: An absence or scarcity of credible information on a topic within an information environment. Actors can exploit a vacuum by filling it with their own narratives before authoritative information becomes available, and can deliberately create one by suppressing or degrading access to credible sources.
+- `A7005.002` Ехокамера — *Echo Chamber*
+  - Середовище, де люди бачать здебільшого те, що підтверджує їхні погляди, — через самовідбір джерел і спільнот, а не алгоритми. Наративи там майже не оскаржуються, а спільнота стає стійкою до виправлень ззовні.
+  - Оригінал: An environment in which participants predominantly encounter information and views that reinforce those they already hold, formed through social self-selection of like-minded sources and communities rather than algorithmic curation. Actors can exploit echo chambers to seed and amplify narratives that face little internal challenge and harden the community against outside correction.
+#### TA92 Actor Analysis
+
+- **`A8001` Мотив учасника** — *Participant Motive*
+  - Оцінки мотивації участі особи в операції впливу.
+  - Оригінал: This category contains assessments analysts can make about the motivation behind an individual's participation in an influence operation.
+- `A8001.001` Ідейний учасник — *Ideologically Aligned Participant*
+  - Особа діяла, бо ідейно поділяє цілі кампанії.
+  - Оригінал: The individual who took action as part of an incident has been assessed to have done so because they were ideologically aligned with the goals of the campaign.
+- `A8001.002` Платний учасник — *Paid Participant*
+  - Особа діяла, бо їй заплатили.
+  - Порада: Платні блогери, «ботоферми».
+  - Оригінал: The individual who took action as part of an incident has been assessed to have done so because they were paid for their participation.
+- `A8001.003` Емоційно вмотивований учасник — *Emotionally Motivated Participant*
+  - Особа діяла з емоцій (гнів, страх тощо).
+  - Оригінал: The individual who took action as part of an incident has been assessed to have done so because they were emotionally motivated (e.g. they acted out of anger, or fear).
+- **`A8002` Обізнаність учасника** — *Participant Awareness*
+  - Чи знала особа, що робить внесок в операцію впливу.
+  - Оригінал: This category contains assessments analysts can make about whether an individual was aware that they were contributing to an influence operation.
+- `A8002.001` Не знав про внесок — *Participant Unaware of Contribution to Campaign*
+  - Особа, за оцінкою, не усвідомлювала, що бере участь в операції.
+  - Порада: «Корисні ідіоти», звичайні користувачі, що пересилають фейк.
+  - Оригінал: The individual who took action as part of an incident has been assessed to have been unaware that they were doing so.
+- `A8002.002` Знав про внесок — *Participant Aware of Contribution to Campaign*
+  - Особа, за оцінкою, усвідомлювала свою участь.
+  - Оригінал: The individual who took action as part of an incident has been assessed to have been aware that they were doing so.
+- **`A8003` Відповідність цілям актора** — *Alignment with Actor Goals*
+  - Чи узгоджуються спостережені наративи чи дії з цілями актора кампанії.
+  - Оригінал: This Category contains Assessments of whether observed narratives or actions are aligned with, or opposed to, the goals of the campaign actor.
+- `A8003.001` Наратив відповідає цілям актора — *Narrative Aligned with Actor Goals*
+  - Наратив, за оцінкою, узгоджується з цілями актора.
+  - Порада: Напр., наратив збігається з відомими цілями РФ.
+  - Оригінал: The narrative is assessed to align with the goals of the campaign actor.
+- `A8003.002` Наратив суперечить цілям актора — *Narrative Opposed to Actor Goals*
+  - Наратив, за оцінкою, протидіє цілям актора чи підриває їх.
+  - Оригінал: The narrative is assessed to oppose or undermine the goals of the campaign actor.
+- `A8003.003` Дія відповідає цілям актора — *Action Aligned with Actor Goals*
+  - Дія учасника, за оцінкою, узгоджується з цілями актора.
+  - Оригінал: The action taken by the observed participant is assessed to align with the goals of the campaign actor.
+- `A8003.004` Дія суперечить цілям актора — *Action Opposed to Actor Goals*
+  - Дія учасника, за оцінкою, протидіє цілям актора.
+  - Оригінал: The action taken by the observed participant is assessed to oppose or undermine the goals of the campaign actor.
+- **`A8004` Навмисність вибору цілі** — *Targeting Intentionality*
+  - Чи збирався актор вплинути на цього учасника, і яку роль той відіграв у таргетуванні (пряма ціль чи проміжна).
+  - Порада: Відповідник 1.x TA13/TA05 у термінах висновків.
+  - Оригінал: This Category contains Assessments of whether a campaign actor intended to impact an observed participant, and of the role that participant played in the actor's targeting. Detail: A8004: Targeting Intentionality documents an analyst's assessment as to whether the actor intended to impact the subject of a given incident and if so, whether the target was a proxy used to impact a primary target, or the intended target of activity themselves.
+- `A8004.001` Навмисна ціль — *Intended Target of Activity*
+  - Актор, за оцінкою, мав намір вплинути саме на цього суб'єкта. Якщо актор цілив у групу (релігійну, вікову), кожен її член — навмисна ціль, навіть якщо його не названо. Спосіб доставки неважливий.
+  - Оригінал: The subject is assessed to be one the actor intended to impact. Detail: A8004.001: Intended Target of Activity records that the actor set out to produce an impact on this participant. Several participants can be intended targets of one activity. An actor who set out to impact specific demographics like a religious community, or an age group, intended to impact each member of it, so a member of that group is considered to be an intended target of activity on the same level as somebody the actor directly acted upon. A8004.001: Intended Target of Activity is not impacted by how an incident reached the target. For example, an intended target can be sent material directly, or they can come across it on their feed, or be told about it by another individual. Example: On 9 July 2015 Chinese authorities began a coordinated operation against human rights lawyers, known as the 709 crackdown, detaining, interrogating, or disappearing about 300 lawyers, legal assistants, and advocates. Authorities have stripped at least twenty lawyers of their licences and sanctioned twenty-six more in the years since, including forcing some out of their firms under official pressure. Subsequent changes to administrative measures gave judicial authorities extensive powers to suspend, cancel, or revoke the licences of lawyers and law firms. Human Rights Watch and Amnesty International both recorded continuing repression, including ongoing disbarments, a decade later. This case shows lawyers directly acted upon functioning as both intended targets of activity and as proxy targets of activity; Chinese authorities intended both to stop their work as human rights lawyers (intended target), and to deter others from functioning as human rights lawyers (intended target) as a consequence of them seeing the targeting of individual lawyers (proxy target).
+- `A8004.002` Проміжна ціль (проксі) — *Proxy Target of Activity*
+  - Суб'єкта атакували, щоб вплинути на іншу, основну ціль. Напр., у «примусі через близьких» (A3001.001) рідні — проксі; при імперсонації людину використовують заради її авторитету. Проксі може бути водночас і навмисною ціллю.
+  - Оригінал: The subject is assessed to have been targeted in order to impact an intended target. Detail: A8004.002: Proxy Target of Activity records a participant the actor acted upon in order to bring about an impact on another subject. One example of the usage of a proxy target is in the Technique A3001.001: Coercion by Proxy; a proxy is harmed or threatened to apply pressure to an intended target. Another is impersonation, taking on a target identity to exploit their credibility. In this case the impersonated target is being used to bring about an impact on another target. A proxy target may also be an intended target, such as an individual being harassed to silence them, and to encourage others sharing their demographic to not speak out. Where the actor both meant to impact the participant, and used that impact to reach others, record A8004.001: Intended Target of Activity as well. Example: The Doppelganger campaign has operated in Europe since at least May 2022. It leases domains resembling those of authentic outlets, clones their page designs, and publishes fabricated articles under their identities, then amplifies the clones through social media accounts. At least seventeen media providers have been impersonated, including Bild, Der Spiegel, Le Monde, The Guardian, Ansa, and RBC Ukraine, and in Germany the impersonated outlets also included Die Welt. This case demonstrates a proxy target used to achieve a further impact on another participant. The actors targeted the outlets with impersonation, and this activity was used to achieve impacts on further targets who believed these impersonations were genuine.
+- `A8004.003` Випадковий суб'єкт — *Unintended Subject of Activity*
+  - Суб'єкт зазнав впливу, але актор не обирав його. Член цільової групи сюди не належить (це A8004.001). Сюди — напр., людина, яку атакували, переплутавши з іншою.
+  - Оригінал: The subject is assessed to have been impacted without the actor having intended to impact them. Detail: A8004.003: Unintended Subject of Activity records that a participant was impacted by activity, but was not intentionally selected for impact by the actor on deciding to conduct an incident. A subject targeted as part of a category or demographic the actor was aiming at is not an unintended subject. An actor who set out to impact a community intended to impact its members, so a member of that community takes A8004.001: Intended Target of Activity even though nobody identified them by name. A participant attacked in the belief that they were somebody else takes this value together with A8006.001: Direct Recipient of Activity. Example: On 28 December 2017 Tyler Barriss telephoned police in Wichita, Kansas, and falsely reported a shooting and kidnapping at an address in the city. An Ohio gamer had recruited him to target a Wichita gamer after a dispute over a $1.50 bet in Call of Duty: WWII, but the address they used was out of date and led police to Andrew Finch, who was not involved in the game or the dispute. Finch answered the door and an officer shot him dead. Barriss was sentenced to 20 years in prison in March 2019. This case demonstrates impact arriving through a mistaken identification. The actors selected another player, Shane Gaskill, and the police response reached Finch because the address was wrong rather than because anyone selected him. Finch takes A8004.003: Unintended Subject of Activity together with A8006.001: Direct Recipient of Activity.
+- **`A8005` Навмисність впливу** — *Impact Intentionality*
+  - Чи був спостережений вплив метою актора чи побічним наслідком.
+  - Порада: Кваліфікатор до впливів TA80/TA81.
+  - Оригінал: This Category contains Assessments of whether an observed impact was intended or unintended by the campaign actor.
+- `A8005.001` Навмисний вплив — *Intended Impact*
+  - Оцінений вплив, за оцінкою, — свідома мета поведінки актора.
+  - Порада: Сюди переходить логіка 1.x TA02 Plan Objectives.
+  - Оригінал: The assessed impact is considered to be an intentional goal of the campaign actor's behaviour.
+- `A8005.002` Ненавмисний вплив — *Unintended Impact*
+  - Оцінений вплив, за оцінкою, — непередбачений наслідок поведінки актора.
+  - Оригінал: The assessed impact is considered to be an unintended consequence of the campaign actor's behaviour.
+- **`A8006` Як діяльність дійшла до учасника** — *Participant Exposure*
+  - Шлях: учасник був прямим отримувачем чи спостерігачем діяльності, спрямованої на іншого. (Приклад в оригіналі — ICFJ/UNESCO про Марію Ресу: атаки підживлювали публічні заяви Дутерте.)
+  - Оригінал: This Category contains Assessments of how activity reached an observed participant. Detail: A8006: Participant Exposure records the route by which activity reached a participant; whether they were the direct recipients of activity, or observed activity directed at another subject. Example: ICFJ and UNESCO analysed more than 400,000 tweets over a thirteen-month period and 57,000 public Facebook posts and comments published between 2016 and 2021 concerning the journalist Maria Ressa. The researchers found much of the abuse and threats were fuelled by President Duterte's public statements demonising Ressa and Rappler as criminals, and that some of the attacks were coordinated or orchestrated, a hallmark of state-led disinformation campaigns. Ressa and Rappler faced a series of legal cases brought by Philippine authorities from 2018 onward. Over the same period, a Social Weather Stations survey conducted 3 to 6 July 2020 found 51 per cent of Filipinos agreed it was dangerous to print or broadcast anything critical of the administration, even if it were true. This case demonstrates both A8006.001: Direct Recipient of Activity and A8006.002: Observer of Activity on one incident. Ressa is the direct recipient, since the abuse was addressed to her accounts. Filipinos who saw the campaign without being addressed by it are observers. The SWS survey records a perception of danger across that wider public, although it does not show that any respondent saw the campaign.
+- `A8006.001` Прямий отримувач — *Direct Recipient of Activity*
+  - Діяльність здійснено безпосередньо щодо учасника: отримав повідомлення, був позначений у пості, зазнав нападу.
+  - Порада: Приклад в оригіналі: персоналізовані листи-погрози виборцям у США (жовтень 2020).
+  - Оригінал: The activity was delivered to, or carried out on, the participant individually. Detail: A8006.001: Direct Recipient of Activity records that activity was directly carried out on a subject. For example, they received a message, were tagged in a post, or were physically attacked. The distinction for this assessment is that the subject was directly interacted with by the actor. Example: On 20 and 21 October 2020, in the run-up to the United States presidential election, emails were sent to registered voters in Florida, Alaska, and Arizona. Each was addressed to a named individual, cited that person's own registration details, and claimed the sender was "in possession of all your information." The messages told the recipient to vote for Donald Trump and threatened consequences if they did not, and were presented as coming from the Proud Boys. The Office of the Director of National Intelligence and the FBI attributed the operation to Iran on 21 October 2020. This case demonstrates direct delivery in a state-linked operation. Each recipient was addressed individually from their own registration record, so every voter who received an email is a direct recipient. People who learned of the campaign from the news coverage which followed take A8006.002: Observer of Activity instead, which separates the two values inside one operation.
+- `A8006.002` Спостерігач — *Observer of Activity*
+  - Учасник дізнався про діяльність не через пряму дію щодо нього: побачив публікацію чи почув від інших. Застосовується, навіть якщо діяльність була спрямована на нього.
+  - Порада: Аудиторія каналу, що бачить фейк у стрічці.
+  - Оригінал: The participant perceived the activity without it having been delivered to or directed at them individually. Detail: A8006.002: Observer of Activity records that the participant became aware of the activity by some route other than being directly acted upon in the incident. It covers seeing a publication in a place the participant had access to, and learning of the activity secondhand from reporting or from another person. The word observer describes the route rather than the directness of the perception, so somebody who heard about the activity from a third party is considered an observer of it. It applies whether the activity was aimed at the participant or at somebody else, so an intended target who comes across a smear published about them takes it, as does a member of a targeted community who reads about an assault. Example: Amnesty International analysed 25,688 abusive tweets sent to women MPs in the six months before the June 2017 general election. Diane Abbott received almost a third of them across the whole period and 45 per cent of them in the final six weeks, which is eight times more than any other woman MP over the period and ten times more in the run-up to polling day. Excluding Abbott, Black and Asian women MPs received 35 per cent more abusive tweets than white women MPs. The Fawcett Society found that 59 per cent of women said in 2019 they would not stand as an MP, a figure that had risen to 74 per cent by the time of a later survey, with almost 70 per cent of those citing abuse or harassment as a reason. This case demonstrates how women who observed the harassment women MPs were subjected to cited the harassment as a reason for declining to participate in the democratic process as an MP.
+### P20 Impact
+
+#### TA82 Impact Qualifiers
+
+- **`A9001` Тривалість впливу** — *Impact Duration*
+  - Скільки тривав вплив від моменту прояву. Тривалість не залежить від того, як довго йшла діяльність. Для шкоди тривалість — найближчий показник тяжкості; для «вигоди» — показник ефективності кампанії. Fleeting vs Lasting: чи пережив вплив діяльність. Lasting vs Permanent: чи можна повернути попередній стан.
+  - Оригінал: This category contains assessments used to document the assessed duration of an impact. Detail: This category contains assessments used to document how long an impact lasted, measured from the point at which an impact first manifested. Duration is independent of how the activity was conducted. A single action can produce a permanent change and a campaign running for years can produce nothing which outlives it, so the persistence of the effect has to be assessed separately from the persistence of the effort. For impacts assessed as harm, duration is the closest available proxy for severity. For impacts assessed as benefit, duration answers the campaign effectiveness question, because an actor who moves opinion for a fortnight has achieved something different from one who moves it for a decade. A9001.001: Fleeting Impact and A9001.002: Lasting Impact are differentiated by whether the impact outlasted the activity which caused it. A9001.002: Lasting Impact and A9001.003: Permanent Impact are differentiated by whether the impact can be undone. An impact which has potential to return to its prior state, or has already done so after an extended period of time, is lasting; one which cannot return to its prior state is permanent.
+- `A9001.001` Короткочасний вплив — *Fleeting Impact*
+  - Вплив зник одразу чи невдовзі після завершення діяльності. Це не «провал»: якщо мета — короткий рух ринку чи відволікання, операція вдалася. Приклад: 23.04.2013 зламаний акаунт AP повідомив про вибухи в Білому домі — Dow упав на 143 пункти за хвилини й відновився, щойно фейк спростували.
+  - Оригінал: Impact has been assessed to have resolved immediately or shortly after the associated activity was completed. Detail: This value records an impact which did not outlast the activity which caused it. The subject, market, or audience returned to something close to its prior state immediately or shortly after the associated activity was completed. A fleeting impact is not a failed operation. An actor whose objective was a brief market movement, a short-lived distraction, or a delay of a few hours has succeeded. This assessment records the duration of the effect rather than its adequacy. Example: On 23 April 2013 the Associated Press Twitter account, which had close to two million followers, posted that there had been two explosions at the White House and that President Obama had been injured. The account had been compromised following attempts to steal AP journalists' passwords, and the Syrian Electronic Army claimed responsibility. The Dow fell 143 points within minutes, from 14,697 to 14,554, with reports claiming the swing erased around 136 billion dollars in market value in 3 minutes. The White House press secretary confirmed the president was unharmed, and the market recovered as soon as the claim was understood to be false. This case demonstrates a substantial but temporary impact.
+- `A9001.002` Тривалий вплив — *Lasting Impact*
+  - Вплив пережив діяльність, але не встановлено, що він незворотний. Приклад: бойкот вакцини від поліомієліту в Північній Нігерії (2003–2004) — випадки зросли з 202 (2002) до 1143 (2006); регіон сертифіковано вільним від дикого поліо лише 2020.
+  - Оригінал: Impact has been assessed to have outlasted the activity which caused it, but has not been established as an irreversible, permanent change. Detail: This value records an impact which outlived the activity but has not been established as permanent. A campaign ending in March and an effect still measurable in September is lasting, however long the campaign itself ran. The effect does not have to be continuing at the point of assessment, only to have extended past the activity. Where the impact cannot be undone, use A9001.003: Permanent Impact instead. The difference is not how long the impact has run but whether the prior state can be returned to. Example: From mid-2003 religious and political figures in northern Nigeria promoted claims that oral polio vaccine was contaminated with anti-fertility agents and HIV, and five northern states suspended its use between July 2003 and August 2004. Zamfara, Kaduna, Bauchi, and Niger rejoined national immunisation days within a few months, while Kano state did not allow vaccination to resume until a year later. Reported polio cases in Nigeria rose from 202 in 2002 to 1,143 in 2006, and Nigerian strains of the virus spread across Africa and beyond. Nigeria's last wild poliovirus case had onset in Borno State in August 2016, and the WHO African region was certified free of wild poliovirus in August 2020. This case demonstrates an impact which ran for more than a decade after an activity ended, and which was then reversed. Transmission continued long after vaccination resumed, so the effect is not co-extensive with the boycott. Certification in 2020 evidences that the prior state was recoverable. The individual paralysis cases inside this outbreak are not recoverable, and would be recorded separately against a physical harm impact carrying A9001.003: Permanent Impact.
+- `A9001.003` Постійний вплив — *Permanent Impact*
+  - Вплив неможливо скасувати: смерть, невиліковна травма, оприлюднення приватних матеріалів, роки поза професією. Якщо незворотність не підтверджено — став A9001.002, хоч би скільки тривало. Приклад: кампанія проти рохінджа в М'янмі (2017).
+  - Оригінал: Impact has been assessed to have continued indefinitely, or to have altered the subject's circumstances permanently. Detail: This value records an impact which cannot be undone. The change is settled, and the subject, situation, or audience will not return to the state it held before the activity. Some outcomes are irreversible by their nature. A death, an injury which does not heal, or the publication of private material cannot be taken back, so the value follows from what the outcome is rather than from a forecast about what happens next. Others become irreversible through time. Years spent out of a profession and the income which went with them are not recoverable, whatever formal position is reached later. Assess against what has been lost rather than against what remains theoretically possible. Where the impact has not been confirmed to be irreversible, use A9001.002: Lasting Impact instead, however long the impact has run so far. An impact which has held for years and can still be undone is lasting rather than permanent. Example: From August 2017 Myanmar security forces conducted a campaign against the Rohingya in Rakhine State. They unlawfully killed thousands of Rohingya, including young children; raped and committed other sexual violence against Rohingya women and girls; tortured Rohingya men and boys in detention sites; and burned down hundreds of Rohingya villages. During this period more than 700,000 people fled to Bangladesh. Amnesty International's September 2022 report The Social Atrocity found that Meta's engagement-based algorithms proactively amplified content inciting violence and discrimination against the Rohingya in the years before the violence, and recorded that in mid-2014 the company had one Burmese-speaking content moderator, based in Dublin, for 1.2 million users in Myanmar. As the ninth anniversary of the exodus approached, around 1.2 million Rohingya refugees were living in Bangladesh in June 2026, most of them in camps in Cox's Bazar. This case demonstrates an impact which is irreversible on several counts. The deaths cannot be undone, and nearly nine years of displacement cannot be returned even if repatriation eventually proceeds. The permanency does not rest on predicting that return will never happen; it rests on the time already lost.
+
