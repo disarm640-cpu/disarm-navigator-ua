@@ -348,7 +348,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "User Asset"
   },
   {
    "type": "attack-pattern",
@@ -381,7 +382,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Account Asset"
   },
   {
    "type": "attack-pattern",
@@ -414,7 +416,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Admin Account Asset"
   },
   {
    "type": "attack-pattern",
@@ -447,7 +450,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Unauthenticated Account Asset"
   },
   {
    "type": "attack-pattern",
@@ -480,7 +484,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Community Asset"
   },
   {
    "type": "attack-pattern",
@@ -513,7 +518,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Online Community Group"
   },
   {
    "type": "attack-pattern",
@@ -546,7 +552,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Online Community Page"
   },
   {
    "type": "attack-pattern",
@@ -579,7 +586,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Chat Community Server"
   },
   {
    "type": "attack-pattern",
@@ -612,7 +620,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Chat Room"
   },
   {
    "type": "attack-pattern",
@@ -645,7 +654,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Chat Broadcast Group"
   },
   {
    "type": "attack-pattern",
@@ -678,7 +688,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Community Sub-Forum"
   },
   {
    "type": "attack-pattern",
@@ -711,7 +722,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Online Game Session"
   },
   {
    "type": "attack-pattern",
@@ -744,7 +756,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Community Hosting Platform"
   },
   {
    "type": "attack-pattern",
@@ -777,7 +790,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Social Media Platform"
   },
   {
    "type": "attack-pattern",
@@ -810,7 +824,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Chat Platform"
   },
   {
    "type": "attack-pattern",
@@ -843,7 +858,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Microblogging Platform"
   },
   {
    "type": "attack-pattern",
@@ -876,7 +892,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Legacy Online Forum Platform"
   },
   {
    "type": "attack-pattern",
@@ -909,7 +926,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Community Forum Platform"
   },
   {
    "type": "attack-pattern",
@@ -942,7 +960,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Image Board Platform"
   },
   {
    "type": "attack-pattern",
@@ -975,7 +994,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Question and Answer Platform"
   },
   {
    "type": "attack-pattern",
@@ -1008,7 +1028,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Online Game Platform"
   },
   {
    "type": "attack-pattern",
@@ -1041,7 +1062,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Dating Platform"
   },
   {
    "type": "attack-pattern",
@@ -1074,7 +1096,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Hosting Platform"
   },
   {
    "type": "attack-pattern",
@@ -1107,7 +1130,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Website Asset"
   },
   {
    "type": "attack-pattern",
@@ -1140,7 +1164,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Paste Platform"
   },
   {
    "type": "attack-pattern",
@@ -1173,7 +1198,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Video Platform"
   },
   {
    "type": "attack-pattern",
@@ -1206,7 +1232,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Audio Platform"
   },
   {
    "type": "attack-pattern",
@@ -1239,7 +1266,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Live Streaming Platform"
   },
   {
    "type": "attack-pattern",
@@ -1272,7 +1300,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Software Delivery Platform"
   },
   {
    "type": "attack-pattern",
@@ -1305,7 +1334,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "File Hosting Platform"
   },
   {
    "type": "attack-pattern",
@@ -1338,7 +1368,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Wiki Platform"
   },
   {
    "type": "attack-pattern",
@@ -1371,7 +1402,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Subscription Service Platform"
   },
   {
    "type": "attack-pattern",
@@ -1404,7 +1436,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Blog Asset"
   },
   {
    "type": "attack-pattern",
@@ -1437,7 +1470,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Digital Service Platform"
   },
   {
    "type": "attack-pattern",
@@ -1470,7 +1504,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Blog Hosting Service Platform"
   },
   {
    "type": "attack-pattern",
@@ -1503,7 +1538,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Website Hosting Service Platform"
   },
   {
    "type": "attack-pattern",
@@ -1536,7 +1572,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Email Service Platform"
   },
   {
    "type": "attack-pattern",
@@ -1569,7 +1606,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Link Shortening Service Platform"
   },
   {
    "type": "attack-pattern",
@@ -1602,7 +1640,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Online Advertising Platform"
   },
   {
    "type": "attack-pattern",
@@ -1635,7 +1674,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Search Engine Platform"
   },
   {
    "type": "attack-pattern",
@@ -1668,7 +1708,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "AI LLM Platform"
   },
   {
    "type": "attack-pattern",
@@ -1701,7 +1742,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "AI Media Platform"
   },
   {
    "type": "attack-pattern",
@@ -1734,7 +1776,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Financial Service Platform"
   },
   {
    "type": "attack-pattern",
@@ -1767,7 +1810,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Job Platform"
   },
   {
    "type": "attack-pattern",
@@ -1800,7 +1844,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Multiple Assets"
   },
   {
    "type": "attack-pattern",
@@ -1833,7 +1878,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset Configuration"
   },
   {
    "type": "attack-pattern",
@@ -1866,7 +1912,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Verified Asset"
   },
   {
    "type": "attack-pattern",
@@ -1899,7 +1946,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Lookalike Asset ID"
   },
   {
    "type": "attack-pattern",
@@ -1932,7 +1980,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Lookalike Domain"
   },
   {
    "type": "attack-pattern",
@@ -1965,7 +2014,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset Description"
   },
   {
    "type": "attack-pattern",
@@ -1998,7 +2048,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset Imagery"
   },
   {
    "type": "attack-pattern",
@@ -2031,7 +2082,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Copied Asset Imagery"
   },
   {
    "type": "attack-pattern",
@@ -2064,7 +2116,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Mimicked Asset Imagery"
   },
   {
    "type": "attack-pattern",
@@ -2097,7 +2150,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Animal Profile Picture"
   },
   {
    "type": "attack-pattern",
@@ -2130,7 +2184,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Scenery Profile Picture"
   },
   {
    "type": "attack-pattern",
@@ -2163,7 +2218,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Illustrated Character Profile Picture"
   },
   {
    "type": "attack-pattern",
@@ -2196,7 +2252,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Attractive Person Profile Picture"
   },
   {
    "type": "attack-pattern",
@@ -2229,7 +2286,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Capability"
   },
   {
    "type": "attack-pattern",
@@ -2262,7 +2320,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Payment Processing Capability"
   },
   {
    "type": "attack-pattern",
@@ -2295,7 +2354,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subscription Processing Capability"
   },
   {
    "type": "attack-pattern",
@@ -2328,7 +2388,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Email Service Capability"
   },
   {
    "type": "attack-pattern",
@@ -2361,7 +2422,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Encrypted Communication Capability"
   },
   {
    "type": "attack-pattern",
@@ -2394,7 +2456,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset Gating"
   },
   {
    "type": "attack-pattern",
@@ -2427,7 +2490,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Gated Asset"
   },
   {
    "type": "attack-pattern",
@@ -2460,7 +2524,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Invite Gated Asset"
   },
   {
    "type": "attack-pattern",
@@ -2493,7 +2558,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Approval Gated Asset"
   },
   {
    "type": "attack-pattern",
@@ -2526,7 +2592,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Geoblocked Asset"
   },
   {
    "type": "attack-pattern",
@@ -2559,7 +2626,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Paid Access Asset"
   },
   {
    "type": "attack-pattern",
@@ -2592,7 +2660,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subscription Access Asset"
   },
   {
    "type": "attack-pattern",
@@ -2625,7 +2694,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset Acquisition"
   },
   {
    "type": "attack-pattern",
@@ -2658,7 +2728,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Newly Created Asset"
   },
   {
    "type": "attack-pattern",
@@ -2691,7 +2762,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Pre-Existing Asset"
   },
   {
    "type": "attack-pattern",
@@ -2724,7 +2796,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset Activated after Period of Dormancy"
   },
   {
    "type": "attack-pattern",
@@ -2757,7 +2830,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Freely Created Asset"
   },
   {
    "type": "attack-pattern",
@@ -2790,7 +2864,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Paid Created Asset"
   },
   {
    "type": "attack-pattern",
@@ -2823,7 +2898,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Bulk Created Asset"
   },
   {
    "type": "attack-pattern",
@@ -2856,7 +2932,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Purchased Existing Asset"
   },
   {
    "type": "attack-pattern",
@@ -2889,7 +2966,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Rented Existing Asset"
   },
   {
    "type": "attack-pattern",
@@ -2922,7 +3000,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Compromised Existing Asset"
   },
   {
    "type": "attack-pattern",
@@ -2955,7 +3034,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset Positioning in Ecosystem"
   },
   {
    "type": "attack-pattern",
@@ -2988,7 +3068,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset is Following Asset"
   },
   {
    "type": "attack-pattern",
@@ -3021,7 +3102,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset is Connected with Asset"
   },
   {
    "type": "attack-pattern",
@@ -3054,7 +3136,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset is Part of Community"
   },
   {
    "type": "attack-pattern",
@@ -3087,7 +3170,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset Moderates Community"
   },
   {
    "type": "attack-pattern",
@@ -3120,7 +3204,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset Exists on Platform"
   },
   {
    "type": "attack-pattern",
@@ -3153,7 +3238,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Presented Identity"
   },
   {
    "type": "attack-pattern",
@@ -3186,7 +3272,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Anonymous Identity"
   },
   {
    "type": "attack-pattern",
@@ -3219,7 +3306,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Legitimate Identity"
   },
   {
    "type": "attack-pattern",
@@ -3252,7 +3340,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Nonexistent Identity"
   },
   {
    "type": "attack-pattern",
@@ -3285,7 +3374,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Impersonation of Another Identity"
   },
   {
    "type": "attack-pattern",
@@ -3318,7 +3408,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Parody of Another Identity"
   },
   {
    "type": "attack-pattern",
@@ -3351,7 +3442,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset's Existing Identity Maintained after Change of Operator"
   },
   {
    "type": "attack-pattern",
@@ -3384,7 +3476,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset Presents New Identity"
   },
   {
    "type": "attack-pattern",
@@ -3417,7 +3510,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Individual Role"
   },
   {
    "type": "attack-pattern",
@@ -3450,7 +3544,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Local Individual Role"
   },
   {
    "type": "attack-pattern",
@@ -3483,7 +3578,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Journalist Role"
   },
   {
    "type": "attack-pattern",
@@ -3516,7 +3612,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Activist Role"
   },
   {
    "type": "attack-pattern",
@@ -3549,7 +3646,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Hacktivist Role"
   },
   {
    "type": "attack-pattern",
@@ -3582,7 +3680,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Military Personnel Role"
   },
   {
    "type": "attack-pattern",
@@ -3615,7 +3714,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Recruiter Role"
   },
   {
    "type": "attack-pattern",
@@ -3648,7 +3748,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Researcher Role"
   },
   {
    "type": "attack-pattern",
@@ -3681,7 +3782,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Expert Role"
   },
   {
    "type": "attack-pattern",
@@ -3714,7 +3816,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Romantic Suitor Role"
   },
   {
    "type": "attack-pattern",
@@ -3747,7 +3850,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Party Official Role"
   },
   {
    "type": "attack-pattern",
@@ -3780,7 +3884,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Government Official Role"
   },
   {
    "type": "attack-pattern",
@@ -3813,7 +3918,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Law Enforcement Officer Role"
   },
   {
    "type": "attack-pattern",
@@ -3846,7 +3952,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Sex Worker Role"
   },
   {
    "type": "attack-pattern",
@@ -3879,7 +3986,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Student Role"
   },
   {
    "type": "attack-pattern",
@@ -3912,7 +4020,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "State Authority Role"
   },
   {
    "type": "attack-pattern",
@@ -3945,7 +4054,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Male Role"
   },
   {
    "type": "attack-pattern",
@@ -3978,7 +4088,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Female Role"
   },
   {
    "type": "attack-pattern",
@@ -4011,7 +4122,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Non-binary Role"
   },
   {
    "type": "attack-pattern",
@@ -4044,7 +4156,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Institutional Role"
   },
   {
    "type": "attack-pattern",
@@ -4077,7 +4190,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Local Institution Role"
   },
   {
    "type": "attack-pattern",
@@ -4110,7 +4224,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "News Outlet Role"
   },
   {
    "type": "attack-pattern",
@@ -4143,7 +4258,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Fact Checking Organisation Role"
   },
   {
    "type": "attack-pattern",
@@ -4176,7 +4292,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Think Tank Role"
   },
   {
    "type": "attack-pattern",
@@ -4209,7 +4326,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Business Role"
   },
   {
    "type": "attack-pattern",
@@ -4242,7 +4360,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Government Institution Role"
   },
   {
    "type": "attack-pattern",
@@ -4275,7 +4394,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "NGO Role"
   },
   {
    "type": "attack-pattern",
@@ -4308,7 +4428,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Social Cause Role"
   },
   {
    "type": "attack-pattern",
@@ -4341,7 +4462,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Adult Entertainment Outlet Role"
   },
   {
    "type": "attack-pattern",
@@ -4374,7 +4496,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Bank Role"
   },
   {
    "type": "attack-pattern",
@@ -4407,7 +4530,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "University Role"
   },
   {
    "type": "attack-pattern",
@@ -4440,7 +4564,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Role Validity"
   },
   {
    "type": "attack-pattern",
@@ -4473,7 +4598,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Identity Has Legitimate Claim to Role"
   },
   {
    "type": "attack-pattern",
@@ -4506,7 +4632,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Identity Does Not Have Legitimate Claim to Role"
   },
   {
    "type": "attack-pattern",
@@ -4539,7 +4666,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Relationship Type"
   },
   {
    "type": "attack-pattern",
@@ -4572,7 +4700,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Acquainted With"
   },
   {
    "type": "attack-pattern",
@@ -4605,7 +4734,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Related To"
   },
   {
    "type": "attack-pattern",
@@ -4638,7 +4768,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Employed By"
   },
   {
    "type": "attack-pattern",
@@ -4671,7 +4802,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Employer Of"
   },
   {
    "type": "attack-pattern",
@@ -4704,7 +4836,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Customer Of"
   },
   {
    "type": "attack-pattern",
@@ -4737,7 +4870,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Service Provider To"
   },
   {
    "type": "attack-pattern",
@@ -4770,7 +4904,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Relationship Validity"
   },
   {
    "type": "attack-pattern",
@@ -4803,7 +4938,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Relationship is Legitimate"
   },
   {
    "type": "attack-pattern",
@@ -4836,7 +4972,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Relationship is Not Legitimate"
   },
   {
    "type": "attack-pattern",
@@ -4869,7 +5006,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset Uses Automation"
   },
   {
    "type": "attack-pattern",
@@ -4902,7 +5040,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset Uses and Discloses Automation"
   },
   {
    "type": "attack-pattern",
@@ -4935,7 +5074,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset Uses Automation without Disclosure"
   },
   {
    "type": "attack-pattern",
@@ -4968,7 +5108,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Individual"
   },
   {
    "type": "attack-pattern",
@@ -5001,7 +5142,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Multiple Individuals"
   },
   {
    "type": "attack-pattern",
@@ -5034,7 +5176,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Institution"
   },
   {
    "type": "attack-pattern",
@@ -5067,7 +5210,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Multiple Institutions"
   },
   {
    "type": "attack-pattern",
@@ -5100,7 +5244,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Publish Online Publication"
   },
   {
    "type": "attack-pattern",
@@ -5133,7 +5278,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Publish"
   },
   {
    "type": "attack-pattern",
@@ -5166,7 +5312,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Send"
   },
   {
    "type": "attack-pattern",
@@ -5199,7 +5346,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Conduct"
   },
   {
    "type": "attack-pattern",
@@ -5232,7 +5380,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Upload"
   },
   {
    "type": "attack-pattern",
@@ -5265,7 +5414,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Comment"
   },
   {
    "type": "attack-pattern",
@@ -5298,7 +5448,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Submit"
   },
   {
    "type": "attack-pattern",
@@ -5331,7 +5482,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Amplify Online Publication"
   },
   {
    "type": "attack-pattern",
@@ -5364,7 +5516,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Repost"
   },
   {
    "type": "attack-pattern",
@@ -5397,7 +5550,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Emote React"
   },
   {
    "type": "attack-pattern",
@@ -5430,7 +5584,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Forward"
   },
   {
    "type": "attack-pattern",
@@ -5463,7 +5618,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Interact with Community or User"
   },
   {
    "type": "attack-pattern",
@@ -5496,7 +5652,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Request Connection with Asset"
   },
   {
    "type": "attack-pattern",
@@ -5529,7 +5686,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Connect with Asset"
   },
   {
    "type": "attack-pattern",
@@ -5562,7 +5720,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Follow Asset"
   },
   {
    "type": "attack-pattern",
@@ -5595,7 +5754,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Join Community"
   },
   {
    "type": "attack-pattern",
@@ -5628,7 +5788,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Add Asset to Community"
   },
   {
    "type": "attack-pattern",
@@ -5661,7 +5822,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Block Asset"
   },
   {
    "type": "attack-pattern",
@@ -5694,7 +5856,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Unfollow Asset"
   },
   {
    "type": "attack-pattern",
@@ -5727,7 +5890,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Leave Community"
   },
   {
    "type": "attack-pattern",
@@ -5760,7 +5924,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "End Connection with Asset"
   },
   {
    "type": "attack-pattern",
@@ -5793,7 +5958,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Obtain Material"
   },
   {
    "type": "attack-pattern",
@@ -5826,7 +5992,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Produce"
   },
   {
    "type": "attack-pattern",
@@ -5859,7 +6026,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Give Material"
   },
   {
    "type": "attack-pattern",
@@ -5892,7 +6060,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Obtain Asset"
   },
   {
    "type": "attack-pattern",
@@ -5925,7 +6094,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Manage Own Publication or Asset"
   },
   {
    "type": "attack-pattern",
@@ -5958,7 +6128,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Delete Own Publication"
   },
   {
    "type": "attack-pattern",
@@ -5991,7 +6162,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Edit Own Publication"
   },
   {
    "type": "attack-pattern",
@@ -6024,7 +6196,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Delete Own Asset"
   },
   {
    "type": "attack-pattern",
@@ -6057,7 +6230,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Curation Actions"
   },
   {
    "type": "attack-pattern",
@@ -6090,7 +6264,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Host"
   },
   {
    "type": "attack-pattern",
@@ -6123,7 +6298,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Promote"
   },
   {
    "type": "attack-pattern",
@@ -6156,7 +6332,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Deliver"
   },
   {
    "type": "attack-pattern",
@@ -6189,7 +6366,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Prompting Action"
   },
   {
    "type": "attack-pattern",
@@ -6222,7 +6400,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Suggest Action"
   },
   {
    "type": "attack-pattern",
@@ -6255,7 +6434,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Enable Action"
   },
   {
    "type": "attack-pattern",
@@ -6288,7 +6468,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Takes Moderation Action"
   },
   {
    "type": "attack-pattern",
@@ -6321,7 +6502,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Suppresses Algorithmic Reach"
   },
   {
    "type": "attack-pattern",
@@ -6354,7 +6536,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Suppresses Search Results"
   },
   {
    "type": "attack-pattern",
@@ -6387,7 +6570,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Removes Publication from Platform"
   },
   {
    "type": "attack-pattern",
@@ -6420,7 +6604,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Applies Disclaimer"
   },
   {
    "type": "attack-pattern",
@@ -6453,7 +6638,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Suspends Asset"
   },
   {
    "type": "attack-pattern",
@@ -6486,7 +6672,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Failure to Take Action"
   },
   {
    "type": "attack-pattern",
@@ -6519,7 +6706,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Fails to Address Asset with Repeat Infringements"
   },
   {
    "type": "attack-pattern",
@@ -6552,7 +6740,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Fails to Reverse Erroneous Moderation Action"
   },
   {
    "type": "attack-pattern",
@@ -6585,7 +6774,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Fails to Act on Report in Timely Manner"
   },
   {
    "type": "attack-pattern",
@@ -6618,7 +6808,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Denies Infringement is Infringing"
   },
   {
    "type": "attack-pattern",
@@ -6651,7 +6842,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Issue with Platform Moderation Action"
   },
   {
    "type": "attack-pattern",
@@ -6684,7 +6876,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Fails to Provide Clear Reason for Moderation Decision"
   },
   {
    "type": "attack-pattern",
@@ -6717,7 +6910,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Fails to Adequately Communicate Moderation Decision"
   },
   {
    "type": "attack-pattern",
@@ -6750,7 +6944,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Fails to Disclose Use of Automation in Moderation Decision"
   },
   {
    "type": "attack-pattern",
@@ -6783,7 +6978,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Fails to Provide Method to Challenge Moderation Decision"
   },
   {
    "type": "attack-pattern",
@@ -6816,7 +7012,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Fails to Meet Legal Standards for Method to Challenge Moderation Decision"
   },
   {
    "type": "attack-pattern",
@@ -6849,7 +7046,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Physical Harm"
   },
   {
    "type": "attack-pattern",
@@ -6882,7 +7080,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Conduct Physical Violence"
   },
   {
    "type": "attack-pattern",
@@ -6915,7 +7114,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Conduct Physical Sexual Violence"
   },
   {
    "type": "attack-pattern",
@@ -6948,7 +7148,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Attempt Suicide"
   },
   {
    "type": "attack-pattern",
@@ -6981,7 +7182,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Conduct Self-Injury"
   },
   {
    "type": "attack-pattern",
@@ -7014,7 +7216,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Engage in Disordered Eating"
   },
   {
    "type": "attack-pattern",
@@ -7047,7 +7250,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Physically Interact"
   },
   {
    "type": "attack-pattern",
@@ -7080,7 +7284,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Physically Detain"
   },
   {
    "type": "attack-pattern",
@@ -7113,7 +7318,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Physically Surveil"
   },
   {
    "type": "attack-pattern",
@@ -7146,7 +7352,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Physically Abduct"
   },
   {
    "type": "attack-pattern",
@@ -7179,7 +7386,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Attend Location"
   },
   {
    "type": "attack-pattern",
@@ -7212,7 +7420,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Visit"
   },
   {
    "type": "attack-pattern",
@@ -7245,7 +7454,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Physically Protest"
   },
   {
    "type": "attack-pattern",
@@ -7278,7 +7488,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Financial Action"
   },
   {
    "type": "attack-pattern",
@@ -7311,7 +7522,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Fund"
   },
   {
    "type": "attack-pattern",
@@ -7344,7 +7556,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Health Action"
   },
   {
    "type": "attack-pattern",
@@ -7377,7 +7590,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Use Treatment Outside Clinical Guidance"
   },
   {
    "type": "attack-pattern",
@@ -7410,7 +7624,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Decline Medical Treatment"
   },
   {
    "type": "attack-pattern",
@@ -7443,7 +7658,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Repeated Action"
   },
   {
    "type": "attack-pattern",
@@ -7476,7 +7692,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Lack of Action"
   },
   {
    "type": "attack-pattern",
@@ -7509,7 +7726,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Cease Ongoing Action"
   },
   {
    "type": "attack-pattern",
@@ -7542,7 +7760,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Not Taking Action"
   },
   {
    "type": "attack-pattern",
@@ -7575,7 +7794,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Action Legality"
   },
   {
    "type": "attack-pattern",
@@ -7608,7 +7828,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Action Illegal in Actor's Jurisdiction"
   },
   {
    "type": "attack-pattern",
@@ -7641,7 +7862,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Action Illegal in Technical Infrastructure's Jurisdiction"
   },
   {
    "type": "attack-pattern",
@@ -7674,7 +7896,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Action Illegal in Subject's Jurisdiction"
   },
   {
    "type": "attack-pattern",
@@ -7707,7 +7930,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Publication Type"
   },
   {
    "type": "attack-pattern",
@@ -7740,7 +7964,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Post"
   },
   {
    "type": "attack-pattern",
@@ -7773,7 +7998,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Message"
   },
   {
    "type": "attack-pattern",
@@ -7806,7 +8032,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Email"
   },
   {
    "type": "attack-pattern",
@@ -7839,7 +8066,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Call"
   },
   {
    "type": "attack-pattern",
@@ -7872,7 +8100,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Stream"
   },
   {
    "type": "attack-pattern",
@@ -7905,7 +8134,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "File"
   },
   {
    "type": "attack-pattern",
@@ -7938,7 +8168,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Report of Infraction"
   },
   {
    "type": "attack-pattern",
@@ -7971,7 +8202,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Search"
   },
   {
    "type": "attack-pattern",
@@ -8004,7 +8236,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Search Results"
   },
   {
    "type": "attack-pattern",
@@ -8037,7 +8270,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Advertisement"
   },
   {
    "type": "attack-pattern",
@@ -8070,7 +8304,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Format"
   },
   {
    "type": "attack-pattern",
@@ -8103,7 +8338,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Text Content"
   },
   {
    "type": "attack-pattern",
@@ -8136,7 +8372,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Templated Text"
   },
   {
    "type": "attack-pattern",
@@ -8169,7 +8406,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Image Content"
   },
   {
    "type": "attack-pattern",
@@ -8202,7 +8440,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Evidence Collage"
   },
   {
    "type": "attack-pattern",
@@ -8235,7 +8474,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Text Presented in Image Format"
   },
   {
    "type": "attack-pattern",
@@ -8268,7 +8508,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Video Content"
   },
   {
    "type": "attack-pattern",
@@ -8301,7 +8542,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Vertical Video"
   },
   {
    "type": "attack-pattern",
@@ -8334,7 +8576,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Horizontal Video"
   },
   {
    "type": "attack-pattern",
@@ -8367,7 +8610,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Subtitled Speech"
   },
   {
    "type": "attack-pattern",
@@ -8400,7 +8644,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Audio Content"
   },
   {
    "type": "attack-pattern",
@@ -8433,7 +8678,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Music"
   },
   {
    "type": "attack-pattern",
@@ -8466,7 +8712,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Style"
   },
   {
    "type": "attack-pattern",
@@ -8499,7 +8746,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "News Report"
   },
   {
    "type": "attack-pattern",
@@ -8532,7 +8780,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Opinion Piece"
   },
   {
    "type": "attack-pattern",
@@ -8565,7 +8814,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Academic Research Report"
   },
   {
    "type": "attack-pattern",
@@ -8598,7 +8848,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Fact Check"
   },
   {
    "type": "attack-pattern",
@@ -8631,7 +8882,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Impersonated Content"
   },
   {
    "type": "attack-pattern",
@@ -8664,7 +8916,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Document"
   },
   {
    "type": "attack-pattern",
@@ -8697,7 +8950,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Book"
   },
   {
    "type": "attack-pattern",
@@ -8730,7 +8984,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Podcast Episode"
   },
   {
    "type": "attack-pattern",
@@ -8763,7 +9018,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Job Posting"
   },
   {
    "type": "attack-pattern",
@@ -8796,7 +9052,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Secret Recording"
   },
   {
    "type": "attack-pattern",
@@ -8829,7 +9086,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Screen Capture"
   },
   {
    "type": "attack-pattern",
@@ -8862,7 +9120,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Meme"
   },
   {
    "type": "attack-pattern",
@@ -8895,7 +9154,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Stock Content"
   },
   {
    "type": "attack-pattern",
@@ -8928,7 +9188,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Language Details"
   },
   {
    "type": "attack-pattern",
@@ -8961,7 +9222,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Translated Content"
   },
   {
    "type": "attack-pattern",
@@ -8994,7 +9256,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Non-Native Language Error"
   },
   {
    "type": "attack-pattern",
@@ -9027,7 +9290,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Coded Terminology"
   },
   {
    "type": "attack-pattern",
@@ -9060,7 +9324,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Machine Translated Content"
   },
   {
    "type": "attack-pattern",
@@ -9093,7 +9358,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Demonstrably False Content"
   },
   {
    "type": "attack-pattern",
@@ -9126,7 +9392,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Statement Incorrectly Presented as Made by Individual or Institution"
   },
   {
    "type": "attack-pattern",
@@ -9159,7 +9426,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Falsified Depiction of Content Amplification"
   },
   {
    "type": "attack-pattern",
@@ -9192,7 +9460,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Falsified Graffiti or Signage"
   },
   {
    "type": "attack-pattern",
@@ -9225,7 +9494,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Imagery Depicting Individual Edited to Introduce Sexual Material"
   },
   {
    "type": "attack-pattern",
@@ -9258,7 +9528,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Claim to Nonexistent Physical Address"
   },
   {
    "type": "attack-pattern",
@@ -9291,7 +9562,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Incorrect Claim to Real Physical Address"
   },
   {
    "type": "attack-pattern",
@@ -9324,7 +9596,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Mislabeled Publication"
   },
   {
    "type": "attack-pattern",
@@ -9357,7 +9630,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Action Incorrectly Presented as Taken by Individual or Institution"
   },
   {
    "type": "attack-pattern",
@@ -9390,7 +9664,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Relationship to Platform Policy"
   },
   {
    "type": "attack-pattern",
@@ -9423,7 +9698,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Goes Against Platform Policy"
   },
   {
    "type": "attack-pattern",
@@ -9456,7 +9732,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Within Platform Policy"
   },
   {
    "type": "attack-pattern",
@@ -9489,7 +9766,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Use of Tagging Feature"
   },
   {
    "type": "attack-pattern",
@@ -9522,7 +9800,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Geolocation"
   },
   {
    "type": "attack-pattern",
@@ -9555,7 +9834,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Hashtag"
   },
   {
    "type": "attack-pattern",
@@ -9588,7 +9868,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Publication Access Settings"
   },
   {
    "type": "attack-pattern",
@@ -9621,7 +9902,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Number of Times Publication can be Viewed Limited per User"
   },
   {
    "type": "attack-pattern",
@@ -9654,7 +9936,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Access to Publication Automatically Removed after Specified Time Expires"
   },
   {
    "type": "attack-pattern",
@@ -9687,7 +9970,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Ability to View Publication Restricted to Specified Audience within Platform"
   },
   {
    "type": "attack-pattern",
@@ -9720,7 +10004,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Ability to Comment on Publication Restricted to Specified Audience within Platform"
   },
   {
    "type": "attack-pattern",
@@ -9753,7 +10038,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Ability to Comment on Publication Disabled for All Users within Platform"
   },
   {
    "type": "attack-pattern",
@@ -9786,7 +10072,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "AI-Generated Content"
   },
   {
    "type": "attack-pattern",
@@ -9819,7 +10106,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Deepfake Impersonation"
   },
   {
    "type": "attack-pattern",
@@ -9852,7 +10140,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Sexual Deepfake Impersonation"
   },
   {
    "type": "attack-pattern",
@@ -9885,7 +10174,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "AI-Nudified Imagery"
   },
   {
    "type": "attack-pattern",
@@ -9918,7 +10208,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Private Materials"
   },
   {
    "type": "attack-pattern",
@@ -9951,7 +10242,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Personally Identifiable Information"
   },
   {
    "type": "attack-pattern",
@@ -9984,7 +10276,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Private Intimate Imagery"
   },
   {
    "type": "attack-pattern",
@@ -10017,7 +10310,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Internal Communications"
   },
   {
    "type": "attack-pattern",
@@ -10050,7 +10344,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Internal Document"
   },
   {
    "type": "attack-pattern",
@@ -10083,7 +10378,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Internal Contacts List"
   },
   {
    "type": "attack-pattern",
@@ -10116,7 +10412,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Asset Login Credentials"
   },
   {
    "type": "attack-pattern",
@@ -10149,7 +10446,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Constitutes Leak of Private Material"
   },
   {
    "type": "attack-pattern",
@@ -10182,7 +10480,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Edited Content"
   },
   {
    "type": "attack-pattern",
@@ -10215,7 +10514,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Clipped Content"
   },
   {
    "type": "attack-pattern",
@@ -10248,7 +10548,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Cropped Content"
   },
   {
    "type": "attack-pattern",
@@ -10281,7 +10582,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Playback Speed Altered"
   },
   {
    "type": "attack-pattern",
@@ -10314,7 +10616,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Source Removed from Content"
   },
   {
    "type": "attack-pattern",
@@ -10347,7 +10650,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "AI-Edited Content"
   },
   {
    "type": "attack-pattern",
@@ -10380,7 +10684,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Verifiability"
   },
   {
    "type": "attack-pattern",
@@ -10413,7 +10718,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Information is Verified"
   },
   {
    "type": "attack-pattern",
@@ -10446,7 +10752,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Information is False"
   },
   {
    "type": "attack-pattern",
@@ -10479,7 +10786,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Information is Unverifiable"
   },
   {
    "type": "attack-pattern",
@@ -10512,7 +10820,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Information is Misleading"
   },
   {
    "type": "attack-pattern",
@@ -10545,7 +10854,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Produced as Satire"
   },
   {
    "type": "attack-pattern",
@@ -10578,7 +10888,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Previously Fact Checked"
   },
   {
    "type": "attack-pattern",
@@ -10611,7 +10922,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Claim Previously Fact Checked"
   },
   {
    "type": "attack-pattern",
@@ -10644,7 +10956,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Reframe Context"
   },
   {
    "type": "attack-pattern",
@@ -10677,7 +10990,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Incorrect Subtitled Speech Reframes Context"
   },
   {
    "type": "attack-pattern",
@@ -10710,7 +11024,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Edits Made to News Report which Reframe Context"
   },
   {
    "type": "attack-pattern",
@@ -10743,7 +11058,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Historic Content Incorrectly Presented as Current"
   },
   {
    "type": "attack-pattern",
@@ -10776,7 +11092,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Incorrectly Presented as Depicting Another Location"
   },
   {
    "type": "attack-pattern",
@@ -10809,7 +11126,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Video Game Content Incorrectly Presented as Depicting Reality"
   },
   {
    "type": "attack-pattern",
@@ -10842,7 +11160,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "AI-Generated Content Incorrectly Presented as Depicting Reality"
   },
   {
    "type": "attack-pattern",
@@ -10875,7 +11194,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Context Reframed by Edits to Media"
   },
   {
    "type": "attack-pattern",
@@ -10908,7 +11228,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Statement Reframed by Removal from Context"
   },
   {
    "type": "attack-pattern",
@@ -10941,7 +11262,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Entertainment Media Content Incorrectly Presented as Depicting Reality"
   },
   {
    "type": "attack-pattern",
@@ -10974,7 +11296,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Originally Produced as Satire Presented as Not Satire"
   },
   {
    "type": "attack-pattern",
@@ -11007,7 +11330,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Issues with Cited Academic Research"
   },
   {
    "type": "attack-pattern",
@@ -11040,7 +11364,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Cites Nonexistent Academic Research"
   },
   {
    "type": "attack-pattern",
@@ -11073,7 +11398,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Misrepresents Findings of Cited Academic Research"
   },
   {
    "type": "attack-pattern",
@@ -11106,7 +11432,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Cites Retracted Academic Research"
   },
   {
    "type": "attack-pattern",
@@ -11139,7 +11466,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Cites Academic Research not Peer Reviewed"
   },
   {
    "type": "attack-pattern",
@@ -11172,7 +11500,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Issues with Presented Statistical Evidence"
   },
   {
    "type": "attack-pattern",
@@ -11205,7 +11534,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Presents Fabricated Statistics as Genuine Data"
   },
   {
    "type": "attack-pattern",
@@ -11238,7 +11568,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Uses Selective Statistics to Support Claim"
   },
   {
    "type": "attack-pattern",
@@ -11271,7 +11602,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Uses Misinterpreted Statistics to Support Claim"
   },
   {
    "type": "attack-pattern",
@@ -11304,7 +11636,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Uses Misleading Data Visualisation"
   },
   {
    "type": "attack-pattern",
@@ -11337,7 +11670,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Issue with Content's Headline"
   },
   {
    "type": "attack-pattern",
@@ -11370,7 +11704,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Constitutes Clickbait"
   },
   {
    "type": "attack-pattern",
@@ -11403,7 +11738,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Rhetorical Device"
   },
   {
    "type": "attack-pattern",
@@ -11436,7 +11772,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Ties In to Current Events"
   },
   {
    "type": "attack-pattern",
@@ -11469,7 +11806,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Uses False Cause"
   },
   {
    "type": "attack-pattern",
@@ -11502,7 +11840,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Uses Whataboutism"
   },
   {
    "type": "attack-pattern",
@@ -11535,7 +11874,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Uses Cherry Picking"
   },
   {
    "type": "attack-pattern",
@@ -11568,7 +11908,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Uses Anecdote"
   },
   {
    "type": "attack-pattern",
@@ -11601,7 +11942,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Uses Strawman"
   },
   {
    "type": "attack-pattern",
@@ -11634,7 +11976,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Uses Leading Question"
   },
   {
    "type": "attack-pattern",
@@ -11667,7 +12010,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Uses Appeal to Emotion"
   },
   {
    "type": "attack-pattern",
@@ -11700,7 +12044,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Uses Exaggeration"
   },
   {
    "type": "attack-pattern",
@@ -11733,7 +12078,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Sourcing Details"
   },
   {
    "type": "attack-pattern",
@@ -11766,7 +12112,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Incorrect Content Source Presented"
   },
   {
    "type": "attack-pattern",
@@ -11799,7 +12146,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Presented as Produced by Third Party"
   },
   {
    "type": "attack-pattern",
@@ -11832,7 +12180,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Presented as Produced by Actor"
   },
   {
    "type": "attack-pattern",
@@ -11865,7 +12214,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Source Embedded in Media"
   },
   {
    "type": "attack-pattern",
@@ -11898,7 +12248,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Anonymised Content"
   },
   {
    "type": "attack-pattern",
@@ -11931,7 +12282,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Algorithmic Optimisation"
   },
   {
    "type": "attack-pattern",
@@ -11964,7 +12316,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Platform Recommendation Algorithm Optimised Content"
   },
   {
    "type": "attack-pattern",
@@ -11997,7 +12350,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Search Engine Optimised Content"
   },
   {
    "type": "attack-pattern",
@@ -12030,7 +12384,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Contains Link"
   },
   {
    "type": "attack-pattern",
@@ -12063,7 +12418,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Contains Disguised Link"
   },
   {
    "type": "attack-pattern",
@@ -12096,7 +12452,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Contains Shortened Link"
   },
   {
    "type": "attack-pattern",
@@ -12129,7 +12486,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Contains QR Code Link"
   },
   {
    "type": "attack-pattern",
@@ -12162,7 +12520,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Contains Embedded Link"
   },
   {
    "type": "attack-pattern",
@@ -12195,7 +12554,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Action"
   },
   {
    "type": "attack-pattern",
@@ -12228,7 +12588,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Threatens Action"
   },
   {
    "type": "attack-pattern",
@@ -12261,7 +12622,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Encourages Action"
   },
   {
    "type": "attack-pattern",
@@ -12294,7 +12656,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Contains Instructions for Action"
   },
   {
    "type": "attack-pattern",
@@ -12327,7 +12690,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Solicits Action"
   },
   {
    "type": "attack-pattern",
@@ -12360,7 +12724,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Depicts Physical Harm"
   },
   {
    "type": "attack-pattern",
@@ -12393,7 +12758,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Solicits Secrecy"
   },
   {
    "type": "attack-pattern",
@@ -12426,7 +12792,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Solicits Information"
   },
   {
    "type": "attack-pattern",
@@ -12459,7 +12826,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Describes Activity"
   },
   {
    "type": "attack-pattern",
@@ -12492,7 +12860,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Explicit Content Action"
   },
   {
    "type": "attack-pattern",
@@ -12525,7 +12894,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Implicit Content Action"
   },
   {
    "type": "attack-pattern",
@@ -12558,7 +12928,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Harmful Content"
   },
   {
    "type": "attack-pattern",
@@ -12591,7 +12962,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Constitutes Unsolicited Sexual Imagery"
   },
   {
    "type": "attack-pattern",
@@ -12624,7 +12996,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Constitutes Unsolicited Request for Sexual Imagery"
   },
   {
    "type": "attack-pattern",
@@ -12657,7 +13030,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Constitutes Voyeuristic Content"
   },
   {
    "type": "attack-pattern",
@@ -12690,7 +13064,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Constitutes CSAM"
   },
   {
    "type": "attack-pattern",
@@ -12723,7 +13098,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Constitutes Sextortion"
   },
   {
    "type": "attack-pattern",
@@ -12756,7 +13132,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Constitutes Abusive Content"
   },
   {
    "type": "attack-pattern",
@@ -12789,7 +13166,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Constitutes Discriminatory Content"
   },
   {
    "type": "attack-pattern",
@@ -12822,7 +13200,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Content Constitutes Intersectional Discriminatory Content"
   },
   {
    "type": "attack-pattern",
@@ -12855,7 +13234,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "In-Person Interaction"
   },
   {
    "type": "attack-pattern",
@@ -12888,7 +13268,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Discussion"
   },
   {
    "type": "attack-pattern",
@@ -12921,7 +13302,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Related to Subject"
   },
   {
    "type": "attack-pattern",
@@ -12954,7 +13336,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Frames Subject as Aligned with Outgroup"
   },
   {
    "type": "attack-pattern",
@@ -12987,7 +13370,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Frames Subject as taking Taboo Action"
   },
   {
    "type": "attack-pattern",
@@ -13020,7 +13404,8 @@
     "Linux",
     "Mac"
    ],
-   "x_mitre_version": "2.1"
+   "x_mitre_version": "2.1",
+   "x_disarm_name_en": "Narrative Frames Subject as Irrational on Given Issue"
   },
   {
    "type": "relationship",
