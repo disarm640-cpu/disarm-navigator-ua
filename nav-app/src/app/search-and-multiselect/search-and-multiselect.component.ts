@@ -70,17 +70,17 @@ export class SearchAndMultiselectComponent implements OnInit {
 
     public fields = [
         {
-            label: 'Name',
+            label: 'Назва',
             field: 'name',
             enabled: true,
         },
         {
-            label: 'ATT&CK ID',
+            label: 'ID',
             field: 'attackID',
             enabled: true,
         },
         {
-            label: 'Description',
+            label: 'Опис',
             field: 'description',
             enabled: true,
         },
@@ -128,7 +128,7 @@ export class SearchAndMultiselectComponent implements OnInit {
         // backwards compatibility for old data sources
         if (this.domain.supportsLegacyDataSources) {
             this.fields.push({
-                label: 'Data Sources',
+                label: 'Джерела даних',
                 field: 'datasources',
                 enabled: true,
             });
@@ -256,30 +256,30 @@ export class SearchAndMultiselectComponent implements OnInit {
     public getStixData(): void {
         this.stixTypes = [
             {
-                label: 'threat groups',
+                label: 'групи загроз',
                 objects: this.filterAndSort(this.domain.groups, this._query),
             },
             {
-                label: 'software',
+                label: 'програми',
                 objects: this.filterAndSort(this.domain.software, this._query),
             },
             {
-                label: 'mitigations',
+                label: 'контрзаходи',
                 objects: this.filterAndSort(this.domain.mitigations, this._query),
             },
             {
-                label: 'campaigns',
+                label: 'кампанії',
                 objects: this.filterAndSort(this.domain.campaigns, this._query),
             },
             {
-                label: 'assets',
+                label: 'активи',
                 objects: this.filterAndSort(this.domain.assets, this._query),
             },
         ];
 
         if (this.domain.detectionStrategies.length) {
             this.stixTypes.push({
-                label: 'detection strategies',
+                label: 'стратегії виявлення',
                 objects: this.filterAndSort(this.domain.detectionStrategies, this._query),
             });
         }

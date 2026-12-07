@@ -2,7 +2,7 @@
     <div class="controlsContainer">
         <ul class="control-sections">
             <li class="iewarning" *ngIf="isIE">
-                Warning: this interface is not fully compatible with your browser. For best results please switch to Edge, Chrome, or Firefox.
+                Увага: цей інтерфейс не повністю сумісний з вашим браузером. Для кращого результату відкрийте його в Edge, Chrome чи Firefox.
             </li>
             <li>
                 <div class="control-row-item noselect">
@@ -11,7 +11,7 @@
                         class="control-row-button"
                         (click)="themeEnum = (themeEnum + 1) % 2; config.theme = ['light', 'dark'][themeEnum]; buildSVG()"
                         matTooltipPosition="below"
-                        matTooltip="theme">
+                        matTooltip="тема">
                         <span *ngIf="config.theme === 'light'" class="material-icons">nightlight_round</span>
                         <span *ngIf="config.theme === 'dark'" class="material-icons">wb_sunny</span>
                     </div>
@@ -24,7 +24,7 @@
                         class="control-row-button"
                         (click)="unitEnum = (unitEnum + 1) % 3; config.unit = ['in', 'cm', 'px'][unitEnum]; buildSVG()"
                         matTooltipPosition="below"
-                        matTooltip="toggle measurement unit">
+                        matTooltip="змінити одиниці виміру">
                         <svg fill="currentColor" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
                             <text x="4px" y="50%" dominant-baseline="middle" style="font-size: 14px; font-weight: bold; font-family: monospace">
                                 {{ config.unit }}
@@ -39,36 +39,36 @@
                         class="control-row-button dropdown noselect"
                         (click)="currentDropdown = currentDropdown !== 'imgsize' ? 'imgsize' : null"
                         matTooltipPosition="below"
-                        matTooltip="image size">
+                        matTooltip="розмір зображення">
                         <span class="material-icons">photo_size_select_large</span>
                     </div>
                     <div class="dropdown-container size left" *ngIf="currentDropdown === 'imgsize'">
                         <ul>
                             <li>
                                 <mat-form-field>
-                                    <mat-label>orientation</mat-label>
+                                    <mat-label>орієнтація</mat-label>
                                     <mat-select [(ngModel)]="config.orientation" (selectionChange)="buildSVG()">
-                                        <mat-option value="portrait">Portrait</mat-option>
-                                        <mat-option value="landscape">Landscape</mat-option>
+                                        <mat-option value="portrait">Книжкова</mat-option>
+                                        <mat-option value="landscape">Альбомна</mat-option>
                                     </mat-select>
                                 </mat-form-field>
                             </li>
                             <li>
                                 <mat-form-field>
-                                    <mat-label>size</mat-label>
+                                    <mat-label>розмір</mat-label>
                                     <mat-select matSelect [(ngModel)]="config.size" (selectionChange)="buildSVG()">
-                                        <mat-option value="custom">Custom</mat-option>
+                                        <mat-option value="custom">Свій</mat-option>
                                         <mat-option value="letter">US Letter: 8.5x11</mat-option>
                                         <mat-option value="legal">US Legal: 8.5x14</mat-option>
-                                        <mat-option value="small">Small: 11x17</mat-option>
-                                        <mat-option value="medium">Medium: 18x24</mat-option>
-                                        <mat-option value="large">Large 24x36</mat-option>
+                                        <mat-option value="small">Малий: 11x17</mat-option>
+                                        <mat-option value="medium">Середній: 18x24</mat-option>
+                                        <mat-option value="large">Великий: 24x36</mat-option>
                                     </mat-select>
                                 </mat-form-field>
                             </li>
                             <li>
                                 <mat-form-field>
-                                    <mat-label>width</mat-label>
+                                    <mat-label>ширина</mat-label>
                                     <input
                                         matInput
                                         class="has-suffix"
@@ -82,7 +82,7 @@
                             </li>
                             <li>
                                 <mat-form-field>
-                                    <mat-label>height</mat-label>
+                                    <mat-label>висота</mat-label>
                                     <input
                                         matInput
                                         class="has-suffix"
@@ -96,7 +96,7 @@
                             </li>
                             <li>
                                 <mat-form-field>
-                                    <mat-label>header height</mat-label>
+                                    <mat-label>висота заголовка</mat-label>
                                     <input
                                         matInput
                                         class="has-suffix"
@@ -117,14 +117,14 @@
                         class="control-row-button dropdown noselect"
                         (click)="currentDropdown = currentDropdown !== 'font' ? 'font' : null"
                         matTooltipPosition="below"
-                        matTooltip="text">
+                        matTooltip="текст">
                         <span class="material-icons">format_size</span>
                     </div>
                     <div class="dropdown-container font left" *ngIf="currentDropdown === 'font'">
                         <ul>
                             <li>
                                 <mat-form-field>
-                                    <mat-label>font</mat-label>
+                                    <mat-label>шрифт</mat-label>
                                     <mat-select [(ngModel)]="config.font" (selectionChange)="buildSVG()">
                                         <mat-option value="serif">serif</mat-option>
                                         <mat-option value="sans-serif">sans-serif</mat-option>
@@ -134,7 +134,7 @@
                             </li>
                             <li>
                                 <mat-form-field class="hide-subscript">
-                                    <mat-label>font size</mat-label>
+                                    <mat-label>розмір шрифту</mat-label>
                                     <input
                                         matInput
                                         class="has-suffix"
@@ -146,7 +146,7 @@
                                 </mat-form-field>
                                 <div class="warning" *ngIf="!config.autofitText && config.fontSize > config.maxTextSize">
                                     <span class="material-icons" alt="warning" style="padding-right: 5px">warning</span>
-                                    <label class="warning-label" style="font-size: 12px">cell text is overflowing</label>
+                                    <label class="warning-label" style="font-size: 12px">текст не вміщається в клітинку</label>
                                 </div>
                             </li>
                             <li>
@@ -156,7 +156,7 @@
                                     class="checkbox-custom"
                                     [(ngModel)]="config.autofitText"
                                     (change)="buildSVG()" />
-                                <label [for]="uid + 'autofit'" class="checkbox-custom-label noselect">auto-fit font size</label>
+                                <label [for]="uid + 'autofit'" class="checkbox-custom-label noselect">підібрати розмір шрифту</label>
                             </li>
                         </ul>
                     </div>
@@ -166,7 +166,7 @@
                         class="control-row-button dropdown noselect"
                         (click)="showLegendContainer ? (currentDropdown = currentDropdown !== 'legend' ? 'legend' : null) : null"
                         matTooltipPosition="below"
-                        matTooltip="legend"
+                        matTooltip="легенда"
                         [style.color]="showLegendContainer ? 'inherit' : '#aaaaaa'">
                         <span class="material-icons">view_list</span>
                     </div>
@@ -179,11 +179,11 @@
                                     class="checkbox-custom"
                                     [(ngModel)]="config.legendDocked"
                                     (change)="buildSVG()" />
-                                <label [for]="uid + 'legendDockedCheckbox'" class="checkbox-custom-label noselect">dock legend in header</label>
+                                <label [for]="uid + 'legendDockedCheckbox'" class="checkbox-custom-label noselect">легенда в заголовку</label>
                             </li>
                             <li>
                                 <mat-form-field>
-                                    <mat-label>legend X position</mat-label>
+                                    <mat-label>легенда: позиція X</mat-label>
                                     <input
                                         matInput
                                         class="has-suffix"
@@ -197,7 +197,7 @@
                             </li>
                             <li>
                                 <mat-form-field>
-                                    <mat-label>legend Y position</mat-label>
+                                    <mat-label>легенда: позиція Y</mat-label>
                                     <input
                                         matInput
                                         class="has-suffix"
@@ -211,7 +211,7 @@
                             </li>
                             <li>
                                 <mat-form-field>
-                                    <mat-label>legend width</mat-label>
+                                    <mat-label>легенда: ширина</mat-label>
                                     <input
                                         matInput
                                         class="has-suffix"
@@ -225,7 +225,7 @@
                             </li>
                             <li>
                                 <mat-form-field>
-                                    <mat-label>legend height</mat-label>
+                                    <mat-label>легенда: висота</mat-label>
                                     <input
                                         matInput
                                         class="has-suffix"
@@ -245,7 +245,7 @@
                         class="control-row-button dropdown noselect"
                         (click)="currentDropdown = currentDropdown !== 'visibility' ? 'visibility' : null"
                         matTooltipPosition="below"
-                        matTooltip="display settings">
+                        matTooltip="що показувати">
                         <span class="material-icons">visibility</span>
                     </div>
                     <div class="dropdown-container visibility left" *ngIf="currentDropdown === 'visibility'">
@@ -257,7 +257,7 @@
                                     class="checkbox-custom"
                                     [(ngModel)]="config.showHeader"
                                     (change)="buildSVG()" />
-                                <label [for]="uid + 'checkboxheader'" class="checkbox-custom-label noselect">show header</label>
+                                <label [for]="uid + 'checkboxheader'" class="checkbox-custom-label noselect">показати заголовок</label>
                             </li>
                             <li>
                                 <input
@@ -271,7 +271,7 @@
                                     [for]="uid + 'checkboxAbout'"
                                     class="checkbox-custom-label noselect"
                                     [class.disabled]="(!hasName && !hasDescription) || !config.showHeader">
-                                    show about
+                                    показати опис шару
                                 </label>
                             </li>
                             <li>
@@ -286,7 +286,7 @@
                                     [for]="uid + 'checkboxDomain'"
                                     class="checkbox-custom-label noselect"
                                     [class.disabled]="!hasDomain || !config.showHeader">
-                                    show domain
+                                    показати фреймворк
                                 </label>
                             </li>
                             <li>
@@ -298,7 +298,7 @@
                                     [(ngModel)]="config.showFilters"
                                     (change)="buildSVG()" />
                                 <label [for]="uid + 'checkboxfilters'" class="checkbox-custom-label noselect" [class.disabled]="!config.showHeader">
-                                    show filters
+                                    показати фільтри
                                 </label>
                             </li>
                             <li>
@@ -310,7 +310,7 @@
                                     [(ngModel)]="config.showLegend"
                                     (change)="buildSVG()" />
                                 <label [for]="uid + 'checkboxlegend'" class="checkbox-custom-label noselect" [class.disabled]="!hasLegendItems">
-                                    show legend
+                                    показати легенду
                                 </label>
                             </li>
                             <li>
@@ -322,16 +322,16 @@
                                     [(ngModel)]="config.showGradient"
                                     (change)="buildSVG()" />
                                 <label [for]="uid + 'checkboxGradient'" class="checkbox-custom-label noselect" [class.disabled]="!hasScores">
-                                    show gradient score
+                                    показати градієнт балів
                                 </label>
                             </li>
                             <li *ngIf="configService.getFeature('subtechniques')" style="padding: 0 5px">
                                 <mat-form-field>
-                                    <mat-label>sub-techniques</mat-label>
+                                    <mat-label>підтехніки</mat-label>
                                     <mat-select [(ngModel)]="config.showSubtechniques" (selectionChange)="buildSVG()">
-                                        <mat-option value="all">show all</mat-option>
-                                        <mat-option value="expanded">show expanded</mat-option>
-                                        <mat-option value="none">show none</mat-option>
+                                        <mat-option value="all">показати всі</mat-option>
+                                        <mat-option value="expanded">як розгорнуто</mat-option>
+                                        <mat-option value="none">сховати всі</mat-option>
                                     </mat-select>
                                 </mat-form-field>
                             </li>
@@ -348,7 +348,7 @@
                                     [cpOKButtonText]="'apply'"
                                     [cpCancelButton]="true"
                                     style="width: 14px; margin: 5px 0 0 5px" />
-                                <label [for]="uid + 'tableBorderInput'" class="noselect">cell border</label>
+                                <label [for]="uid + 'tableBorderInput'" class="noselect">рамка клітинки</label>
                             </li>
                         </ul>
                     </div>
@@ -361,7 +361,7 @@
                         [id]="'download-button' + viewModel.uid"
                         (click)="downloadSVG()"
                         matTooltipPosition="below"
-                        matTooltip="download SVG">
+                        matTooltip="зберегти SVG">
                         <span class="material-icons" alt="save layer">file_download</span>
                     </div>
                 </div>
@@ -369,7 +369,7 @@
         </ul>
     </div>
 
-    <div [ngClass]="[config.theme === 'light' ? 'svgcontainer' : 'svgcontainer dark-mode']" [id]="'svgInsert' + viewModel.uid">loading...</div>
+    <div [ngClass]="[config.theme === 'light' ? 'svgcontainer' : 'svgcontainer dark-mode']" [id]="'svgInsert' + viewModel.uid">завантаження…</div>
 
     <mat-dialog-actions>
         <button mat-button mat-dialog-close>close</button>

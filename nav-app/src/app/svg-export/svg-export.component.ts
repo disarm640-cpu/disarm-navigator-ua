@@ -225,16 +225,16 @@ export class SvgExportComponent implements OnInit {
         // LEGEND
         // -----------------------------------------------------------------------------
 
-        let legendSection = { title: 'legend', contents: [] };
+        let legendSection = { title: 'легенда', contents: [] };
 
         // scores and gradient
         if (self.hasScores && self.showGradient) {
-            legendSection.contents.push({ label: 'gradient', data: self.buildGradient() });
+            legendSection.contents.push({ label: 'градієнт', data: self.buildGradient() });
         }
 
         // legend items
         if (self.showLegend) {
-            legendSection.contents.push({ label: 'legend', data: self.buildLegend() });
+            legendSection.contents.push({ label: 'легенда', data: self.buildLegend() });
         }
 
         // -----------------------------------------------------------------------------
@@ -246,27 +246,27 @@ export class SvgExportComponent implements OnInit {
 
             // about section
             if (self.showName || self.showDescription) {
-                let aboutSection = { title: 'about', contents: [] };
-                if (self.showName) aboutSection.contents.push({ label: 'name', data: this.viewModel.name });
-                if (self.showDescription) aboutSection.contents.push({ label: 'description', data: this.viewModel.description });
+                let aboutSection = { title: 'про шар', contents: [] };
+                if (self.showName) aboutSection.contents.push({ label: 'назва', data: this.viewModel.name });
+                if (self.showDescription) aboutSection.contents.push({ label: 'опис', data: this.viewModel.description });
                 headerSections.push(aboutSection);
             }
 
             // domain section
-            let domainSection = { title: 'domain', contents: [] };
+            let domainSection = { title: 'фреймворк', contents: [] };
             if (self.showDomain) {
                 let domain = this.dataService.getDomain(this.viewModel.domainVersionID);
-                domainSection.contents.push({ label: 'domain', data: `${domain.name} v${domain.version.number}` });
+                domainSection.contents.push({ label: 'фреймворк', data: `${domain.name} v${domain.version.number}` });
             }
 
             // platform section
-            let platformSection = { title: 'platforms', contents: [] };
+            let platformSection = { title: 'платформи', contents: [] };
             if (self.showFilters) {
-                let filterData = { label: 'platforms', data: this.viewModel.filters.platforms.selection.join(', ') };
+                let filterData = { label: 'платформи', data: this.viewModel.filters.platforms.selection.join(', ') };
 
                 // domain + platforms
                 if (self.showAggregate) {
-                    domainSection.title = 'domain & platforms';
+                    domainSection.title = 'фреймворк і платформи';
                     domainSection.contents.push(filterData);
                 } else {
                     platformSection.contents.push(filterData);
@@ -279,13 +279,13 @@ export class SvgExportComponent implements OnInit {
 
             // aggregate scores
             if (self.showAggregate) {
-                let aggregateSection = { title: 'aggregate', contents: [] };
+                let aggregateSection = { title: 'сукупний бал', contents: [] };
                 aggregateSection.contents.push({
-                    label: 'function',
+                    label: 'функція',
                     data: 'showing aggregate scores using the ' + this.viewModel.layout.aggregateFunction + ' aggregate function',
                 });
                 if (this.viewModel.layout.countUnscored) {
-                    aggregateSection.contents.push({ label: 'unscored', data: 'includes unscored techniques as having a score of 0' });
+                    aggregateSection.contents.push({ label: 'без балу', data: 'техніки без балу рахуються як 0' });
                 }
                 headerSections.push(aggregateSection);
             }

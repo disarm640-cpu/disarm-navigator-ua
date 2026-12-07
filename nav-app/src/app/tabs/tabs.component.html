@@ -14,7 +14,7 @@
         <div
             class="help-button"
             [ngClass]="{ 'help-dropdown-open': showHelpDropDown }"
-            matTooltip="help"
+            matTooltip="довідка"
             (click)="showHelpDropDown = !showHelpDropDown">
             <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="#9aa0a6">
                 <path d="M0 0h24v24H0z" fill="none" />
@@ -23,8 +23,8 @@
             </svg>
         </div>
         <div class="dropdown-container" *ngIf="showHelpDropDown && adjustedHeaderHeight >= 0">
-            <button (click)="openDialog('help')">help</button>
-            <button (click)="openDialog('changelog')">changelog</button>
+            <button (click)="openDialog('help')">довідка</button>
+            <button (click)="openDialog('changelog')">зміни</button>
         </div>
     </div>
 
@@ -59,23 +59,22 @@
 
     <div *ngIf="layerTabs.length == 0" class="new-tab">
         <!-- should never see this, but in case the config fails to load -->
-        <button (click)="newBlankTab()">Start</button>
+        <button (click)="newBlankTab()">Почати</button>
     </div>
 </div>
 
 <ng-template #safariWarning>
     <div class="safari-warning">
-        <h3>WARNING</h3>
+        <h3>УВАГА</h3>
         <p>
-            We’ve detected that you are using the Safari browser. As of Navigator version
+            Схоже, ви користуєтеся браузером Safari. Починаючи з версії навігатора
             <b>4.3</b>
-            , Safari versions 13 and below are not supported due to an unfixable freeze that can occur when selecting a layer tab.
+            , Safari 13 і старіші не підтримуються: під час вибору вкладки шару браузер може зависнути.
         </p>
         <p>
-            We recommend you use Chrome or Firefox instead. You can continue to use the Navigator in Safari (versions 13 and below), but you may lose
-            work if the application freezes.
+            Радимо скористатися Chrome чи Firefox. Працювати в Safari 13 і старших можна, але якщо програма зависне, незбережену роботу буде втрачено.
         </p>
-        <button mat-button (click)="safariDialogRef.close()">Dismiss</button>
+        <button mat-button (click)="safariDialogRef.close()">Закрити</button>
     </div>
 </ng-template>
 
@@ -83,25 +82,24 @@
     <div class="version-warning">
         <div>
             <h3 mat-dialog-title>
-                <u>WARNING:</u>
-                Outdated Layer
+                <u>УВАГА:</u>
+                Застарілий шар
             </h3>
             <mat-dialog-content>
                 <p>
-                    The uploaded layer version ({{ data.objVersion }}) does not match Navigator's layer version ({{ data.globalVersion }}). The layer
-                    configuration may not be fully restored.
+                    Версія завантаженого шару ({{ data.objVersion }}) не збігається з версією шарів навігатора ({{ data.globalVersion }}). Налаштування шару можуть відновитися не повністю.
                 </p>
-                <p>View the latest Layer File Format specification and the changelog for more information:</p>
+                <p>Докладніше — в актуальній специфікації формату файлу шару і в журналі змін:</p>
                 <p>
-                    <a (click)="openDialog('layers')">Layer File Format v{{ data.globalVersion }}</a>
+                    <a (click)="openDialog('layers')">Формат файлу шару v{{ data.globalVersion }}</a>
                 </p>
                 <p>
-                    <a (click)="openDialog('changelog')">Changelog</a>
+                    <a (click)="openDialog('changelog')">Журнал змін</a>
                 </p>
             </mat-dialog-content>
         </div>
 
-        <button mat-button mat-dialog-close (click)="versionDialogRef.close()">Dismiss</button>
+        <button mat-button mat-dialog-close (click)="versionDialogRef.close()">Закрити</button>
     </div>
 </ng-template>
 
@@ -110,24 +108,24 @@
     <div class="new-tab">
         <div class="description">
             <div class="logo">
-                <h1><a href="http://attack.mitre.org">MITRE ATT&CK&reg; Navigator</a></h1>
+                <h1><a href="https://disarmfoundation.github.io/disarm-navigator-mv/">DISARM Navigator</a></h1>
+                <p class="ua-note">Неофіційний український переклад. Фреймворк DISARM 2.0 (Observations і Assessments) перекладено українською, версії 1.6 і 1.7 лишилися англійською. Оригінальний навігатор: <a href="https://disarmfoundation.github.io/disarm-navigator-mv/">disarmfoundation.github.io/disarm-navigator-mv</a>. Створено на основі MITRE ATT&CK&reg; Navigator.</p>
             </div>
             <div>
                 <p>
-                    The ATT&CK Navigator is a web-based tool for annotating and exploring ATT&CK matrices. It can be used to visualize defensive
-                    coverage, red/blue team planning, the frequency of detected techniques, and more.
+                    DISARM Navigator — вебінструмент для перегляду й позначання матриць DISARM. У ньому зручно розбирати інцидент: фарбувати знайдені техніки, ставити бали, додавати коментарі й посилання на докази, а потім експортувати шар у JSON, Excel чи SVG.
                 </p>
             </div>
             <!-- Help dialog -->
             <div class="help-links-container">
-                <button mat-flat-button (click)="openDialog('help')">help</button>
-                <button mat-flat-button (click)="openDialog('changelog')">changelog</button>
+                <button mat-flat-button (click)="openDialog('help')">довідка</button>
+                <button mat-flat-button (click)="openDialog('changelog')">зміни</button>
                 <button mat-flat-button (click)="select.open()" class="theme-select-container">
-                    <mat-label>theme ▾</mat-label>
+                    <mat-label>тема ▾</mat-label>
                     <mat-select #select class="hide-select" panelWidth="" (selectionChange)="handleUserThemeChange($event.value)">
-                        <mat-option value="dark">dark</mat-option>
-                        <mat-option value="light">light</mat-option>
-                        <mat-option value="system">use system</mat-option>
+                        <mat-option value="dark">темна</mat-option>
+                        <mat-option value="light">світла</mat-option>
+                        <mat-option value="system">як у системі</mat-option>
                     </mat-select>
                 </button>
             </div>
@@ -136,8 +134,8 @@
             <!-- Create new layer interface -->
             <mat-expansion-panel #newlayer>
                 <mat-expansion-panel-header>
-                    <mat-panel-title>Create New Layer</mat-panel-title>
-                    <mat-panel-description>Create a new empty layer</mat-panel-description>
+                    <mat-panel-title>Створити новий шар</mat-panel-title>
+                    <mat-panel-description>Створити новий порожній шар</mat-panel-description>
                 </mat-expansion-panel-header>
 
                 <!-- Domain buttons for all configured versions -->
@@ -150,16 +148,16 @@
                 <!-- More domain/version options -->
                 <mat-expansion-panel>
                     <mat-expansion-panel-header>
-                        <mat-panel-title>More Options</mat-panel-title>
+                        <mat-panel-title>Додаткові параметри</mat-panel-title>
                     </mat-expansion-panel-header>
 
                     <div class="multi-column multi-column-container">
                         <div class="md-column">
                             <!-- select a version -->
                             <mat-form-field>
-                                <mat-label>Select a version</mat-label>
+                                <mat-label>Виберіть версію</mat-label>
                                 <mat-select [(ngModel)]="nVersion" required>
-                                    <mat-option [value]="null">none</mat-option>
+                                    <mat-option [value]="null">немає</mat-option>
                                     <mat-option *ngFor="let nVersion of dataService.versions" [value]="nVersion">
                                         {{ nVersion.name }}
                                     </mat-option>
@@ -167,9 +165,9 @@
                             </mat-form-field>
                             <!-- select a domain -->
                             <mat-form-field>
-                                <mat-label>Select a domain</mat-label>
+                                <mat-label>Виберіть фреймворк</mat-label>
                                 <mat-select [(ngModel)]="nDomain" [disabled]="!nVersion" required>
-                                    <mat-option [value]="null">none</mat-option>
+                                    <mat-option [value]="null">немає</mat-option>
                                     <mat-option *ngFor="let nDomain of filterDomains(nVersion)" [value]="nDomain">
                                         {{ nDomain.name }}
                                     </mat-option>
@@ -177,29 +175,29 @@
                             </mat-form-field>
                             <!-- note -->
                             <span class="text-deemphasis">
-                                *Note: ATT&CK Versions prior to v{{ minimumSupportedVersion }} are not supported by Navigator v{{ navVersion }}.
+                                *Примітка: версії даних, старші за v{{ minimumSupportedVersion }}, навігатор v{{ navVersion }} не підтримує.
                             </span>
                         </div>
                         <div class="or-column">
-                            <b>OR</b>
+                            <b>АБО</b>
                         </div>
                         <div class="md-column">
                             <!-- bundle URL -->
                             <mat-form-field>
-                                <mat-label>Collection or STIX bundle URL</mat-label>
+                                <mat-label>URL колекції чи STIX-набору</mat-label>
                                 <input type="url" matInput [(ngModel)]="loadData.url" />
                             </mat-form-field>
                             <!-- bundle version number -->
                             <mat-form-field>
-                                <mat-label>Bundle version number</mat-label>
+                                <mat-label>Номер версії набору</mat-label>
                                 <input type="number" matInput [(ngModel)]="loadData.version" />
-                                <mat-hint>ATT&CK version (e.g. 12)</mat-hint>
+                                <mat-hint>Версія даних (напр. 12)</mat-hint>
                             </mat-form-field>
                             <!-- bundle domain identifier -->
                             <mat-form-field>
-                                <mat-label>Bundle domain</mat-label>
+                                <mat-label>Фреймворк (домен) набору</mat-label>
                                 <input type="text" matInput [(ngModel)]="loadData.identifier" />
-                                <mat-hint>Domain identifier (e.g. defending-iaas)</mat-hint>
+                                <mat-hint>Ідентифікатор домену (напр. defending-iaas)</mat-hint>
                             </mat-form-field>
                         </div>
                     </div>
@@ -207,7 +205,7 @@
                     <div class="multi-column multi-column-container">
                         <div class="md-column">
                             <button mat-flat-button [disabled]="!nVersion || !nDomain" (click)="newLayer(nDomain.id)">
-                                Create layer from version
+                                Створити шар із версії
                             </button>
                         </div>
                         <div class="sm-column"></div>
@@ -216,7 +214,7 @@
                                 mat-flat-button
                                 [disabled]="!loadData.url || !loadData.version || !loadData.identifier"
                                 (click)="newLayerFromURL(loadData)">
-                                Create layer from bundle
+                                Створити шар зі STIX-набору
                             </button>
                         </div>
                     </div>
@@ -226,27 +224,27 @@
             <!-- Open existing layer interface -->
             <mat-expansion-panel>
                 <mat-expansion-panel-header>
-                    <mat-panel-title>Open Existing Layer</mat-panel-title>
-                    <mat-panel-description>Load a layer from your computer or a URL</mat-panel-description>
+                    <mat-panel-title>Відкрити наявний шар</mat-panel-title>
+                    <mat-panel-description>Завантажити шар з комп'ютера або за URL</mat-panel-description>
                 </mat-expansion-panel-header>
 
                 <div class="multi-column multi-column-container">
                     <div class="md-column">
-                        <button mat-raised-button (click)="openUploadPrompt()">Upload from local</button>
+                        <button mat-raised-button (click)="openUploadPrompt()">Завантажити з комп'ютера</button>
                         <input id="uploader" type="file" style="display: none" (change)="loadLayerFromFile()" />
                     </div>
                     <div class="or-column">
-                        <b>OR</b>
+                        <b>АБО</b>
                     </div>
                     <div class="md-column">
                         <mat-form-field class="hide-subscript">
-                            <mat-label>Load from URL</mat-label>
+                            <mat-label>Завантажити за URL</mat-label>
                             <input type="text" matInput [(ngModel)]="loadURL" />
                             <button
                                 class="icon-button-scale-down"
                                 matSuffix
                                 mat-icon-button
-                                aria-label="go"
+                                aria-label="відкрити"
                                 [disabled]="!loadURL"
                                 (click)="loadLayerFromURL(loadURL, true)">
                                 <mat-icon>chevron_right</mat-icon>
@@ -259,8 +257,8 @@
             <!-- Create layer from other layers -->
             <mat-expansion-panel (opened)="activeTab.showScoreVariables = true" (closed)="activeTab.showScoreVariables = false">
                 <mat-expansion-panel-header>
-                    <mat-panel-title>Create Layer from Other Layers</mat-panel-title>
-                    <mat-panel-description>Select layers to inherit properties from</mat-panel-description>
+                    <mat-panel-title>Створити шар з інших шарів</mat-panel-title>
+                    <mat-panel-description>Виберіть шари, з яких успадкувати властивості</mat-panel-description>
                 </mat-expansion-panel-header>
 
                 <div class="multi-column-container hide-subscript">
@@ -268,7 +266,7 @@
                     <div class="multi-column">
                         <div class="md-column">
                             <mat-form-field>
-                                <mat-label>domain</mat-label>
+                                <mat-label>фреймворк</mat-label>
                                 <mat-select [(ngModel)]="opSettings.domain" required>
                                     <mat-option *ngFor="let domain of dataService.domains" [value]="domain.id">
                                         {{ domain.name }} {{ domain.version.name }}
@@ -278,7 +276,7 @@
                         </div>
                         <div class="spacer"></div>
                         <div class="lg-column align-center">
-                            <span>Select the domain for the new layer. Only layers of the same domain and version can be merged.</span>
+                            <span>Виберіть фреймворк для нового шару. Об’єднувати можна лише шари одного фреймворку й однієї версії.</span>
                         </div>
                     </div>
 
@@ -286,7 +284,7 @@
                     <div class="multi-column">
                         <div class="md-column">
                             <mat-form-field>
-                                <mat-label>score expression</mat-label>
+                                <mat-label>вираз для балів</mat-label>
                                 <input
                                     type="text"
                                     matInput
@@ -300,10 +298,9 @@
                         <div class="spacer"></div>
                         <div class="lg-column align-center" [ngClass]="{ disabled: !opSettings.domain }">
                             <span>
-                                Use constants (numbers) and layer variables (yellow, above) to write an expression for the initial value of scores in
-                                the new layer. A full list of supported operations can be found
-                                <a href="http://mathjs.org/docs/expressions/syntax.html#operators">here</a>
-                                . Leave blank to initialize scores to 0. Here's a list of available layer variables:
+                                Використовуйте сталі (числа) й змінні шарів (жовті, вище), щоб записати вираз для початкових балів нового шару. Повний перелік підтримуваних операцій можна знайти
+                                <a href="http://mathjs.org/docs/expressions/syntax.html#operators">тут</a>
+                                . Залиште порожнім, щоб усі бали дорівнювали 0. Доступні змінні шарів:
                                 <ul *ngFor="let tab of layerTabs; let $i = index">
                                     <li
                                         *ngIf="
@@ -324,9 +321,9 @@
                     <div class="multi-column">
                         <div class="md-column">
                             <mat-form-field>
-                                <mat-label>gradient</mat-label>
+                                <mat-label>градієнт</mat-label>
                                 <mat-select [(ngModel)]="opSettings.gradientVM" [disabled]="!opSettings.domain">
-                                    <mat-option [value]="null">none</mat-option>
+                                    <mat-option [value]="null">немає</mat-option>
                                     <mat-option *ngFor="let vm of getFilteredVMs()" [value]="vm">{{ vm.name }}</mat-option>
                                 </mat-select>
                             </mat-form-field>
@@ -334,7 +331,7 @@
                         <div class="spacer"></div>
                         <div class="lg-column align-center" [ngClass]="{ disabled: !opSettings.domain }">
                             <span>
-                                Select which layer to import the scoring gradient from. Leave blank to initialize with the default scoring gradient.
+                                Виберіть шар, з якого взяти градієнт балів. Залиште порожнім, щоб узяти стандартний градієнт.
                             </span>
                         </div>
                     </div>
@@ -343,16 +340,16 @@
                     <div class="multi-column">
                         <div class="md-column">
                             <mat-form-field>
-                                <mat-label>coloring</mat-label>
+                                <mat-label>кольори</mat-label>
                                 <mat-select [(ngModel)]="opSettings.coloringVM" [disabled]="!opSettings.domain">
-                                    <mat-option [value]="null">none</mat-option>
+                                    <mat-option [value]="null">немає</mat-option>
                                     <mat-option *ngFor="let vm of getFilteredVMs()" [value]="vm">{{ vm.name }}</mat-option>
                                 </mat-select>
                             </mat-form-field>
                         </div>
                         <div class="spacer"></div>
                         <div class="lg-column align-center" [ngClass]="{ disabled: !opSettings.domain }">
-                            <span>Select which layer to import manually assigned colors from. Leave blank to initialize with no colors.</span>
+                            <span>Виберіть шар, з якого взяти вручну призначені кольори. Залиште порожнім, щоб почати без кольорів.</span>
                         </div>
                     </div>
 
@@ -360,16 +357,16 @@
                     <div class="multi-column">
                         <div class="md-column">
                             <mat-form-field>
-                                <mat-label>comments</mat-label>
+                                <mat-label>коментарі</mat-label>
                                 <mat-select [(ngModel)]="opSettings.commentVM" [disabled]="!opSettings.domain">
-                                    <mat-option [value]="null">none</mat-option>
+                                    <mat-option [value]="null">немає</mat-option>
                                     <mat-option *ngFor="let vm of getFilteredVMs()" [value]="vm">{{ vm.name }}</mat-option>
                                 </mat-select>
                             </mat-form-field>
                         </div>
                         <div class="spacer"></div>
                         <div class="lg-column align-center" [ngClass]="{ disabled: !opSettings.domain }">
-                            <span>Select which layer to import comments from. Leave blank to initialize with no comments.</span>
+                            <span>Виберіть шар, з якого взяти коментарі. Залиште порожнім, щоб почати без коментарів.</span>
                         </div>
                     </div>
 
@@ -377,16 +374,16 @@
                     <div class="multi-column">
                         <div class="md-column">
                             <mat-form-field>
-                                <mat-label>links</mat-label>
+                                <mat-label>посилання</mat-label>
                                 <mat-select [(ngModel)]="opSettings.linkVM" [disabled]="!opSettings.domain">
-                                    <mat-option [value]="null">none</mat-option>
+                                    <mat-option [value]="null">немає</mat-option>
                                     <mat-option *ngFor="let vm of getFilteredVMs()" [value]="vm">{{ vm.name }}</mat-option>
                                 </mat-select>
                             </mat-form-field>
                         </div>
                         <div class="spacer"></div>
                         <div class="lg-column align-center" [ngClass]="{ disabled: !opSettings.domain }">
-                            <span>Select which layer to import technique links from. Leave blank to initialize without links.</span>
+                            <span>Виберіть шар, з якого взяти посилання технік. Залиште порожнім, щоб почати без посилань.</span>
                         </div>
                     </div>
 
@@ -394,16 +391,16 @@
                     <div class="multi-column">
                         <div class="md-column">
                             <mat-form-field>
-                                <mat-label>metadata</mat-label>
+                                <mat-label>метадані</mat-label>
                                 <mat-select [(ngModel)]="opSettings.metadataVM" [disabled]="!opSettings.domain">
-                                    <mat-option [value]="null">none</mat-option>
+                                    <mat-option [value]="null">немає</mat-option>
                                     <mat-option *ngFor="let vm of getFilteredVMs()" [value]="vm">{{ vm.name }}</mat-option>
                                 </mat-select>
                             </mat-form-field>
                         </div>
                         <div class="spacer"></div>
                         <div class="lg-column align-center" [ngClass]="{ disabled: !opSettings.domain }">
-                            <span>Select which layer to import technique metadata from. Leave blank to initialize without metadata.</span>
+                            <span>Виберіть шар, з якого взяти метадані технік. Залиште порожнім, щоб почати без метаданих.</span>
                         </div>
                     </div>
 
@@ -411,16 +408,16 @@
                     <div class="multi-column">
                         <div class="md-column">
                             <mat-form-field>
-                                <mat-label>states</mat-label>
+                                <mat-label>стани</mat-label>
                                 <mat-select [(ngModel)]="opSettings.enabledVM" [disabled]="!opSettings.domain">
-                                    <mat-option [value]="null">none</mat-option>
+                                    <mat-option [value]="null">немає</mat-option>
                                     <mat-option *ngFor="let vm of getFilteredVMs()" [value]="vm">{{ vm.name }}</mat-option>
                                 </mat-select>
                             </mat-form-field>
                         </div>
                         <div class="spacer"></div>
                         <div class="lg-column align-center" [ngClass]="{ disabled: !opSettings.domain }">
-                            <span>Select which layer to import enabled/disabled states from. Leave blank to initialize all to enabled.</span>
+                            <span>Виберіть шар, з якого взяти стан «увімкнено/вимкнено». Залиште порожнім, щоб усі техніки були ввімкнені.</span>
                         </div>
                     </div>
 
@@ -428,16 +425,16 @@
                     <div class="multi-column">
                         <div class="md-column">
                             <mat-form-field>
-                                <mat-label>filters</mat-label>
+                                <mat-label>фільтри</mat-label>
                                 <mat-select [(ngModel)]="opSettings.filterVM" [disabled]="!opSettings.domain">
-                                    <mat-option [value]="null">none</mat-option>
+                                    <mat-option [value]="null">немає</mat-option>
                                     <mat-option *ngFor="let vm of getFilteredVMs()" [value]="vm">{{ vm.name }}</mat-option>
                                 </mat-select>
                             </mat-form-field>
                         </div>
                         <div class="spacer"></div>
                         <div class="lg-column align-center" [ngClass]="{ disabled: !opSettings.domain }">
-                            <span>Select which layer to import filters from. Leave blank to initialize with no filters.</span>
+                            <span>Виберіть шар, з якого взяти фільтри. Залиште порожнім, щоб почати без фільтрів.</span>
                         </div>
                     </div>
 
@@ -445,16 +442,16 @@
                     <div class="multi-column">
                         <div class="md-column">
                             <mat-form-field>
-                                <mat-label>legend</mat-label>
+                                <mat-label>легенда</mat-label>
                                 <mat-select [(ngModel)]="opSettings.legendVM" [disabled]="!opSettings.domain">
-                                    <mat-option [value]="null">none</mat-option>
+                                    <mat-option [value]="null">немає</mat-option>
                                     <mat-option *ngFor="let vm of getFilteredVMs()" [value]="vm">{{ vm.name }}</mat-option>
                                 </mat-select>
                             </mat-form-field>
                         </div>
                         <div class="spacer"></div>
                         <div class="lg-column align-center" [ngClass]="{ disabled: !opSettings.domain }">
-                            <span>Select which layer to import the legend from. Leave blank to initialize with an empty legend.</span>
+                            <span>Виберіть шар, з якого взяти легенду. Залиште порожнім, щоб почати з порожньою легендою.</span>
                         </div>
                     </div>
 
@@ -464,7 +461,7 @@
                             mat-flat-button
                             [disabled]="getScoreExpressionError() || !opSettings.domain"
                             (click)="layerByOperation(); showScoreVariables = false">
-                            Create layer
+                            Створити шар
                         </button>
                     </div>
                 </div>
@@ -473,26 +470,26 @@
             <!-- Customized Navigator-->
             <mat-expansion-panel>
                 <mat-expansion-panel-header>
-                    <mat-panel-title>Create Customized Navigator</mat-panel-title>
-                    <mat-panel-description>Create a hyperlink to a customized ATT&CK Navigator</mat-panel-description>
+                    <mat-panel-title>Створити налаштований навігатор</mat-panel-title>
+                    <mat-panel-description>Створити посилання на навігатор зі своїми налаштуваннями</mat-panel-description>
                 </mat-expansion-panel-header>
 
                 <div class="multi-column-container">
                     <div class="section">
                         <!-- default layers-->
-                        <h2>Default Layers</h2>
+                        <h2>Шари за замовчуванням</h2>
                         <div class="multi-column left-align">
                             <div class="md-column">
                                 <ul class="layer-links">
                                     <li *ngFor="let layerLinkURL of layerLinkURLs; let i = index; trackBy: trackByFunction">
                                         <mat-form-field>
-                                            <mat-label>default layer {{ i + 1 }}</mat-label>
+                                            <mat-label>шар за замовчуванням {{ i + 1 }}</mat-label>
                                             <input type="text" matInput [(ngModel)]="layerLinkURLs[i]" />
                                             <button
                                                 class="icon-button-scale-down"
                                                 matSuffix
                                                 mat-icon-button
-                                                aria-label="remove"
+                                                aria-label="видалити"
                                                 (click)="removeLayerLink(i)">
                                                 <mat-icon>close</mat-icon>
                                             </button>
@@ -500,21 +497,21 @@
                                     </li>
                                     <li>
                                         <button mat-raised-button (click)="addLayerLink()">
-                                            add {{ layerLinkURLs.length > 0 ? 'another' : 'a' }} default layer
+                                            add {{ layerLinkURLs.length > 0 ? 'ще один' : '' }} шар за замовчуванням
                                         </button>
                                     </li>
                                 </ul>
                             </div>
                             <div class="spacer"></div>
                             <div class="lg-column">
-                                <span>Enter the URLs of layers hosted on the web. The custom navigator will open these layers by default.</span>
+                                <span>Вкажіть URL шарів, розміщених в інтернеті. Налаштований навігатор відкриватиме їх одразу.</span>
                             </div>
                         </div>
                     </div>
 
                     <div class="section">
                         <!-- navigator features -->
-                        <h2>Navigator Features</h2>
+                        <h2>Можливості навігатора</h2>
                         <ng-container *ngFor="let feature of configService.customizefeatureList">
                             <div *ngIf="!feature.subfeatures" class="feature-row multi-column left-align">
                                 <div class="md-column align-center">
@@ -534,18 +531,18 @@
                 <!-- Custom Navigator URL -->
                 <div style="text-align: center">
                     <mat-form-field id="layerlinkfield">
-                        <mat-label>custom navigator url</mat-label>
+                        <mat-label>URL налаштованого навігатора</mat-label>
                         <input id="layerLink" type="text" matInput (click)="selectLayerLink()" [value]="getLayerLink()" readonly />
                         <button
                             class="icon-button-scale-down"
                             (click)="copyLayerLink()"
                             matSuffix
                             mat-icon-button
-                            aria-label="copy"
-                            matTooltip="copy">
+                            aria-label="копіювати"
+                            matTooltip="копіювати">
                             <mat-icon>content_copy</mat-icon>
                         </button>
-                        <mat-hint *ngIf="copiedRecently">copied</mat-hint>
+                        <mat-hint *ngIf="copiedRecently">скопійовано</mat-hint>
                     </mat-form-field>
                 </div>
             </mat-expansion-panel>

@@ -543,3 +543,10 @@ input[type='file'] {
 .cdk-overlay-backdrop-showing {
     z-index: unset;
 }
+
+/* ua: note under the title on the new-tab page */
+.ua-note {
+    font-size: 13px;
+    opacity: 0.8;
+    margin-top: 4px;
+}

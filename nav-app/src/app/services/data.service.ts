@@ -345,7 +345,9 @@ export class DataService {
      */
     public parseCollectionIndex(collectionIndex: any) {
         for (let collection of collectionIndex.collections) {
-            let domainIdentifier = this.getDomainIdentifier(collection.name);
+            // ua: a fixed identifier (if given) keeps layers compatible with the
+            // original English navigator even though collection names are translated
+            let domainIdentifier = collection.identifier || this.getDomainIdentifier(collection.name);
 
             // only most recent minor versions of a major release
             let minorVersionMap = collection.versions.reduce((acc, version) => {

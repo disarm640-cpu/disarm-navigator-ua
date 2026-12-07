@@ -225,7 +225,7 @@ export class TabsComponent implements AfterViewInit {
             // find active tab index
             for (let i = 0; i < this.layerTabs.length; i++) {
                 if (this.layerTabs[i] == this.activeTab) {
-                    if (this.layerTabs[i].title == 'new tab') {
+                    if (this.layerTabs[i].title == 'нова вкладка') {
                         // close current and don't let it create a replacement tab
                         this.closeActiveTab(true);
                     }
@@ -244,7 +244,7 @@ export class TabsComponent implements AfterViewInit {
      * @param  {boolean} replace replace the current tab with this blank tab, default false
      */
     public newBlankTab(replace: boolean = false): void {
-        this.openTab('new tab', null, true, replace, true, false);
+        this.openTab('нова вкладка', null, true, replace, true, false);
     }
 
     /**
@@ -380,7 +380,7 @@ export class TabsComponent implements AfterViewInit {
     }
 
     /**
-     * Given a unique root, get a layer name that does not conflict any existing layers, e.g 'new layer' -> 'new layer 1'
+     * Given a unique root, get a layer name that does not conflict any existing layers, e.g 'новий шар' -> 'new layer 1'
      * @param  {string} root the root string to get the non-conflicting version of
      * @return {string}      non-conflicted version
      */
@@ -505,7 +505,7 @@ export class TabsComponent implements AfterViewInit {
         let name;
         if (obj && 'name' in obj && obj['name']) {
             name = obj['name'];
-        } else name = this.getUniqueLayerName('layer');
+        } else name = this.getUniqueLayerName('шар');
 
         // create and open the view model
         let viewModel = this.viewModelsService.newViewModel(name, domainVersionID);
@@ -565,7 +565,7 @@ export class TabsComponent implements AfterViewInit {
             });
         }
 
-        let layerName = this.getUniqueLayerName('layer by operation');
+        let layerName = this.getUniqueLayerName('шар з інших шарів');
         try {
             // all layers must be of the same domain/version
             let vms = Array.from(scoreVariables.values());
@@ -699,7 +699,7 @@ export class TabsComponent implements AfterViewInit {
                             newViewModel.deserialize(serialized, false); // restore layer data, except for technique annotations
                             newViewModel.loadVMData();
                             newViewModel.compareTo = oldViewModel;
-                            this.openTab('new layer', newViewModel, true, replace, true, true);
+                            this.openTab('новий шар', newViewModel, true, replace, true, true);
                             newViewModel.openSidebar('layerUpgrade');
                             newViewModel.selectTechniquesAcrossTactics = false;
 
@@ -723,7 +723,7 @@ export class TabsComponent implements AfterViewInit {
                             });
                         } else {
                             // user did not upgrade, keep the old version
-                            this.openTab('new layer', oldViewModel, true, replace, true, true);
+                            this.openTab('новий шар', oldViewModel, true, replace, true, true);
                             if (!this.dataService.getDomain(oldViewModel.domainVersionID).dataLoaded) {
                                 this.dataService.loadDomainData(oldViewModel.domainVersionID, true).then(() => {
                                     oldViewModel.deserialize(serialized);
@@ -744,7 +744,7 @@ export class TabsComponent implements AfterViewInit {
                     });
             } else {
                 // default layer, do not upgrade
-                this.openTab('new layer', oldViewModel, true, replace, true, true);
+                this.openTab('новий шар', oldViewModel, true, replace, true, true);
                 if (!this.dataService.getDomain(oldViewModel.domainVersionID).dataLoaded) {
                     this.dataService.loadDomainData(oldViewModel.domainVersionID, true).then(() => {
                         oldViewModel.deserialize(serialized);
@@ -766,7 +766,7 @@ export class TabsComponent implements AfterViewInit {
     public loadLayerFromFile(): void {
         let input = <HTMLInputElement>document.getElementById('uploader');
         if (input.files.length < 1) {
-            alert('You must select a file to upload!');
+            alert('Спершу виберіть файл для завантаження.');
             return;
         }
         this.readJSONFile(input.files[0]);

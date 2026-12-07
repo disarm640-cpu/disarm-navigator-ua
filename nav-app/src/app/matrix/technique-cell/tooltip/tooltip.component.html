@@ -3,24 +3,24 @@
         <tr>
             <td colspan="2" class="technique-name">
                 <span>{{ technique.name }} ({{ technique.attackID }})</span>
-                <span *ngIf="isCellPinned" class="pin" matTooltip="unpin" matTooltipPosition="above" (click)="unpin()">
+                <span *ngIf="isCellPinned" class="pin" matTooltip="відкріпити" matTooltipPosition="above" (click)="unpin()">
                     <mat-icon>push_pin</mat-icon>
                 </span>
             </td>
         </tr>
         <tr *ngIf="!techniqueVM.enabled">
-            <td colspan="2">Disabled</td>
+            <td colspan="2">Вимкнено</td>
         </tr>
         <tr *ngIf="techniqueVM.score">
-            <td>Score:</td>
+            <td>Бал:</td>
             <td>{{ techniqueVM.score }}</td>
         </tr>
         <tr *ngIf="viewModel.layout.showAggregateScores && techniqueVM.aggregateScore">
-            <td>Aggregate Score ({{ viewModel.layout.aggregateFunction }}):</td>
+            <td>Сукупний бал ({{ viewModel.layout.aggregateFunction }}):</td>
             <td>{{ techniqueVM.aggregateScore }}</td>
         </tr>
         <tr *ngIf="techniqueVM.comment">
-            <td>Comment:</td>
+            <td>Коментар:</td>
             <td>{{ techniqueVM.comment }}</td>
         </tr>
         <tr *ngFor="let note of notes">

@@ -1,13 +1,13 @@
 <div class="help-dialog mat-dialog">
     <h1 mat-dialog-title>
-        <span style="margin-left: 50px">Documentation</span>
+        <span style="margin-left: 50px">Документація</span>
         <div class="top-button">
-            <button mat-button (click)="scrollTo('toc')">Top ^</button>
+            <button mat-button (click)="scrollTo('toc')">Угору ^</button>
         </div>
     </h1>
     <mat-dialog-content class="content markdown">
         <div class="col toc">
-            <h1>Table of Contents</h1>
+            <h1>Зміст</h1>
             <ul class="table-of-contents" *ngIf="headingAnchors.length > 0">
                 <li *ngFor="let heading of headingAnchors" class="toc-heading level-{{ heading.level }}">
                     <a (click)="scrollTo(heading.anchor)">{{ heading.label }}</a>

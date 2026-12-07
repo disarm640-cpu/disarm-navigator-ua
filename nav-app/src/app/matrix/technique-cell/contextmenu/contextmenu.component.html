@@ -7,29 +7,29 @@
             <div class="contextMenu-header">{{ technique.name }} ({{ technique.attackID }})</div>
         </div>
         <div class="contextMenu-section">
-            <div class="contextMenu-button" (click)="pinCell()">pin/unpin tooltip</div>
+            <div class="contextMenu-button" (click)="pinCell()">закріпити / відкріпити підказку</div>
         </div>
         <div *ngIf="configService.getFeature('selecting_techniques')" class="contextMenu-section">
-            <div class="contextMenu-button" (click)="select()">select</div>
-            <div class="contextMenu-button" (click)="addSelection()">add to selection</div>
-            <div class="contextMenu-button" (click)="removeSelection()">remove from selection</div>
+            <div class="contextMenu-button" (click)="select()">виділити</div>
+            <div class="contextMenu-button" (click)="addSelection()">додати до виділення</div>
+            <div class="contextMenu-button" (click)="removeSelection()">прибрати з виділення</div>
         </div>
         <div *ngIf="configService.getFeature('selecting_techniques')" class="contextMenu-section">
-            <div class="contextMenu-button" (click)="selectAll()">select all</div>
-            <div class="contextMenu-button" (click)="deselectAll()">deselect all</div>
-            <div class="contextMenu-button" (click)="invertSelection()">invert selection</div>
+            <div class="contextMenu-button" (click)="selectAll()">виділити все</div>
+            <div class="contextMenu-button" (click)="deselectAll()">зняти все виділення</div>
+            <div class="contextMenu-button" (click)="invertSelection()">інвертувати виділення</div>
         </div>
         <div *ngIf="configService.getFeature('selecting_techniques')" class="contextMenu-section">
-            <div class="contextMenu-button" (click)="selectAnnotated()">select annotated</div>
-            <div class="contextMenu-button" (click)="selectUnannotated()">select unannotated</div>
+            <div class="contextMenu-button" (click)="selectAnnotated()">виділити з анотаціями</div>
+            <div class="contextMenu-button" (click)="selectUnannotated()">виділити без анотацій</div>
         </div>
         <div *ngIf="configService.getFeature('selecting_techniques')" class="contextMenu-section">
-            <div class="contextMenu-button" (click)="selectAllInTactic()">select all techniques in tactic</div>
-            <div class="contextMenu-button" (click)="deselectAllInTactic()">deselect all techniques in tactic</div>
+            <div class="contextMenu-button" (click)="selectAllInTactic()">виділити всі техніки колонки</div>
+            <div class="contextMenu-button" (click)="deselectAllInTactic()">зняти виділення в колонці</div>
         </div>
         <div class="contextMenu-section">
-            <div class="contextMenu-button" (click)="viewTechnique()">view technique</div>
-            <div class="contextMenu-button" (click)="viewTactic()">view tactic</div>
+            <div class="contextMenu-button" (click)="viewTechnique()">відкрити опис техніки</div>
+            <div class="contextMenu-button" (click)="viewTactic()">відкрити опис колонки (тактики)</div>
         </div>
         <div class="contextMenu-section" *ngIf="configService.contextMenuItems.length > 0">
             <div

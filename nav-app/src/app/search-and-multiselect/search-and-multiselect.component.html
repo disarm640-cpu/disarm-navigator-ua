@@ -4,11 +4,11 @@
             <div class="settings">
                 <mat-card-content>
                     <mat-form-field appearance="outline">
-                        <input matInput [(ngModel)]="query" placeholder="Search" />
+                        <input matInput [(ngModel)]="query" placeholder="Пошук" />
                         <mat-icon matPrefix>search</mat-icon>
                     </mat-form-field>
 
-                    <span class="title">Search Settings</span>
+                    <span class="title">Де шукати</span>
                     <div class="fields">
                         <div class="field" *ngFor="let field of fields">
                             <input
@@ -32,7 +32,7 @@
             <mat-expansion-panel [expanded]="expandedPanels[0]" (click)="userClickedExpand = true">
                 <mat-expansion-panel-header>
                     <mat-panel-title>
-                        <h4>Techniques ({{ techniqueResults.length }})</h4>
+                        <h4>Техніки ({{ techniqueResults.length }})</h4>
                     </mat-panel-title>
                     <mat-panel-description></mat-panel-description>
                 </mat-expansion-panel-header>
@@ -40,8 +40,8 @@
                 <ng-template matExpansionPanelContent>
                     <div>
                         <div class="allresults-buttons">
-                            <button class="button" (click)="selectAll(techniqueResults)">select all</button>
-                            <button class="button" (click)="deselectAll(techniqueResults)">deselect all</button>
+                            <button class="button" (click)="selectAll(techniqueResults)">виділити все</button>
+                            <button class="button" (click)="deselectAll(techniqueResults)">зняти все виділення</button>
                         </div>
                         <div class="results">
                             <table class="results" *ngIf="techniqueResults.length > 0; else noTechniquesResults">
@@ -50,17 +50,17 @@
                                         <span *ngIf="result.isSubtechnique">{{ result.parent.name }} :</span>
                                         {{ result.name }}
                                     </td>
-                                    <td><a href="{{ result.url }}" target="_blank" rel="noopener noreferrer">view</a></td>
+                                    <td><a href="{{ result.url }}" target="_blank" rel="noopener noreferrer">відкрити</a></td>
                                     <td>
-                                        <button class="button" (click)="select(result)">select</button>
+                                        <button class="button" (click)="select(result)">виділити</button>
                                     </td>
                                     <td>
-                                        <button class="button" (click)="deselect(result)">deselect</button>
+                                        <button class="button" (click)="deselect(result)">зняти виділення</button>
                                     </td>
                                 </tr>
                             </table>
                             <ng-template #noTechniquesResults>
-                                <div class="no-results">no results for techniques</div>
+                                <div class="no-results">технік не знайдено</div>
                             </ng-template>
                         </div>
                     </div>
@@ -74,15 +74,15 @@
                 (click)="userClickedExpand = true">
                 <mat-expansion-panel-header>
                     <mat-panel-title>
-                        <h4>{{ stixType.label | titlecase }} ({{ stixType.objects.length }})</h4>
+                        <h4>{{ stixType.label }} ({{ stixType.objects.length }})</h4>
                     </mat-panel-title>
                     <mat-panel-description></mat-panel-description>
                 </mat-expansion-panel-header>
 
                 <ng-template matExpansionPanelContent>
                     <div class="allresults-buttons">
-                        <button class="button" (click)="selectAll(stixType.objects, false)">select all</button>
-                        <button class="button" (click)="deselectAll(stixType.objects, false)">deselect all</button>
+                        <button class="button" (click)="selectAll(stixType.objects, false)">виділити все</button>
+                        <button class="button" (click)="deselectAll(stixType.objects, false)">зняти все виділення</button>
                     </div>
                     <div class="results objects">
                         <table *ngIf="stixType.objects.length > 0; else noResults">
@@ -90,17 +90,17 @@
                                 <td (mouseenter)="mouseEnter(stixObject, false)" (mouseleave)="mouseLeave()">
                                     {{ stixObject.name }}
                                 </td>
-                                <td><a href="{{ stixObject.url }}" target="_blank" rel="noopener noreferrer">view</a></td>
+                                <td><a href="{{ stixObject.url }}" target="_blank" rel="noopener noreferrer">відкрити</a></td>
                                 <td>
-                                    <button class="button" (click)="select(stixObject, false)">select</button>
+                                    <button class="button" (click)="select(stixObject, false)">виділити</button>
                                 </td>
                                 <td>
-                                    <button class="button" (click)="deselect(stixObject, false)">deselect</button>
+                                    <button class="button" (click)="deselect(stixObject, false)">зняти виділення</button>
                                 </td>
                             </tr>
                         </table>
                         <ng-template #noResults>
-                            <div class="no-results">no results for {{ stixType.label }}</div>
+                            <div class="no-results">нічого не знайдено: {{ stixType.label }}</div>
                         </ng-template>
                     </div>
                 </ng-template>
@@ -109,15 +109,15 @@
             <mat-expansion-panel [expanded]="expandedPanels[4]" (click)="userClickedExpand = true">
                 <mat-expansion-panel-header>
                     <mat-panel-title>
-                        <h4>Data Components ({{ stixDataComponentLabels.length }})</h4>
+                        <h4>Компоненти даних ({{ stixDataComponentLabels.length }})</h4>
                     </mat-panel-title>
                     <mat-panel-description></mat-panel-description>
                 </mat-expansion-panel-header>
 
                 <ng-template matExpansionPanelContent>
                     <div class="allresults-buttons">
-                        <button class="button" (click)="selectAll(stixDataComponentsResults, true)">select all</button>
-                        <button class="button" (click)="deselectAll(stixDataComponentsResults, true)">deselect all</button>
+                        <button class="button" (click)="selectAll(stixDataComponentsResults, true)">виділити все</button>
+                        <button class="button" (click)="deselectAll(stixDataComponentsResults, true)">зняти все виділення</button>
                     </div>
                     <div class="results objects">
                         <table *ngIf="stixDataComponentLabels.length > 0; else noResults">
@@ -125,17 +125,17 @@
                                 <td (mouseenter)="mouseEnterAll(stixDataComponents.get(label).objects)" (mouseleave)="mouseLeave()">
                                     {{ label }}
                                 </td>
-                                <td><a href="{{ stixDataComponents.get(label).url }}" target="_blank" rel="noopener noreferrer">view</a></td>
+                                <td><a href="{{ stixDataComponents.get(label).url }}" target="_blank" rel="noopener noreferrer">відкрити</a></td>
                                 <td>
-                                    <button class="button" (click)="selectAll(stixDataComponents.get(label).objects, true)">select</button>
+                                    <button class="button" (click)="selectAll(stixDataComponents.get(label).objects, true)">виділити</button>
                                 </td>
                                 <td>
-                                    <button class="button" (click)="deselectAll(stixDataComponents.get(label).objects, true)">deselect</button>
+                                    <button class="button" (click)="deselectAll(stixDataComponents.get(label).objects, true)">зняти виділення</button>
                                 </td>
                             </tr>
                         </table>
                         <ng-template #noResults>
-                            <div class="no-results">no results for data sources</div>
+                            <div class="no-results">джерел даних не знайдено</div>
                         </ng-template>
                     </div>
                 </ng-template>
@@ -146,6 +146,6 @@
     <mat-divider></mat-divider>
 
     <div class="button-container sidebar-content">
-        <button (click)="viewModel.sidebarOpened = !viewModel.sidebarOpened" mat-raised-button>Close</button>
+        <button (click)="viewModel.sidebarOpened = !viewModel.sidebarOpened" mat-raised-button>Закрити</button>
     </div>
 </div>

@@ -32,6 +32,14 @@ export abstract class MatrixCommon {
      * @param {Tactic} tactic tactic the techniques fall under
      * @returns {Technique[]} filtered techniques
      */
+    /** ua: Ukrainian plural for the technique counter under a column header */
+    public techniquesWord(n: number): string {
+        const d = n % 10, h = n % 100;
+        if (d === 1 && h !== 11) return 'техніка';
+        if (d >= 2 && d <= 4 && (h < 12 || h > 14)) return 'техніки';
+        return 'технік';
+    }
+
     public filterTechniques(techniques: Technique[], tactic: Tactic): Technique[] {
         return this.viewModel.filterTechniques(techniques, tactic, this.matrix);
     }

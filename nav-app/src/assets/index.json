@@ -1,11 +1,11 @@
 {
   "id": "00000000-0000-0000-0000-000000000001",
   "name": "DISARM Collections",
-  "description": "Collection index for DISARM framework STIX bundles (v1.6, v1.7, v2.0).",
+  "description": "Колекції DISARM: v1.6 і v1.7 (англ.) та v2.0 українською.",
   "collections": [
     {
       "id": "x-disarm-collection--00000000-0000-0000-0000-000000000016",
-      "name": "DISARM v1.6",
+      "name": "DISARM v1.6 (англ.)",
       "description": "DISARM Framework version 1.6",
       "type": "collection",
       "versions": [
@@ -13,11 +13,12 @@
           "version": "1.6",
           "url": "https://raw.githubusercontent.com/DISARMFoundation/DISARMframeworks/refs/heads/main/generated_files/DISARM_STIX/DISARM.json"
         }
-      ]
+      ],
+      "identifier": "disarm-v1.6"
     },
     {
       "id": "x-disarm-collection--00000000-0000-0000-0000-000000000017",
-      "name": "DISARM v1.7",
+      "name": "DISARM v1.7 (англ.)",
       "description": "DISARM Framework version 1.7",
       "type": "collection",
       "versions": [
@@ -25,31 +26,34 @@
           "version": "1.7",
           "url": "https://raw.githubusercontent.com/DISARMFoundation/disarm-stix-17/refs/heads/main/output/DISARM.json"
         }
-      ]
+      ],
+      "identifier": "disarm-v1.7"
     },
     {
       "id": "x-disarm-collection--00000000-0000-0000-0000-000000000020",
-      "name": "DISARM v2.0 Observations",
-      "description": "DISARM Observations Framework version 2.0",
+      "name": "DISARM v2.0 Observations (спостереження)",
+      "description": "Фреймворк спостережень DISARM 2.0, український переклад",
       "type": "collection",
       "versions": [
         {
           "version": "2.0",
-          "url": "https://raw.githubusercontent.com/DISARMFoundation/disarm-stix-20-observable/refs/heads/main/output/DISARM.json"
+          "url": "assets/data/disarm-v2-observations-ua.json"
         }
-      ]
+      ],
+      "identifier": "disarm-v2.0-observations"
     },
     {
       "id": "x-disarm-collection--00000000-0000-0000-0000-000000000021",
-      "name": "DISARM v2.0 Assessments",
-      "description": "DISARM Assessments Framework version 2.0",
+      "name": "DISARM v2.0 Assessments (оцінки)",
+      "description": "Фреймворк оцінок DISARM 2.0, український переклад",
       "type": "collection",
       "versions": [
         {
           "version": "2.0",
-          "url": "https://raw.githubusercontent.com/DISARMFoundation/DISARMframeworks-20-assessments/refs/heads/main/CODE/DISARM-STIX2/output/DISARM.json"
+          "url": "assets/data/disarm-v2-assessments-ua.json"
         }
-      ]
+      ],
+      "identifier": "disarm-v2.0-assessments"
     }
   ]
 }

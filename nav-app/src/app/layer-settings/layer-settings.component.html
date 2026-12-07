@@ -3,30 +3,30 @@
         <mat-card>
             <div class="settings">
                 <mat-card-title>
-                    <h4 class="title">Layer Information</h4>
+                    <h4 class="title">Про шар</h4>
                 </mat-card-title>
                 <mat-card-content>
                     <div class="info-field">
                         <mat-form-field class="hide-subscript">
-                            <mat-label>Name</mat-label>
+                            <mat-label>Назва</mat-label>
                             <input matInput type="text" [(ngModel)]="viewModel.name" />
                         </mat-form-field>
                     </div>
                     <div class="info-field">
                         <mat-form-field>
-                            <mat-label>Description</mat-label>
+                            <mat-label>Опис</mat-label>
                             <textarea matInput matTextareaAutosize [(ngModel)]="viewModel.description"></textarea>
                         </mat-form-field>
                     </div>
                     <div class="info-field">
                         <mat-form-field>
-                            <mat-label>Domain</mat-label>
+                            <mat-label>Фреймворк</mat-label>
                             <input matInput readonly disabled type="text" [(ngModel)]="dataService.getDomain(viewModel.domainVersionID).name" />
                         </mat-form-field>
                     </div>
                     <div class="info-field">
                         <mat-form-field>
-                            <mat-label>Version</mat-label>
+                            <mat-label>Версія</mat-label>
                             <input
                                 matInput
                                 readonly
@@ -44,7 +44,7 @@
         <mat-card>
             <div class="settings layer-data">
                 <mat-card-title>
-                    <h4 class="title">Metadata</h4>
+                    <h4 class="title">Метадані</h4>
                 </mat-card-title>
                 <mat-card-content>
                     <div class="data-input">
@@ -66,7 +66,7 @@
         <mat-card>
             <div class="settings layer-data">
                 <mat-card-title>
-                    <h4 class="title">Links</h4>
+                    <h4 class="title">Посилання</h4>
                 </mat-card-title>
                 <mat-card-content>
                     <div class="data-input">
@@ -89,13 +89,13 @@
         <mat-card>
             <div class="settings">
                 <mat-card-title>
-                    <h4 class="title">Matrix Layout</h4>
+                    <h4 class="title">Вигляд матриці</h4>
                 </mat-card-title>
                 <mat-card-content>
                     @for (option of viewModel.layout.layoutOptions; track option) {
                         <div>
                             <input type="radio" [value]="option" [(ngModel)]="viewModel.layout.layout" [name]="option" />
-                            {{ option }} layout
+                            {{ ({ side: 'збоку', flat: 'плоский', mini: 'мініатюра' })[option] || option }}
                         </div>
                     }
                 </mat-card-content>
@@ -104,7 +104,7 @@
         <mat-card>
             <div class="settings">
                 <mat-card-title>
-                    <h4 class="title">Labels</h4>
+                    <h4 class="title">Мітки</h4>
                 </mat-card-title>
                 <mat-card-content>
                     <div>
@@ -115,7 +115,7 @@
                             type="checkbox"
                             [(ngModel)]="viewModel.layout.showID" />
                         <label [class.disabled]="viewModel.layout.layout == 'mini'" for="showID-option" class="checkbox-custom-label noselect">
-                            show IDs
+                            показувати ID
                         </label>
                     </div>
                     <div>
@@ -126,7 +126,7 @@
                             type="checkbox"
                             [(ngModel)]="viewModel.layout.showName" />
                         <label [class.disabled]="viewModel.layout.layout == 'mini'" for="showName-option" class="checkbox-custom-label noselect">
-                            show names
+                            показувати назви
                         </label>
                     </div>
                 </mat-card-content>
@@ -137,7 +137,7 @@
         <mat-card>
             <div class="settings">
                 <mat-card-title>
-                    <h4 class="title">Aggregate Scores</h4>
+                    <h4 class="title">Сукупні бали</h4>
                 </mat-card-title>
                 <mat-card-content>
                     <div>
@@ -146,7 +146,7 @@
                             class="checkbox-custom"
                             type="checkbox"
                             [(ngModel)]="viewModel.layout.showAggregateScores" />
-                        <label for="showAggregateScores-option" class="checkbox-custom-label noselect">show aggregate scores</label>
+                        <label for="showAggregateScores-option" class="checkbox-custom-label noselect">показувати сукупні бали</label>
                     </div>
                     <div>
                         <input
@@ -159,12 +159,12 @@
                             [class.disabled]="!viewModel.layout.showAggregateScores || viewModel.layout.aggregateFunction !== 'average'"
                             for="countUnscored-option"
                             class="checkbox-custom-label noselect">
-                            count unscored techniques as 0
+                            вважати техніки без балу як 0
                         </label>
                     </div>
 
                     <div class="sub-section">
-                        <mat-label>Aggregate Function</mat-label>
+                        <mat-label>Функція підсумку</mat-label>
                         <div class="padding-top">
                             @for (option of viewModel.layout.aggregateFunctionOptions; track option) {
                                 <div>
@@ -174,7 +174,7 @@
                                         [(ngModel)]="viewModel.layout.aggregateFunction"
                                         [name]="option"
                                         [disabled]="!viewModel.layout.showAggregateScores" />
-                                    {{ option }}
+                                    {{ ({ average: 'середнє', min: 'мінімум', max: 'максимум', sum: 'сума' })[option] || option }}
                                 </div>
                             }
                         </div>
@@ -185,6 +185,6 @@
     </div>
     <mat-divider></mat-divider>
     <div class="button-container sidebar-content">
-        <button (click)="viewModel.sidebarOpened = !viewModel.sidebarOpened" mat-raised-button>Close</button>
+        <button (click)="viewModel.sidebarOpened = !viewModel.sidebarOpened" mat-raised-button>Закрити</button>
     </div>
 </div>

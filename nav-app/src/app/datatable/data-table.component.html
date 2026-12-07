@@ -15,21 +15,21 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                 class="section-label"
                 [class.active]="currentControlSection === 'selection' && showControlsBar"
                 (click)="setCurrentControlSection('selection')">
-                Selection Controls
+                Виділення
             </div>
             <div
                 *ngIf="configService.getFeatureGroupCount('layer_controls') >= 2"
                 class="section-label"
                 [class.active]="currentControlSection === 'layer' && showControlsBar"
                 (click)="setCurrentControlSection('layer')">
-                Layer Controls
+                Шар
             </div>
             <div
                 *ngIf="configService.getFeatureGroupCount('technique_controls') >= 1"
                 class="section-label"
                 [class.active]="currentControlSection === 'technique' && showControlsBar"
                 (click)="setCurrentControlSection('technique')">
-                Technique Controls
+                Техніки
             </div>
             <!-- Header/Help -->
         </div>
@@ -44,9 +44,9 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     [ngClass]="{ disabled: viewModel.sidebarContentType === 'layerUpgrade' }"
                     (click)="openSearch()"
                     matTooltipPosition="below"
-                    matTooltip="search & multiselect">
+                    matTooltip="пошук і виділення">
                     <span class="control-label" *ngIf="showControlLabels['selection']">
-                        {{ getControlDisplayName('selection_controls', 'search') | titlecase }}
+                        {{ getControlDisplayName('selection_controls', 'search') }}
                     </span>
                     <span class="material-icons" alt="search">search</span>
                 </div>
@@ -60,7 +60,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     matTooltipPosition="below"
                     matTooltip="deselect {{ this.viewModel.getSelectedTechniqueCount() }} techniques">
                     <span class="control-label" *ngIf="showControlLabels['selection']">
-                        Deselect {{ this.viewModel.getSelectedTechniqueCount() }} Techniques
+                        Зняти виділення ({{ this.viewModel.getSelectedTechniqueCount() }})
                     </span>
                     <span class="material-icons" alt="deselect all">clear</span>
                     <span class="deselectNumber">{{ this.viewModel.getSelectedTechniqueCount() }}</span>
@@ -74,9 +74,9 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     class="control-row-button dropdown noselect"
                     (click)="currentDropdown = currentDropdown !== 'selection_behavior' ? 'selection_behavior' : null"
                     matTooltipPosition="below"
-                    matTooltip="selection behavior">
+                    matTooltip="поведінка виділення">
                     <span class="control-label" *ngIf="showControlLabels['selection']">
-                        {{ getControlDisplayName('selection_controls', 'selecting_techniques') | titlecase }}
+                        {{ getControlDisplayName('selection_controls', 'selecting_techniques') }}
                     </span>
                     <span class="material-icons">lock</span>
                 </div>
@@ -92,7 +92,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                             class="checkbox-custom"
                             type="checkbox"
                             [(ngModel)]="viewModel.selectTechniquesAcrossTactics" />
-                        <label for="select_behavior_tactic" class="checkbox-custom-label noselect">select techniques across tactics</label>
+                        <label for="select_behavior_tactic" class="checkbox-custom-label noselect">виділяти техніку в усіх колонках, де вона є</label>
                     </div>
                     <!-- selectSubtechniquesWithParent -->
                     <div *ngIf="configService.getFeature('subtechniques')">
@@ -101,12 +101,12 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                             class="checkbox-custom"
                             type="checkbox"
                             [(ngModel)]="viewModel.selectSubtechniquesWithParent" />
-                        <label for="select_behavior_subtechnique" class="checkbox-custom-label noselect">select sub-techniques with parent</label>
+                        <label for="select_behavior_subtechnique" class="checkbox-custom-label noselect">виділяти підтехніки разом із батьківською технікою</label>
                     </div>
                     <!-- selectVisibleTechniques -->
                     <div>
                         <input id="select_behavior_visible" class="checkbox-custom" type="checkbox" [(ngModel)]="viewModel.selectVisibleTechniques" />
-                        <label for="select_behavior_visible" class="checkbox-custom-label noselect">select only visible techniques</label>
+                        <label for="select_behavior_visible" class="checkbox-custom-label noselect">виділяти лише видимі техніки</label>
                     </div>
                 </div>
             </div>
@@ -116,7 +116,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     (click)="handleSelectionControlsSettingsDropdown()"
                     (keydown)="handleKeyDownSelection($event)"
                     matTooltipPosition="below"
-                    matTooltip="selection control settings">
+                    matTooltip="налаштування виділення">
                     <span class="material-symbols-outlined">more_vert</span>
                 </div>
                 <div
@@ -126,11 +126,11 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     [class.left]="checkalign(dropdown)">
                     <div>
                         <input id="toggle_selection_control" class="checkbox-custom" type="checkbox" [(ngModel)]="showControlLabels['selection']" />
-                        <label for="toggle_selection_control" class="checkbox-custom-label noselect">Show Control Labels</label>
+                        <label for="toggle_selection_control" class="checkbox-custom-label noselect">Показати підписи кнопок</label>
                     </div>
                     <div>
                         <div>
-                            <b>Included Controls:</b>
+                            <b>Кнопки на панелі:</b>
                         </div>
                         <div *ngFor="let control of selectionControlsList">
                             <input
@@ -139,7 +139,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                 type="checkbox"
                                 [(ngModel)]="getControl('selection_controls', control).enabled" />
                             <label [attr.for]="'include-' + control + '-toggle'" class="checkbox-custom-label noselect">
-                                {{ control | titlecase }}
+                                {{ control }}
                             </label>
                         </div>
                     </div>
@@ -152,24 +152,24 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
             <!-- layer name, description, metadata, and links -->
             <!-- layer control settings -->
             <div *ngIf="configService.getFeature('layer_settings') && isControlIncluded('layer_controls', 'layer_settings')" class="control-row-item">
-                <div class="control-row-button noselect" (click)="openLayerSettings()" matTooltipPosition="below" matTooltip="layer settings">
+                <div class="control-row-button noselect" (click)="openLayerSettings()" matTooltipPosition="below" matTooltip="налаштування шару">
                     <span class="control-label" *ngIf="showControlLabels['layer']">
-                        {{ getControlDisplayName('layer_controls', 'layer_settings') | titlecase }}
+                        {{ getControlDisplayName('layer_controls', 'layer_settings') }}
                     </span>
                     <span class="material-symbols-outlined" alt="layer information">settings</span>
                 </div>
             </div>
             <!-- export, save, and render features -->
             <div *ngIf="configService.getFeature('download_layer') && isControlIncluded('layer_controls', 'download_layer')" class="control-row-item">
-                <div class="control-row-button dropdown noselect" (click)="handleExportDropdown()" matTooltipPosition="below" matTooltip="export">
+                <div class="control-row-button dropdown noselect" (click)="handleExportDropdown()" matTooltipPosition="below" matTooltip="експорт">
                     <span class="control-label" *ngIf="showControlLabels['layer']">
-                        {{ getControlDisplayName('layer_controls', 'download_layer') | titlecase }}
+                        {{ getControlDisplayName('layer_controls', 'download_layer') }}
                     </span>
                     <span class="material-icons" alt="export">file_download</span>
                 </div>
                 <div class="dropdown-container select_behavior" #dropdown [class.left]="checkalign(dropdown)" *ngIf="currentDropdown === 'export'">
                     <div>
-                        <b class="filter-label">Export</b>
+                        <b class="filter-label">Експорт</b>
                     </div>
                     <div>
                         <!-- save single layer locally as JSON -->
@@ -178,7 +178,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                 class="control-row-button noselect"
                                 (click)="saveLayerLocally()"
                                 matTooltipPosition="below"
-                                matTooltip="download single layer as json">
+                                matTooltip="зберегти цей шар як JSON">
                                 <span class="material-icons" alt="save layer">code</span>
                             </div>
                         </div>
@@ -189,7 +189,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                 class="control-row-button noselect"
                                 (click)="saveAllLayersLocally()"
                                 matTooltipPosition="below"
-                                matTooltip="download all layers as json">
+                                matTooltip="зберегти всі шари як JSON">
                                 <span *ngIf="viewModelsService.viewModels.length > 1" class="material-symbols-outlined" alt="save layer">
                                     code_blocks
                                 </span>
@@ -202,7 +202,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                 class="control-row-button noselect"
                                 (click)="saveLayerLocallyExcel()"
                                 matTooltipPosition="below"
-                                matTooltip="export single layer to excel">
+                                matTooltip="експортувати цей шар в Excel">
                                 <span class="material-icons" alt="save layer">grid_on</span>
                             </div>
                         </div>
@@ -213,7 +213,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                 class="control-row-button noselect"
                                 (click)="saveAllLayersLocallyExcel()"
                                 matTooltipPosition="below"
-                                matTooltip="export all layers to excel">
+                                matTooltip="експортувати всі шари в Excel">
                                 <span class="material-symbols-outlined" alt="save layer">table_view</span>
                             </div>
                         </div>
@@ -224,13 +224,13 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                 class="control-row-button noselect"
                                 (click)="exportRender()"
                                 matTooltipPosition="below"
-                                matTooltip="render layer to SVG">
+                                matTooltip="зберегти шар як зображення SVG">
                                 <span class="material-icons" alt="export render">camera_alt</span>
                             </div>
                         </div>
                     </div>
                     <div>
-                        <b class="filter-label">Options</b>
+                        <b class="filter-label">Параметри</b>
                     </div>
                     <!-- Additional Export Options -->
                     <div>
@@ -240,16 +240,16 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                             type="checkbox"
                             [(ngModel)]="downloadAnnotationsOnVisibleTechniques" />
                         <label for="select_download_annotations" class="checkbox-custom-label noselect">
-                            Only download annotations on visible techniques
+                            Зберігати анотації лише видимих технік
                         </label>
                     </div>
                     <div class="warning" *ngIf="downloadAnnotationsOnVisibleTechniques && this.viewModel.modifiedHiddenTechniques() == 1">
                         <span class="material-icons" alt="warning">warning</span>
-                        <label class="warning-label">{{ this.viewModel.modifiedHiddenTechniques() }} hidden technique has annotations</label>
+                        <label class="warning-label">прихована техніка з анотаціями: {{ this.viewModel.modifiedHiddenTechniques() }}</label>
                     </div>
                     <div class="warning" *ngIf="downloadAnnotationsOnVisibleTechniques && this.viewModel.modifiedHiddenTechniques() > 1">
                         <span class="material-icons" alt="warning">warning</span>
-                        <label class="warning-label">{{ this.viewModel.modifiedHiddenTechniques() }} hidden techniques have annotations</label>
+                        <label class="warning-label">прихованих технік з анотаціями: {{ this.viewModel.modifiedHiddenTechniques() }}</label>
                     </div>
                 </div>
             </div>
@@ -260,9 +260,9 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     class="control-row-button dropdown noselect"
                     (click)="currentDropdown = currentDropdown !== 'filters' ? 'filters' : null"
                     matTooltipPosition="below"
-                    matTooltip="filters">
+                    matTooltip="фільтри">
                     <span class="control-label" *ngIf="showControlLabels['layer']">
-                        {{ getControlDisplayName('layer_controls', 'filters') | titlecase }}
+                        {{ getControlDisplayName('layer_controls', 'filters') }}
                     </span>
                     <span class="material-icons">filter_list</span>
                 </div>
@@ -280,7 +280,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                 <label [for]="filterOption" class="checkbox-custom-label noselect">{{ filterOption }}</label>
                             </div>
                         </div>
-                        <div *ngIf="viewModel.filters[filter].options.length == 0">Data does not include {{ filter }}</div>
+                        <div *ngIf="viewModel.filters[filter].options.length == 0">У даних немає {{ filter }}</div>
                     </div>
                 </div>
             </div>
@@ -301,19 +301,19 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     ">
                     <span [ngSwitch]="['alpha_asc', 'alpha_desc', 'numeric_asc', 'numeric_desc'][viewModel.sorting]">
                         <ng-container *ngSwitchCase="'alpha_asc'">
-                            <span class="control-label" *ngIf="showControlLabels['layer']">A-Z Ascending</span>
+                            <span class="control-label" *ngIf="showControlLabels['layer']">За назвою: А–Я</span>
                             <span><mat-icon svgIcon="ic_sort_alphabetically_ascending"></mat-icon></span>
                         </ng-container>
                         <ng-container *ngSwitchCase="'alpha_desc'">
-                            <span class="control-label" *ngIf="showControlLabels['layer']">A-Z Descending</span>
+                            <span class="control-label" *ngIf="showControlLabels['layer']">За назвою: Я–А</span>
                             <span><mat-icon svgIcon="ic_sort_alphabetically_descending"></mat-icon></span>
                         </ng-container>
                         <ng-container *ngSwitchCase="'numeric_asc'">
-                            <span class="control-label" *ngIf="showControlLabels['layer']">Numerically Ascending</span>
+                            <span class="control-label" *ngIf="showControlLabels['layer']">За балом: зростання</span>
                             <span><mat-icon svgIcon="ic_sort_numerically_ascending"></mat-icon></span>
                         </ng-container>
                         <ng-container *ngSwitchCase="'numeric_desc'">
-                            <span class="control-label" *ngIf="showControlLabels['layer']">Numerically Descending</span>
+                            <span class="control-label" *ngIf="showControlLabels['layer']">За балом: спадання</span>
                             <span><mat-icon svgIcon="ic_sort_numerically_descending"></mat-icon></span>
                         </ng-container>
                     </span>
@@ -326,22 +326,22 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     class="control-row-button dropdown noselect"
                     (click)="currentDropdown = currentDropdown !== 'colorSetup' ? 'colorSetup' : null; viewModel.updateGradient()"
                     matTooltipPosition="below"
-                    matTooltip="color setup">
+                    matTooltip="кольори">
                     <span class="control-label" *ngIf="showControlLabels['layer']">
-                        {{ getControlDisplayName('layer_controls', 'color_setup') | titlecase }}
+                        {{ getControlDisplayName('layer_controls', 'color_setup') }}
                     </span>
                     <span class="material-icons">palette</span>
                 </div>
                 <div class="dropdown-container colorSetup" *ngIf="currentDropdown === 'colorSetup'" #dropdown [class.left]="checkalign(dropdown)">
                     <div class="tacticRowColor">
-                        <div class="gradient-section-label">Tactic Row Background</div>
+                        <div class="gradient-section-label">Тло рядка з назвами колонок</div>
                         <div class="gradient-section-content">
                             <input
                                 id="showTacticRowBackground"
                                 type="checkbox"
                                 class="checkbox-custom"
                                 [(ngModel)]="viewModel.showTacticRowBackground" />
-                            <label for="showTacticRowBackground" class="checkbox-custom-label noselect">show</label>
+                            <label for="showTacticRowBackground" class="checkbox-custom-label noselect">показати</label>
                             <input
                                 class="colorpicker"
                                 [(colorPicker)]="viewModel.tacticRowBackground"
@@ -352,11 +352,11 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                         </div>
                     </div>
                     <div class="gradient">
-                        <div class="gradient-section-label">Scoring Gradient</div>
+                        <div class="gradient-section-label">Градієнт балів</div>
                         <div class="gradient-controls gradient-section-content">
                             <table>
                                 <tr class="minmax top">
-                                    <td>Low value:</td>
+                                    <td>Нижнє значення:</td>
                                     <td class="col2">
                                         <input
                                             type="number"
@@ -372,7 +372,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                                 <button
                                                     (click)="viewModel.removeGradientColor($i)"
                                                     [disabled]="viewModel.gradient.colors.length == 2">
-                                                    remove
+                                                    видалити
                                                 </button>
                                             </div>
                                             <div class="right">
@@ -393,10 +393,10 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                     <td class="col2" [style.background-image]="sanitize(viewModel.gradient.gradient.css('linear', 'to bottom'))"></td>
                                 </tr>
                                 <tr>
-                                    <td><button class="addcolor" (click)="viewModel.addGradientColor()">add another color</button></td>
+                                    <td><button class="addcolor" (click)="viewModel.addGradientColor()">додати колір</button></td>
                                 </tr>
                                 <tr class="minmax bottom">
-                                    <td>High value:</td>
+                                    <td>Верхнє значення:</td>
                                     <td class="col2">
                                         <input
                                             type="number"
@@ -408,7 +408,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                             </table>
                             <div class="display-buttons">
                                 <div class="squarebutton dropdown noselect" (click)="presetsMenuVisible = !presetsMenuVisible">
-                                    presets
+                                    готові
                                     <span style="font-size: 5pt">▼</span>
                                 </div>
                                 <div class="dropdown-container presetsmenu" *ngIf="presetsMenuVisible">
@@ -418,7 +418,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                             viewModel.gradient.setGradientPreset('redgreen'); presetsMenuVisible = false; viewModel.updateGradient()
                                         "
                                         [style.background-image]="sanitize(viewModel.gradient.presetToTinyColor('redgreen'))">
-                                        red to green
+                                        від червоного до зеленого
                                     </div>
                                     <div
                                         class="squarebutton noselect gradient"
@@ -426,7 +426,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                             viewModel.gradient.setGradientPreset('greenred'); presetsMenuVisible = false; viewModel.updateGradient()
                                         "
                                         [style.background-image]="sanitize(viewModel.gradient.presetToTinyColor('greenred'))">
-                                        green to red
+                                        від зеленого до червоного
                                     </div>
                                     <div
                                         class="squarebutton noselect gradient"
@@ -434,7 +434,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                             viewModel.gradient.setGradientPreset('bluered'); presetsMenuVisible = false; viewModel.updateGradient()
                                         "
                                         [style.background-image]="sanitize(viewModel.gradient.presetToTinyColor('bluered'))">
-                                        blue to red
+                                        від синього до червоного
                                     </div>
                                     <div
                                         class="squarebutton noselect gradient"
@@ -442,7 +442,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                             viewModel.gradient.setGradientPreset('redblue'); presetsMenuVisible = false; viewModel.updateGradient()
                                         "
                                         [style.background-image]="sanitize(viewModel.gradient.presetToTinyColor('redblue'))">
-                                        red to blue
+                                        від червоного до синього
                                     </div>
                                     <div
                                         class="squarebutton noselect gradient"
@@ -452,7 +452,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                             viewModel.updateGradient()
                                         "
                                         [style.background-image]="sanitize(viewModel.gradient.presetToTinyColor('transparentblue'))">
-                                        transparent to blue
+                                        від прозорого до синього
                                     </div>
                                     <div
                                         class="squarebutton noselect gradient"
@@ -462,7 +462,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                             viewModel.updateGradient()
                                         "
                                         [style.background-image]="sanitize(viewModel.gradient.presetToTinyColor('transparentred'))">
-                                        transparent to red
+                                        від прозорого до червоного
                                     </div>
                                 </div>
                             </div>
@@ -479,10 +479,10 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     class="control-row-button noselect"
                     (click)="viewModel.hideDisabled = !viewModel.hideDisabled"
                     matTooltipPosition="below"
-                    [matTooltip]="viewModel.hideDisabled ? 'Hide Disabled' : 'Show Disabled'">
-                    <span class="control-label" *ngIf="showControlLabels['layer'] && viewModel.hideDisabled">Hide Disabled</span>
+                    [matTooltip]="viewModel.hideDisabled ? 'Сховати вимкнені' : 'Показати вимкнені'">
+                    <span class="control-label" *ngIf="showControlLabels['layer'] && viewModel.hideDisabled">Сховати вимкнені</span>
                     <span *ngIf="viewModel.hideDisabled" class="material-icons" alt="show disabled">visibility_off</span>
-                    <span class="control-label" *ngIf="showControlLabels['layer'] && !viewModel.hideDisabled">Show Disabled</span>
+                    <span class="control-label" *ngIf="showControlLabels['layer'] && !viewModel.hideDisabled">Показати вимкнені</span>
                     <span *ngIf="!viewModel.hideDisabled" class="material-icons" alt="hide disabled">visibility</span>
                 </div>
             </div>
@@ -493,18 +493,18 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     class="control-row-button noselect"
                     (click)="showSubtechniquesType = (showSubtechniquesType + 1) % 4; showSubtechniquesTypeAlgorithm()"
                     matTooltipPosition="below"
-                    [matTooltip]="['expand subtechniques', 'expand annotated subtechniques', 'collapse subtechniques'][showSubtechniquesType]">
+                    [matTooltip]="['розгорнути підтехніки', 'розгорнути підтехніки з анотаціями', 'згорнути підтехніки'][showSubtechniquesType]">
                     <span [ngSwitch]="['expanded', 'annotated', 'none'][showSubtechniquesType]">
                         <ng-container *ngSwitchCase="'expanded'">
-                            <span class="control-label" *ngIf="showControlLabels['layer']">Expand All Sub-techniques</span>
+                            <span class="control-label" *ngIf="showControlLabels['layer']">Розгорнути всі підтехніки</span>
                             <span class="material-icons" alt="expand sub-techniques">unfold_more</span>
                         </ng-container>
                         <ng-container *ngSwitchCase="'annotated'">
-                            <span class="control-label" *ngIf="showControlLabels['layer']">Expand Annotated Sub-techniques</span>
+                            <span class="control-label" *ngIf="showControlLabels['layer']">Розгорнути підтехніки з анотаціями</span>
                             <span><mat-icon svgIcon="ic_unfold_more_alt"></mat-icon></span>
                         </ng-container>
                         <ng-container *ngSwitchCase="'none'">
-                            <span class="control-label" *ngIf="showControlLabels['layer']">Collapse Sub-techniques</span>
+                            <span class="control-label" *ngIf="showControlLabels['layer']">Згорнути підтехніки</span>
                             <span class="material-icons" alt="collapse sub-techniques">unfold_less</span>
                         </ng-container>
                     </span>
@@ -516,7 +516,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     (click)="handleLayerControlsSettingsDropdown()"
                     (keydown)="handleKeyDownLayer($event)"
                     matTooltipPosition="below"
-                    matTooltip="layer control settings">
+                    matTooltip="налаштування кнопок шару">
                     <span class="material-symbols-outlined">more_vert</span>
                 </div>
                 <div
@@ -526,11 +526,11 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     [class.left]="checkalign(dropdown)">
                     <div>
                         <input id="toggle_layer_control" class="checkbox-custom" type="checkbox" [(ngModel)]="showControlLabels['layer']" />
-                        <label for="toggle_layer_control" class="checkbox-custom-label noselect">Show Control Labels</label>
+                        <label for="toggle_layer_control" class="checkbox-custom-label noselect">Показати підписи кнопок</label>
                     </div>
                     <div>
                         <div>
-                            <b>Included Controls:</b>
+                            <b>Кнопки на панелі:</b>
                         </div>
                         <div *ngFor="let control of layerControlsList">
                             <input
@@ -539,7 +539,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                 type="checkbox"
                                 [(ngModel)]="getControl('layer_controls', control).enabled" />
                             <label [attr.for]="'include-' + control + '-toggle'" class="checkbox-custom-label noselect">
-                                {{ control | titlecase }}
+                                {{ control }}
                             </label>
                         </div>
                     </div>
@@ -564,10 +564,10 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     [ngClass]="{ disabled: !viewModel.isCurrentlyEditing() }"
                     (click)="setSelectedState()"
                     matTooltipPosition="below"
-                    matTooltip="toggle state"
+                    matTooltip="увімкнути / вимкнути"
                     [matTooltipDisabled]="!viewModel.isCurrentlyEditing()">
                     <span class="control-label" *ngIf="showControlLabels['technique']">
-                        {{ getControlDisplayName('technique_controls', 'disable_techniques') | titlecase }}
+                        {{ getControlDisplayName('technique_controls', 'disable_techniques') }}
                     </span>
                     <span class="material-icons" alt="toggle state">texture</span>
                 </div>
@@ -580,16 +580,16 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     [ngClass]="{ disabled: !viewModel.isCurrentlyEditing() }"
                     (click)="viewModel.isCurrentlyEditing() ? (currentDropdown = currentDropdown !== 'colorpicker' ? 'colorpicker' : null) : continue"
                     matTooltipPosition="below"
-                    matTooltip="background color"
+                    matTooltip="колір тла"
                     [matTooltipDisabled]="!viewModel.isCurrentlyEditing()">
                     <span class="control-label" *ngIf="showControlLabels['technique']">
-                        {{ getControlDisplayName('technique_controls', 'manual_color') | titlecase }}
+                        {{ getControlDisplayName('technique_controls', 'manual_color') }}
                     </span>
                     <span class="material-icons" alt="edit background color">format_color_fill</span>
                 </div>
                 <!-- color picker (invisible, absolute)-->
                 <div class="colorpicker dropdown-container" #dropdown [class.left]="checkalign(dropdown)" *ngIf="currentDropdown === 'colorpicker'">
-                    <div class="color-block wide noselect dropdown" (click)="viewModel.editSelectedTechniques('color', '')">no color</div>
+                    <div class="color-block wide noselect dropdown" (click)="viewModel.editSelectedTechniques('color', '')">без кольору</div>
                     <div
                         class="color-block square"
                         *ngFor="let color of viewModel.backgroundPresets"
@@ -605,17 +605,17 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     [ngClass]="{ disabled: !viewModel.isCurrentlyEditing() }"
                     (click)="viewModel.isCurrentlyEditing() ? (currentDropdown = currentDropdown !== 'score' ? 'score' : null) : continue"
                     matTooltipPosition="below"
-                    matTooltip="scoring"
+                    matTooltip="бали"
                     [matTooltipDisabled]="!viewModel.isCurrentlyEditing()">
                     <span class="control-label" *ngIf="showControlLabels['technique']">
-                        {{ getControlDisplayName('technique_controls', 'scoring') | titlecase }}
+                        {{ getControlDisplayName('technique_controls', 'scoring') }}
                     </span>
                     <span class="material-icons" alt="score">insert_chart</span>
                 </div>
                 <div class="dropdown-container inputfield" #dropdown [class.left]="checkalign(dropdown)" *ngIf="currentDropdown === 'score'">
                     <mat-form-field class="hide-subscript">
                         <!-- update data whenever it is typed in -->
-                        <mat-label>score</mat-label>
+                        <mat-label>бал</mat-label>
                         <input
                             matInput
                             type="number"
@@ -624,7 +624,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                 viewModel.editSelectedTechniques('score', $event.target.value);
                                 viewModel.editSelectedTechniques('scoreColor', viewModel.gradient.getHexColor($event.target.value))
                             " />
-                        <mat-hint style="color: red" align="start" *ngIf="validateScoreInput()">not a number</mat-hint>
+                        <mat-hint style="color: red" align="start" *ngIf="validateScoreInput()">не число</mat-hint>
                     </mat-form-field>
                 </div>
             </div>
@@ -636,17 +636,17 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     [ngClass]="{ disabled: !viewModel.isCurrentlyEditing() }"
                     (click)="viewModel.isCurrentlyEditing() ? (currentDropdown = currentDropdown !== 'comment' ? 'comment' : null) : continue"
                     matTooltipPosition="below"
-                    matTooltip="comment"
+                    matTooltip="коментар"
                     [matTooltipDisabled]="!viewModel.isCurrentlyEditing()">
                     <span class="control-label" *ngIf="showControlLabels['technique']">
-                        {{ getControlDisplayName('technique_controls', 'comments') | titlecase }}
+                        {{ getControlDisplayName('technique_controls', 'comments') }}
                     </span>
                     <span class="material-icons" alt="comment">insert_comment</span>
                 </div>
                 <!-- comment input (invisible, absolute) -->
                 <div class="dropdown-container inputfield left" #dropdown [class.left]="checkalign(dropdown)" *ngIf="currentDropdown === 'comment'">
                     <mat-form-field class="hide-subscript">
-                        <mat-label>comments</mat-label>
+                        <mat-label>коментарі</mat-label>
                         <textarea
                             matInput
                             matTextareaAutosize
@@ -667,10 +667,10 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                             : continue
                     "
                     matTooltipPosition="below"
-                    [matTooltip]="viewModel.linksMatch ? 'link' : 'cannot edit links on selected techniques with differing links'"
+                    [matTooltip]="viewModel.linksMatch ? 'посилання' : 'не можна редагувати посилання: у виділених технік вони різні'"
                     [matTooltipDisabled]="!viewModel.isCurrentlyEditing()">
                     <span class="control-label" *ngIf="showControlLabels['technique']">
-                        {{ getControlDisplayName('technique_controls', 'links') | titlecase }}
+                        {{ getControlDisplayName('technique_controls', 'links') }}
                     </span>
                     <span class="material-icons" alt="add a link">link</span>
                 </div>
@@ -703,10 +703,10 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                             : continue
                     "
                     matTooltipPosition="below"
-                    [matTooltip]="viewModel.metadataMatch ? 'metadata' : 'cannot edit metadata on selected techniques with differing metadata'"
+                    [matTooltip]="viewModel.metadataMatch ? 'метадані' : 'не можна редагувати метадані: у виділених технік вони різні'"
                     [matTooltipDisabled]="!viewModel.isCurrentlyEditing()">
                     <span class="control-label" *ngIf="showControlLabels['technique']">
-                        {{ getControlDisplayName('technique_controls', 'metadata') | titlecase }}
+                        {{ getControlDisplayName('technique_controls', 'metadata') }}
                     </span>
                     <span class="material-icons" alt="add metadata">list</span>
                 </div>
@@ -737,10 +737,10 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     [ngClass]="{ disabled: !viewModel.isCurrentlyEditing() }"
                     (click)="viewModel.resetSelectedTechniques(); populateEditFields()"
                     matTooltipPosition="below"
-                    matTooltip="clear annotations on selected"
+                    matTooltip="очистити анотації виділених"
                     [matTooltipDisabled]="!viewModel.isCurrentlyEditing()">
                     <span class="control-label" *ngIf="showControlLabels['technique']">
-                        {{ getControlDisplayName('technique_controls', 'clear_annotations') | titlecase }}
+                        {{ getControlDisplayName('technique_controls', 'clear_annotations') }}
                     </span>
                     <span class="material-icons" alt="remove all annotations">layers_clear</span>
                 </div>
@@ -751,7 +751,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     (click)="handleTechniqueControlsSettingsDropdown()"
                     (keydown)="handleKeyDownTechnique($event)"
                     matTooltipPosition="below"
-                    matTooltip="technique control settings">
+                    matTooltip="налаштування кнопок технік">
                     <span class="material-symbols-outlined">more_vert</span>
                 </div>
                 <div
@@ -761,11 +761,11 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     [class.left]="checkalign(dropdown)">
                     <div>
                         <input id="toggle_technique_control" class="checkbox-custom" type="checkbox" [(ngModel)]="showControlLabels['technique']" />
-                        <label for="toggle_technique_control" class="checkbox-custom-label noselect">Show Control Labels</label>
+                        <label for="toggle_technique_control" class="checkbox-custom-label noselect">Показати підписи кнопок</label>
                     </div>
                     <div>
                         <div>
-                            <b>Included Controls:</b>
+                            <b>Кнопки на панелі:</b>
                         </div>
                         <div *ngFor="let control of techniqueControlsList">
                             <input
@@ -774,7 +774,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                                 type="checkbox"
                                 [(ngModel)]="getControl('technique_controls', control).enabled" />
                             <label [attr.for]="'include-' + control + '-toggle'" class="checkbox-custom-label noselect">
-                                {{ control | titlecase }}
+                                {{ control }}
                             </label>
                         </div>
                     </div>
@@ -788,7 +788,7 @@ o888     88 o888   888o 8888o  88  88  888  88  888    888 o888   888o 888      
                     class="control-row-button noselect"
                     (click)="updateStickyToolbar()"
                     matTooltipPosition="below"
-                    [matTooltip]="viewModel.stickyToolbar ? 'disable sticky toolbar' : 'enable sticky toolbar'">
+                    [matTooltip]="viewModel.stickyToolbar ? 'відкріпити панель інструментів' : 'закріпити панель інструментів'">
                     <span *ngIf="viewModel.stickyToolbar" class="material-symbols-outlined" alt="show disabled">push_pin</span>
                     <span *ngIf="!viewModel.stickyToolbar" alt="hide disabled"><mat-icon svgIcon="ic_push_pin_gray"></mat-icon></span>
                 </div>
@@ -852,17 +852,17 @@ o888ooooo88 o888ooo8888 888ooo888 o888ooo8888 o88o    88  o888ooo88
 
 <div class="legendBar" (click)="showingLegend = !showingLegend" *ngIf="!showingLegend && configService.getFeature('legend')">
     <span class="material-icons">keyboard_arrow_up</span>
-    <div class="noselect" style="padding: 4px; font-size: 14px; position: absolute; width: 100%; text-align: center">legend</div>
+    <div class="noselect" style="padding: 4px; font-size: 14px; position: absolute; width: 100%; text-align: center">легенда</div>
 </div>
 
 <div class="legend" *ngIf="showingLegend && configService.getFeature('legend')">
     <div class="legendBar" (click)="showingLegend = !showingLegend" style="position: absolute; top: 0px; left: 0px">
         <span class="material-icons">keyboard_arrow_down</span>
-        <div class="noselect title">legend</div>
+        <div class="noselect title">легенда</div>
     </div>
     <div class="itemArea">
-        <button style="margin-left: 75px; margin-top: 10px; margin-bottom: 10px" class="button" (click)="viewModel.addLegendItem()">Add Item</button>
-        <button style="margin-top: 10px; margin-bottom: 10px" class="button" (click)="viewModel.clearLegend()">Clear</button>
+        <button style="margin-left: 75px; margin-top: 10px; margin-bottom: 10px" class="button" (click)="viewModel.addLegendItem()">Додати пункт</button>
+        <button style="margin-top: 10px; margin-bottom: 10px" class="button" (click)="viewModel.clearLegend()">Очистити</button>
         <div class="item" *ngFor="let item of viewModel.legendItems; let i = index">
             <input
                 [(colorPicker)]="item.color"
@@ -877,7 +877,7 @@ o888ooooo88 o888ooo8888 888ooo888 o888ooo8888 o88o    88  o888ooo88
                     class="icon-button-scale-down"
                     matSuffix
                     mat-icon-button
-                    aria-label="remove legend item"
+                    aria-label="видалити пункт легенди"
                     (click)="viewModel.deleteLegendItem(i)">
                     <mat-icon>close</mat-icon>
                 </button>
